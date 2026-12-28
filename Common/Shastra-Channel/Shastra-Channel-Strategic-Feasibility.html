@@ -1,0 +1,949 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shastra on Screen | Chanakya strategic feasibility</title><style>
+:root{--ink:#172721;--green:#1d544a;--dark:#12362f;--gold:#b18a42;--paper:#f8f6ef;--line:#d8d9ce;--muted:#54635d;--white:#fff;--red:#a43d27;--shadow:0 8px 28px #17272112}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.64;font-size:15.5px}a{color:#155c68;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}a:hover{color:#a06d22}header.hero{background:radial-gradient(ellipse at 74% 12%,#2f5c4f 0,transparent 43%),linear-gradient(120deg,#102a26,#183a33);color:#fff;padding:56px max(24px,calc((100vw - 1360px)/2));border-bottom:7px solid var(--gold)}.hero h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,84px);line-height:1.05;margin:8px 0 12px;letter-spacing:-1px}.hero .subtitle{max-width:740px;color:#dbe3d9;font-size:clamp(18px,3vw,25px);margin:0 0 20px}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:750;text-transform:uppercase;color:var(--gold);margin:0}.hero .eyebrow{color:#e1c487}.hero .small{color:#d0d9ce}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:30px 0 0;max-width:1200px}.metrics article{border:1px solid #ffffff30;background:#ffffff0a;border-radius:12px;padding:16px}.metrics strong{font-size:clamp(20px,3vw,32px);display:block;line-height:1.13;color:#f5d89c}.metrics span{display:block;color:#e1e9e0;line-height:1.35;margin-top:8px;font-size:13px}.shell{max-width:1360px;margin:auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding:34px 24px 56px}.nav{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;padding:18px 12px 18px 0;border-right:1px solid var(--line)}.nav a{display:block;text-decoration:none;font-size:13.5px;font-weight:650;padding:8px 10px;border-radius:6px;margin-bottom:5px;color:var(--green);line-height:1.35}.nav a:hover{background:#e6e9df}.nav p{padding:0 10px}.nav a.highlight{border:1px solid var(--gold);background:#fffbec}.report{min-width:0;max-width:1060px}.report h1{font-family:Georgia,serif;font-size:clamp(29px,4vw,42px);line-height:1.14;margin:48px 0 17px;color:var(--dark);font-weight:normal;scroll-margin-top:25px}.report h1:first-child{margin-top:0}.report h2{font-size:23px;line-height:1.24;color:var(--green);margin-top:34px;margin-bottom:13px;scroll-margin-top:25px}.report h3{font-size:18px;line-height:1.3;color:#376256;margin:22px 0 9px}.report p{margin:0 0 14px}.report li{margin:6px 0}.report hr{border:0;border-top:2px solid var(--line);margin:44px 0}.table-scroll{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:10px;background:#fff;margin:16px 0 25px;box-shadow:0 4px 12px #17272107}table{border-collapse:collapse;width:100%;min-width:580px;table-layout:auto;font-size:14px;line-height:1.45;text-align:left}th{background:var(--dark);color:white;padding:12px 14px;vertical-align:top;font-weight:650}td{border-top:1px solid #e4e5dd;padding:12px 14px;vertical-align:top;overflow-wrap:break-word}tr.even{background:#f6f7f2}td strong{color:var(--dark)}.visual{border:1px solid #c7d5c9;background:#fff;border-radius:14px;padding:22px;margin:28px 0;box-shadow:var(--shadow)}.visual h3,.visual h2{margin-top:0}.small{font-size:12px!important;color:var(--muted);line-height:1.45}.bars,.comparison{display:grid;gap:12px;margin:20px 0}.barrow{display:grid;grid-template-columns:105px minmax(60px,1fr) 105px;align-items:center;gap:12px;font-size:13px}.barrow b{text-align:right;font-variant-numeric:tabular-nums}.rail{height:13px;background:#e8eee8;border-radius:7px;overflow:hidden}.rail i{height:100%;display:block;background:linear-gradient(90deg,#2b7463,#7b9e75);border-radius:7px;transition:width .2s}.rail i.cost{background:linear-gradient(90deg,#c88a42,#e4bc76)}.calculator{margin-top:30px;scroll-margin-top:20px}.calc-heading h2{margin:8px 0 10px}.calc-heading p{max-width:760px}.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}button{border:1px solid #aabbac;background:#f3f8f4;color:#1d544a;border-radius:8px;padding:9px 12px;font-weight:650;cursor:pointer}button:hover,button:focus{background:#dfebe2;border-color:#55796b}.tick{font-weight:650;display:flex;align-items:center;gap:8px;margin:10px 0 20px}.tick input{width:18px;height:18px;accent-color:var(--green)}.inputs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.inputs label{font-size:12px;font-weight:700;line-height:1.35;min-width:0}.inputs input{width:100%;font:inherit;font-size:16px;border:1px solid #aebdb0;border-radius:7px;padding:10px;margin-top:7px;background:#fff;color:var(--ink)}.inputs input:focus{outline:2px solid #739b84;outline-offset:2px}.results{margin:22px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.results div{background:#eff4ee;border:1px solid #d7e3d6;border-radius:10px;padding:12px;min-width:0}.results span{font-size:12px;font-weight:700;color:#415d4d;display:block;line-height:1.3}.results strong{font-size:clamp(19px,3vw,28px);display:block;line-height:1.2;margin:8px 0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.results small{font-size:11px;color:#52645a;display:block;line-height:1.35}.neg{color:var(--red)}.pos{color:#146143}.foot{max-width:1360px;margin:auto;border-top:1px solid var(--line);padding:25px 24px;color:var(--muted);font-size:13px}.foot b{color:var(--green)}@media(max-width:860px){.shell{grid-template-columns:1fr;padding:25px 16px}.nav{position:relative;top:auto;max-height:none;border:0;border-bottom:1px solid var(--line);padding:0 0 10px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px}.nav .eyebrow{grid-column:1/-1}.metrics{grid-template-columns:repeat(2,1fr)}.inputs{grid-template-columns:repeat(2,1fr)}.results{grid-template-columns:repeat(2,1fr)}.header.hero{padding:35px 16px}.visual{padding:15px}.barrow{grid-template-columns:85px minmax(35px,1fr) 82px;gap:7px;font-size:12px}}@media(max-width:420px){.metrics article{padding:12px}.report{font-size:14.5px}.presets button{font-size:11px}.results strong{font-size:20px}.nav a{font-size:12px}}@media print{body{background:white;color:#000;font-size:11pt}.nav,.presets,.tick,.inputs,.calculator .small,.comparison{display:none}.shell{display:block;padding:0}.hero{color:black!important;background:white!important;padding:12px!important;border-bottom:2px solid #aaa!important}.hero h1,.hero p,.metrics span,.metrics strong{color:#172721!important}.metrics article{border:1px solid #aaa}.report h1{break-after:avoid}.table-scroll{overflow:visible;box-shadow:none}table{min-width:0;font-size:9pt;break-inside:auto}tr{break-inside:avoid}th{background:#ddd;color:black}.visual{box-shadow:none;break-inside:avoid}a{color:#333}.foot{display:none}}
+</style></head><body>
+<header class="hero"><p class="eyebrow">Private strategic briefing · 28 DEC 2026 · CHANAKYA</p><h1>Shastra on Screen</h1><p class="subtitle">A feasibility study for a cinematic, source-led Indian philosophy media studio.</p><p class="small">Recommendation: validate the audience, production craft and unit economics before scaling.</p><div class="metrics"><article><strong>PILOT</strong><span>Strategic decision</span></article><article><strong>6 episodes</strong><span>90-day test, subject to first-month gate</span></article><article><strong>₹15K</strong><span>Proposed total cap; aim below ₹10K</span></article><article><strong>₹0</strong><span>Assumed pilot revenue</span></article></div></header>
+<div class="shell"><nav class="nav" aria-label="Report contents"><p class="eyebrow">REPORT CONTENTS</p><a href="#executive-verdict">01 · Executive verdict</a><a href="#product-audience-and-competitive-landscape">02 · Product, audience and competitive landscape</a><a href="#editorial-design-choose-the-first-granth">03 · Editorial design: choose the first granth</a><a href="#the-cinematic-production-system">04 · The cinematic production system</a><a href="#platform-strategy-and-monetization">05 · Platform strategy and monetization</a><a href="#financial-analysis-india-inr">06 · Financial analysis | India, INR</a><a href="#validation-plan-and-decision-gates">07 · Validation plan and decision gates</a><a href="#strategic-fit-what-this-could-become">08 · Strategic fit: what this could become</a><a class="highlight" href="#calculator">↗ Interactive financial model</a></nav><main class="report"><h1 id="executive-verdict">01 · Executive verdict</h1>
+<p><strong>Recommend: PILOT, not a full launch investment.</strong> This is a commercially credible concept with genuine cultural value, but it is neither a blue-ocean category nor a proven income source. An original, source-led cinematic learning series is a better proposition than an anonymous, automated devotional video factory.</p>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Strategic dimension</th>
+<th>Assessment</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Social value</td>
+<td>High</td>
+<td>Accessible Indian philosophical knowledge; family-friendly, non-childish learning</td>
+</tr>
+<tr class="even">
+<td>Evidence of audience demand</td>
+<td>Moderate–high</td>
+<td>Close competitors have achieved six-figure views on the exact texts and narrative themes</td>
+</tr>
+<tr class="odd">
+<td>Competition</td>
+<td>High</td>
+<td>Scripture series, cinematic animation, devotional films, spiritual teachers and short-form substitutes already exist</td>
+</tr>
+<tr class="even">
+<td>Technical feasibility</td>
+<td>High</td>
+<td>Cinematic stills, 2.5D parallax, strong audio and selective motion are achievable on the existing Mac</td>
+</tr>
+<tr class="odd">
+<td>Early financial potential</td>
+<td>Uncertain</td>
+<td>Audience building, monetization qualification, retention and production hours dominate the result</td>
+</tr>
+<tr class="even">
+<td>Long-term asset potential</td>
+<td>Promising</td>
+<td>Original script catalogue, recurring characters, brand, trusted audience and owned study materials</td>
+</tr>
+<tr class="odd">
+<td>Fit for two founders alongside job preparation</td>
+<td>Good <strong>if controlled</strong></td>
+<td>One quality episode every two weeks is more sensible than attempting daily production</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Decision:</strong> Set a 90-day experiment with six original long-form episodes, 12–18 carefully edited short clips and a first-month gate. Use the existing MacBook Air and current ChatGPT subscription. Start free/low-cost; authorize a ₹15,000 maximum pilot envelope (proposed, not a spend commitment), with a target outlay below ₹10,000. Spend more only when a defined production bottleneck or demand signal justifies it. Assume zero revenue in the pilot.</p>
+<p><strong>Biggest strategic insight:</strong> do not position yourselves as two people making AI videos. Position yourselves as a modern Indian philosophy <strong>editorial studio</strong> that uses AI for production. The product is comprehension and a memorable story, not synthetic pixels. AI makes entry cheaper; that also makes competitors easier to create.</p>
+<p><strong>What would change my view:</strong> if intended viewers consistently leave early, do not return for the next episode, and cannot recall the idea after watching even after two substantive iterations, stop or redesign. If retention, repeat viewing and production efficiency improve together, invest further. Large views alone are insufficient if the economics or editorial integrity are poor.</p>
+<hr />
+<h1 id="product-audience-and-competitive-landscape">02 · Product, audience and competitive landscape</h1>
+<h2 id="the-proposition">The proposition</h2>
+<p>A cinematic, source-grounded Hindi/Hinglish series that explains one granth at a time, section by section. Narrator + recurring characters; audio-first storytelling, thoughtful visual tableaux, subtle parallax and deliberately paced motion. Integrate the original text, traditional interpretations, modern analogies and a reflective question, while explicitly labelling which is which.</p>
+<p>Primary audience hypothesis: time-poor adults (roughly 18–45) curious about Indian philosophy, including urban professionals, students, parents and Hindi-understanding viewers beyond India. Secondary audiences: families watching together, serious introductory Sanskrit learners and a diaspora audience through quality English subtitles. It is family-accessible, not explicitly a children’s product. Validate these hypotheses rather than assuming everyone is the audience.</p>
+<p>Use conversational <strong>Hindi as the core language</strong>, with natural Hinglish for modern examples. Keep Sanskrit verses and key terms accurate; translate them clearly. Start with one audio track, Hindi captions and English subtitles; consider additional dubbing only after traction. <a href="https://blog.youtube/news-and-events/multi-language-audio/">YouTube’s own multilingual-audio experience</a> is encouraging, not a forecast for this channel.</p>
+<h2 id="demand-evidence-and-market-context">Demand evidence and market context</h2>
+<p>YouTube’s CEO reported at WAVES in May 2025 that more than 100 million Indian channels uploaded within the preceding year, over 15,000 had crossed 1 million subscribers, and ₹21,000 crore had been paid to Indian creators, artists and media companies over three years. This is evidence of a substantial ecosystem, <strong>not</strong> the addressable market or earnings of this idea. <a href="https://blog.youtube/news-and-events/neal-mohan-creator-economy-waves-2025/">Official YouTube statement</a>. Google India reported roughly 650 million monthly logged-in Indian Shorts viewers in its 2025 creator-economy update; Meta’s 2026 commissioned survey of more than 4,000 respondents across 23 cities found high daily short-video consumption. Neither identifies how many will study scripture. <a href="https://blog.google/intl/en-in/products/platforms/from-passion-to-profit-the-rise-of-the-contentrepreneur-on-youtube/">Google India</a> · <a href="https://about.fb.com/news/2026/06/reels-is-shaping-indias-video-first-future-across-gen-z-women-bharat/">Meta India survey</a>.</p>
+<p>The more persuasive evidence is the performance of <strong>specific Upanishad stories</strong>, not generic platform scale.</p>
+<h2 id="competitive-intelligence-direct-rivals">Competitive intelligence | Direct rivals</h2>
+<p>Figures are public snapshots retrieved 28 Dec 2026, rounded where platform displays round values. Crawl dates differ; views accrue over different periods. Direct platform pages are preferred; secondary estimates are explicitly identified. No private watch-time, retention, revenue or profitability is available. A view is not a paying customer.</p>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Competitor / medium</th>
+<th>Observed scale &amp; evidence</th>
+<th>Position and implication</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.youtube.com/channel/UCni1qxLRuMbRkqH340lE3pw">Udbhava</a> · YouTube</td>
+<td><strong>32K subs; 26 videos</strong> (Dec 22 crawl). <a href="https://www.youtube.com/watch?v=1sD9HrgWm8w">Nachiketa / Katha</a> 540K views in ~1 month; Chandogya 282K in ~3 weeks; Mandukya 212K in ~1 month; Kena 38K in ~2 weeks; Two Birds metaphor 589K in ~2 months.</td>
+<td>Closest evidence: illustrated, text-anchored philosophical retelling. Already uses narrative and sources. Its sharp performance variation matters as much as the hits. Do not copy visuals, script, titles or delivery.</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.upanishadganga.com/">Upanishad Ganga</a> · YouTube/TV/IG/FB</td>
+<td>52 Hindi live-action episodes; <a href="https://www.youtube.com/watch?v=TuiVHlYeiBg">Episode 1</a> 3.45M views (Dec 23 crawl; long-lived library, not a recent hit); ChinmayaChannel 1.02M subs. Reissue <a href="https://www.youtube.com/watch?v=QEmHapyRfqo">2025</a> ~54.6K views.</td>
+<td>Proof of appetite for structured, Hindi, narrator-led Upanishadic storytelling; institutional trust and production heritage are formidable.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.dharmaweave.com/watch">DharmaWeave</a> · web/YT/IG/FB</td>
+<td><a href="https://www.youtube.com/watch?v=Fok2UptsINk">Gita animated film</a> ~52K views, 112 likes, 16.8K channel subs (Dec 27 crawl); website includes a Nachiketa/Yama film and nine sequential episodes; Gita series.</td>
+<td>Painterly English sacred films, short cuts and owned products. Direct evidence that series plus illustration is not unique. <a href="https://dharmaweave.com/follow">Platforms listed by creator</a>.</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.mahakavyabharat.com/topic/bhagavad-gita/">MAHAKAVYA</a> · web/shorts</td>
+<td>Indexed site describes cinematic Hindi/English Gita chapter-and-shloka content and <a href="https://www.mahakavyabharat.com/shorts/">modern analogy shorts</a>; exact channel metrics not verified.</td>
+<td>Near-identical positioning on Gita: serial teaching and modern examples are not defensible novelty by themselves.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://iskconnews.org/hi/harikatha-studio-launches-animated-bhagavad-gita-web-series/">Harikatha Studio</a> · web/YT</td>
+<td>ISKCON Whitefield announced animated Hindi Gita series in 2024, planned 18 episodes and offered an episode rental; <a href="https://www.youtube.com/watch?v=bKJlk6CKiMY">trailer</a>. Completion and sales unknown.</td>
+<td>Validates organized teaching and experimentation with paid access, not paid demand yet.</td>
+</tr>
+<tr class="even">
+<td><a href="https://play.google.com/store/apps/details?id=com.techbharata.gitavideos">Bhagavad Gita in Videos app</a></td>
+<td>Listing claims 700 verses in 190 short illustrated videos, Hindi/English, ads and paid Pro; 100+ downloads on Dec 26 crawl.</td>
+<td>Completing the content catalogue does not guarantee distribution or adoption.</td>
+</tr>
+</tbody>
+</table></div>
+
+<div class="visual" role="group" aria-labelledby="viewfig">
+<h3 id="viewfig">A close competitor: recent Udbhava view snapshots</h3>
+<p class="small">Views (thousands), rounded; differing publication dates. Direct channel crawl 22 Dec 2026. These are individual video observations, not a growth curve.</p>
+<div class="bars">
+<div class="barrow"><span>Two Birds</span><div class="rail"><i style="width:98.17%"></i></div><b>589K</b></div>
+<div class="barrow"><span>Nachiketa</span><div class="rail"><i style="width:90%"></i></div><b>540K</b></div>
+<div class="barrow"><span>Chandogya</span><div class="rail"><i style="width:47%"></i></div><b>282K</b></div>
+<div class="barrow"><span>Mandukya</span><div class="rail"><i style="width:35.33%"></i></div><b>212K</b></div>
+<div class="barrow"><span>Kena</span><div class="rail"><i style="width:6.33%"></i></div><b>38K</b></div>
+</div><p class="small">Source: <a href="https://www.youtube.com/channel/UCni1qxLRuMbRkqH340lE3pw">Udbhava YouTube channel</a>. Note especially the difference between 589K and 38K: do not project every video from the strongest hit.</p>
+</div>
+<h2 id="adjacent-competition-and-distribution-benchmarks">Adjacent competition and distribution benchmarks</h2>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Channel</th>
+<th>Public scale / example</th>
+<th>Lesson</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.youtube.com/channel/UCFFrZi7IFIEIx4ALGu_Qlgw">Sanatan Legends AI</a></td>
+<td>85.3K subs / 27 uploads (Dec 27); Hanuman/Yamraj ~4.3M in ~9 months; Matsya ~2M in ~7 months; newer examples ~2.1K and 4.7K.</td>
+<td>AI mythic spectacle can achieve reach; wildly uneven results. Differentiate on philosophical understanding, not spectacle alone.</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.youtube.com/channel/UCLjZzIUnt4lPeFJEwk5dqvg">Bhaktavatsal Productions</a></td>
+<td>~187K subs / 46 videos (<a href="https://vidiq.com/youtube-stats/channel/%40bhaktavatsal3/">vidIQ snapshot</a>); <a href="https://www.youtube.com/watch?v=G4wTa3RT1KI">2h Chaitanya film</a> ~1.42M views / 24K likes since July 2026 (Dec 26 crawl).</td>
+<td>Hindi illustrated AI devotional films can sustain attention at scale. It also advertises production services/courses; financial outcomes not known.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.youtube.com/channel/UCuAgBwAkG76PwFX8Ii6dtYQ">HINDU STORIES</a></td>
+<td>1.17M subs / 759 videos (Dec 25); family-friendly moral story ~6.7M, featured collection ~6.6K. <a href="https://vidiq.com/youtube-stats/channel/%40hindustories/about/">Secondary aggregate</a>.</td>
+<td>Children’s/family animation is an adjacent substitute, not the preferred adult visual identity. Large sub counts do not guarantee current views.</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.youtube.com/channel/UCoKdj1lKDAIKslWwBoSQBsg">The Divine Tales</a></td>
+<td>~7.74M subs / 2,651 videos, ~1.25B cumulative views (<a href="https://vidiq.com/youtube-stats/channel/%40thedivinetales/about/">vidIQ Dec 27</a>); recent videos can be much smaller.</td>
+<td>Established epic/Purana/Veda narratives have scale and volume. Avoid attempting to compete on upload frequency.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.youtube.com/c/TheSanskritChannel">The Sanskrit Channel</a></td>
+<td>~1.39M subs (~Oct crawl); <a href="https://www.youtube.com/watch?v=qHZTdoGFK4k">Isha mantra 4</a> ~16.7K views, 587 likes.</td>
+<td>Source-level teaching, mantra explanation and language knowledge. Compete by adding narrative, not by pretending scholarship doesn’t exist.</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.youtube.com/channel/UCeOSWI2qfqVmk5H8xqr1YRg">HinduAcademy</a>; <a href="https://preprod-paf-web.acharyaprashant.org/on-youtube/642d908">Acharya Prashant</a></td>
+<td><a href="https://www.youtube.com/watch?v=Cuc04Og5UAo">Why read the Upanishads</a> ~842K views (2014 upload); Acharya’s Katha exposition ~1.8M on indexed official page.</td>
+<td>A teacher-led approach competes for the same philosophical curiosity. Modern relevance and depth matter.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.youtube.com/channel/UCfH_Hz868iwzA7g36NyBX1A">Project SHIVOHAM</a></td>
+<td>~475K subs, ~30.9M cumulative views (<a href="https://vidiq.com/youtube-stats/channel/%40projectshivoham/">secondary snapshot</a>, Dec 27).</td>
+<td>Research-led visual documentaries are a quality benchmark.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="instagram-and-facebook">Instagram and Facebook</h3>
+<p>These platforms have substantial spirituality, animated-story and devotion competition too. However, direct follower counts and recent per-post metrics often could not be reliably retrieved from public pages; that is a <strong>measurement limitation, not an absence of competitors</strong>.</p>
+<ul>
+<li><a href="https://www.instagram.com/upanishadganga_official/">Upanishad Ganga Instagram</a> and <a href="https://www.facebook.com/upanishadganga">Facebook</a>: established series distributes clips beyond YouTube.</li>
+<li><a href="https://dharmaweave.com/follow">DharmaWeave</a> lists both channels among its publishing outlets; Instagram’s 11.7K historical self-reported figure is not a current independently verified count.</li>
+<li><a href="https://www.instagram.com/bhaktavatsal_production/">Bhaktavatsal Productions Instagram</a> accompanies its Hindi films.</li>
+<li><a href="https://bappakibaatein.com/">Bappa Ki Baatein</a> links original mythological animation on <a href="https://www.instagram.com/bappakibaatein">Instagram</a>, <a href="https://www.facebook.com/profile.php?id=61591579224458">Facebook</a> and YouTube. Counts unavailable; the studio also markets brand content.</li>
+<li><a href="https://tryambakmedia.in/work">Tryambak Media case study</a> self-reports <span class="citation" data-cites="manikthinks">@manikthinks</span> 200K followers over two years, a Reel with 4.5M+ views and Gita-app collaborations totaling 150K views. These are marketing claims, not audited results; useful for understanding the relevance-led short-form format, not earnings.</li>
+</ul>
+<h3 id="what-is-actually-defensible">What is actually defensible?</h3>
+<p>No single element (scripture, AI, visuals, Hindi, sequential episodes or modern examples) is unique. The moat is the combination: <strong>recognizable art direction + original editorial voice + a rigorous source-and-corrections standard + a coherent course-like progression + a community that returns to learn</strong>.</p>
+<p>Every episode needs a searchable standalone question and a coherent progression. Numbered episodes alone create friction for new viewers. Use a consistent season/playlist but titles such as <em>Why did Nachiketa refuse Yama’s wealth? | Katha Upanishad, Ep. 2</em>. Test language and packaging, not whether clickbait can generate a single viral hit.</p>
+<p>Avoid manufactured controversies, miracle cures, unsourced conspiracy claims or insisting ancient verses prove modern scientific discoveries. Respect competing philosophical interpretations. The channel should be culturally rooted and intellectually serious; avoid sensational thumbnails that erode trust.</p>
+<hr />
+<h1 id="editorial-design-choose-the-first-granth">03 · Editorial design: choose the first granth</h1>
+<h2 id="which-book-to-launch-with">Which book to launch with?</h2>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Candidate</th>
+<th>Format fit</th>
+<th>Strategic consideration</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Katha Upanishad</strong></td>
+<td>Excellent</td>
+<td>Nachiketa and Yama offer clear voices, tension and memorable metaphors. Two adhyayas, three vallis each create a natural six-part season. Direct competition is strong but demand demonstrable.</td>
+</tr>
+<tr class="even">
+<td>Kena Upanishad</td>
+<td>Excellent second experiment</td>
+<td>A compact inquiry into knowledge and the gods/Yaksha/Uma narrative; compelling but more abstract in early sections. Four sections.</td>
+</tr>
+<tr class="odd">
+<td>Isha Upanishad</td>
+<td>Good for short thematic explorations</td>
+<td>Brief and verse-heavy, less suited to two recurring speakers.</td>
+</tr>
+<tr class="even">
+<td>Bhagavad Gita</td>
+<td>Huge cultural recognition</td>
+<td>Already extremely crowded; 18 chapters/700 verses is a much larger editorial commitment; save until the studio has proven its format.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Recommendation: <strong>Season 1: Nachiketa and Yama</strong>. The question is powerful enough for contemporary curiosity, and the source-based narrative is finite enough to test. Not all Upanishads are dialogues. The <a href="https://vedicheritage.gov.in/upanishads/">IGNCA Vedic Heritage portal</a> is a useful overview, not the only source.</p>
+<h3 id="proposed-six-episode-season-outline">Proposed six-episode season outline</h3>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Episode / source structure</th>
+<th>Audience hook and teaching goal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 · Katha 1.1</td>
+<td>The boy who asked an uncomfortable question, arrived at the abode of Death, and was offered three boons</td>
+</tr>
+<tr class="even">
+<td>2 · 1.2</td>
+<td>The pleasant vs the good (preyas/shreyas); long-term choices, without reducing liberation to productivity</td>
+</tr>
+<tr class="odd">
+<td>3 · 1.3</td>
+<td>Chariot metaphor: body, senses, mind, intellect and the Self; explicit distinction between ancient metaphor and today’s analogy</td>
+</tr>
+<tr class="even">
+<td>4 · 2.1</td>
+<td>Looking inward; what is identity beyond immediate perceptions?</td>
+</tr>
+<tr class="odd">
+<td>5 · 2.2</td>
+<td>Eleven-gated city and unity metaphors; the inquiry about mortality</td>
+</tr>
+<tr class="even">
+<td>6 · 2.3</td>
+<td>Inverted tree, yoga and the close of the dialogue; recap and open reflection</td>
+</tr>
+</tbody>
+</table></div>
+<p>Editorially verify the exact verses, edition numbering and nuances before recording. Some concepts may merit a split episode; do not force every valli into equal duration or distort the text to fit.</p>
+<h3 id="episode-blueprint-68-minutes-proposed">Episode blueprint (6–8 minutes, proposed)</h3>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0:00–0:20</td>
+<td>One emotionally or intellectually gripping question; no long logo animation</td>
+</tr>
+<tr class="even">
+<td>0:20–1:00</td>
+<td>Establish context and the characters</td>
+</tr>
+<tr class="odd">
+<td>1:00–3:30</td>
+<td>Original reconstructed dialogue; cinematic stills and narrator</td>
+</tr>
+<tr class="even">
+<td>3:30–5:20</td>
+<td>Source card, meaning and clearly-labelled interpretive explanation</td>
+</tr>
+<tr class="odd">
+<td>5:20–6:50</td>
+<td>Modern example (a difficult career choice, impulse vs considered judgement, etc.)</td>
+</tr>
+<tr class="even">
+<td>6:50–7:15</td>
+<td>One question for reflection; next episode naturally follows</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sample opening (original narration, not a quote):</strong> “Agar tumhe teen vardaan milen aur ek aisa sawaal ho jiska jawaab maut khud de sakti ho, toh tum kya poochhoge?” Show a small figure at a monumental doorway, cut to a silent, dignified representation of Yama, let the atmosphere and voice create tension. No lip-sync is needed.</p>
+<h3 id="knowledge-editions-and-source-governance">Knowledge, editions and source governance</h3>
+<p>Get a reliable Sanskrit-Hindi reference and at least one independent translation or commentary. The two founders need not become professional Sanskrit scholars before the pilot, but should understand the selected passage deeply enough to answer questions and have doubtful Sanskrit, pronunciation, doctrine and interpretation reviewed by a knowledgeable person.</p>
+<ul>
+<li><strong>Study references:</strong> Gita Press <a href="https://gitapress.org/product/katha-upanishad-sanskrit-text-with-hindi-translation-and-adi-shankaracharya-bhashya-commentary-by-or-language-hindi-or-code-578">Katha Sanskrit-Hindi + Shankara Bhashya</a> SKU 578, listed ₹30; <a href="https://gitapress.org/product/ishadi-nau-upanishad-the-nine-principal-upanishads-with-sanskrit-text-and-hindi-commentary-by-or-language-hindi-or-code-66">Ishadi Nau Upanishads</a> SKU 66, listed ₹120 when checked; availability, taxes/delivery and edition should be verified. Study use only; purchase does not transfer reproduction rights.</li>
+<li>Cross-check with historical editions: <a href="https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_15/Katha-upanishad">Max Müller’s 1884 Katha translation</a>, <a href="https://www.gutenberg.org/ebooks/3283">Swami Paramananda’s 1919 English translation</a>. Their printed original editions are old; still check the source site’s digital transcription/branding terms and jurisdiction. Neither translation is infallible; compare.</li>
+<li>Sanskrit resources: <a href="https://www.sanskrit.nic.in/econtent.php">Central Sanskrit University e-content</a>. <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kathopaniSad.htm">GRETIL transcription</a> is based on a modern edition with noncommercial share-alike terms; use for scholarly verification, not commercial reproduction absent permission. <a href="https://sanskritdocuments.org/doc_upanishhat/katha-kn.pdf">SanskritDocuments</a> has volunteer-file usage restrictions. Source a verified older printed text or appropriately licensed edition; do not assume every internet PDF is freely reusable.</li>
+</ul>
+<p>Use script annotations: <strong>[text + verse ref] / [traditional interpretation and school] / [adapted dialogue] / [our modern analogy]</strong>. Every released video description should state the source, edition, verse range, what is reconstructed, and a way to report corrections. Do not present invented dialogue or AI imagery as actual textual quotations or historical footage. Explain other legitimate readings when relevant (e.g., Vedantic schools); do not flatten metaphysical teachings into business or self-help tips.</p>
+<p>As the venture grows, maintain a private source ledger, rights ledger, corrections log and continuity sheet. These are strategic assets and quality controls, not busywork.</p>
+<p><strong>Rights:</strong> Ancient scripture itself and a modern printed translation/annotation/recording are different works. India’s Copyright Act general literary term is life plus 60 years calculated from the following calendar year; translation/adaptation rights and exceptions vary. <a href="https://copyright.gov.in/Copyright_Act_1957/chapter_iii.html">Copyright Office §14</a> · <a href="https://copyright.gov.in/Copyright_Act_1957/chapter_v.html">§22</a> · <a href="https://copyright.gov.in/Copyright_Act_1957/chapter_xi.html">§52</a>. The educational exception is not a blanket right to read modern copyrighted books aloud in monetized videos. Create original explanations, use clearly cleared assets, independently verify public-domain sources for global distribution, and seek qualified advice if an edition or commercial use is unclear.</p>
+<hr />
+<h1 id="the-cinematic-production-system">04 · The cinematic production system</h1>
+<h2 id="visual-style-what-youre-describing">Visual style: what you’re describing</h2>
+<p>Your reference is <a href="https://www.youtube.com/watch?v=KRWGQ0SHy1E">Joe Vanz — Bring Static Images to Life in DaVinci Resolve with this SIMPLE Trick</a>. The exact page title/description was verified, but its playback/final frames could not be independently inspected in this research. Based on your described effect, the appropriate technique is <strong>cinematic animated stills / a motion comic, using Ken Burns camera movement and layered 2.5D parallax</strong>. The creator also has a <a href="https://www.youtube.com/watch?v=7TeJe0tDx_o">related 3D still tutorial</a>.</p>
+<p>That technique is an excellent decision. Full lip-synced AI animation introduces substantial quality failures: inconsistent characters, uncanny facial expressions, unnatural movement and expensive retries. Your intended experience should feel like a visual audio drama, not an ordinary slideshow.</p>
+<p><strong>Proposed visual grammar</strong> (illustrative, adapt each sequence): 60% carefully eased push/pan/tilt, 25% layered depth/parallax, 10% source cards/diagrams/modern analogy visuals, 5% selective cinematic animation/atmospheric effects. Vary the framing and scene progression. Intentionally hold a powerful image where the dialogue deserves attention.</p>
+<p>A 6–8 minute episode might have 40–65 visual beats, ~22–35 unique still images plus alternate crops, a few source cards and metaphors. Budget 2–3 image candidates per usable still. Quality of movement and timing beats the number of moving objects.</p>
+<h3 id="how-to-produce-the-effect">How to produce the effect</h3>
+<ol type="1">
+<li>Establish a <strong>character bible</strong> for Nachiketa, Yama, supporting characters: age, facial features, proportions, hairstyle, costume, colors, poses, front/profile/three-quarter reference sheet; a visual world guide for light, materials and settings. The design is an illustrative interpretation, not an assertion of historical appearance.</li>
+<li>Generate a low-res storyboard around the recorded voice, then approve only necessary final art. Use the same reference sheet and edit previous images rather than generate each shot independently. QC face/hand/artifact consistency and cultural iconography. AI-generated Devanagari is error-prone: add text as editor overlays.</li>
+<li>In Resolve, use slow eased scaling (e.g. 100→106–110% over 6–10 sec) and slight pan. For rich shots, split complete scene into foreground/midground/background masks or transparent layers. Inpaint obscured regions; overlap layers to hide movement gaps. Move each at different rates. In Fusion use Merge/Transform/keyframes, or ImagePlane3D, Merge3D, Camera3D and Renderer3D. Add subtle depth of field, natural dust/light only where appropriate.</li>
+<li>Design sound before motion. Use narrator and character voices with distinct but natural delivery. Silence, sound effects, atmosphere and dialogue transitions can create immersion. Use original or properly licensed cross-platform audio; avoid copyrighted bhajans or recognizable film music without permission. The audience must understand every word on a mobile phone.</li>
+<li>Use intentional shot-reverse-shot, environments, silhouette cutaways and narrator-led close-ups instead of animating a mouth. Optional 1–2 five-second image-to-video hero shots per episode after consistency is proven. Do not pay to animate the entire runtime.</li>
+<li>Export a standalone 1920×1080 landscape master (24/30 fps, H.264 + AAC, Rec.709), source-checked Hindi captions and English subtitles. Re-compose a separate 1080×1920 vertical cut with correct caption safe-area; do not use a watermarked download of another platform. <a href="https://support.google.com/youtube/answer/1722171">YouTube upload settings</a>.</li>
+</ol>
+<h2 id="macbook-air-m5-32gb-unified-memory-and-512gb-ssd">MacBook Air M5, 32GB unified memory and 512GB SSD</h2>
+<p>Your existing Mac is enough for this business hypothesis. Apple’s M5 Air offers hardware H.264/HEVC/ProRes media support (<a href="https://www.apple.com/in/macbook-air/specs/">Apple specifications</a>); the Mac App Store specifies 16GB RAM for Fusion work (<a href="https://apps.apple.com/in/app/davinci-resolve/id571213070?mt=12">Resolve listing</a>). 1080p editorial projects with 2K stills, short Fusion sequences and proxy/cache workflows are the right starting point. Maintain roughly 80–100GB free for media/caches where possible, backup original artwork, audio, project database/exports and sources. If storage becomes the bottleneck, budget for a portable SSD after measuring usage; no new laptop, GPU, or local heavy AI training needed.</p>
+<p>The Air is fanless; long, complex 4K/3D effects and video generation may slow under sustained load. Use render cache/render-in-place, proxies and cloud generation. A 4K delivery master may be optional later, not a prerequisite for cinematic quality.</p>
+<h2 id="tools-choose-one-from-each-layer-not-all-of-them">Tools | choose one from each layer, not all of them</h2>
+<p>Prices are offers/list prices verified against vendor pages on 28 Dec 2026 or noted otherwise. INR lines are India-listed where available; USD conversion below uses an <strong>illustrative planning FX assumption ₹90/USD</strong>, not a live bank quote. Actual billed exchange rate, tax, card fee, regional availability, credit policies and plan terms may differ. Do not buy annual commitments during validation.</p>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Purpose / option</th>
+<th>Verified pricing or terms</th>
+<th>Recommendation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>DaVinci Resolve Free</strong></td>
+<td>₹0, editing, Fusion, color and Fairlight; UHD up to 60 fps under supported formats. <a href="https://www.blackmagicdesign.com/in/products/davinciresolve">India official</a></td>
+<td>First choice. One integrated pipeline, free official training.</td>
+</tr>
+<tr class="even">
+<td>Resolve Studio</td>
+<td>₹31,980 one-time India list</td>
+<td>Do not buy until a specific Studio-only tool (e.g. processing/advanced effects) pays for itself.</td>
+</tr>
+<tr class="odd">
+<td>Apple Creator Studio</td>
+<td>₹399/mo or ₹3,999/year India; Final Cut Pro, Motion, Pixelmator Pro and Logic Pro; possible 3-month qualifying-Mac trial subject to eligibility. <a href="https://www.apple.com/in/apple-creator-studio/">Apple</a></td>
+<td>Best paid ecosystem alternative on Mac; Motion supports this visual style. Choose instead of Resolve only if faster/easier for the editor. Verify eligibility and trial renewal; don’t learn both.</td>
+</tr>
+<tr class="even">
+<td>Adobe Creative Cloud Pro / Premiere / AE</td>
+<td>India Pro first-year promotion ₹1,199/mo incl tax, regular ₹2,714/mo annual billed monthly; Premiere promo ₹389, regular ₹733.96/mo; AE ₹733.96/mo; verify current commitment/offer. <a href="https://www.adobe.com/in/products/premiere/plans.html">Premiere</a> · <a href="https://www.adobe.com/in/products/aftereffects.html">AE</a></td>
+<td>Powerful but unnecessary for now. After Effects learning effort and annual contract make it a weak initial choice.</td>
+</tr>
+<tr class="odd">
+<td><strong>ChatGPT image generation</strong></td>
+<td>Existing subscription, incremental subscription cost ₹0 if within included quota; API separately billed.</td>
+<td>Start here for image concepts, character bible and consistent reference editing. Existing subscription is not truly free; do not depend on unlimited generations.</td>
+</tr>
+<tr class="even">
+<td>Google Gemini Nano Banana 3 API</td>
+<td>Official 2K output $0.0504/image; 4K $0.113/image, plus input/other charges. <a href="https://ai.google.dev/gemini-api/docs/image-generation">Image docs</a> · <a href="https://ai.google.dev/gemini-api/docs/pricing#gemini-nano-banana-3">Pricing</a></td>
+<td>Useful variable-cost backup and layer separation/reference edits. Measure accepted images per rupee before adding.</td>
+</tr>
+<tr class="odd">
+<td>Midjourney</td>
+<td>Basic $10/mo; Standard $30/mo with Relax image generation, plan restrictions. <a href="https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans">Plans</a></td>
+<td>Attractive art direction if its style wins side-by-side tests. Don’t subscribe on top of another paid image generator by default. Non-stealth tiers can be public; check terms before confidential inputs.</td>
+</tr>
+<tr class="even">
+<td><strong>Own voices or Sarvam AI TTS</strong></td>
+<td>Sarvam V4 Flash ₹2/1,000 chars; v3 ₹3/1,000 excluding GST; usage-based, commercial licensing for eligible credit-consumed outputs. <a href="https://docs.sarvam.ai/api/getting-started/pricing">Pricing</a> · <a href="https://docs.sarvam.ai/api/getting-started/commercial-licensing">Licensing</a></td>
+<td>Try both founders’ voices first (faceless need not mean machine voices). Sarvam Hindi/Hinglish is a cost-efficient alternative. Sanskrit recitation still requires human verification.</td>
+</tr>
+<tr class="odd">
+<td>ElevenLabs</td>
+<td>Starter $6/mo (~30K chars), Creator $22 (~121K), paid commercial-use rights subject to plan. <a href="https://elevenlabs.io/pricing">Prices</a> · <a href="https://elevenlabs.io/docs/help-center/other/what-languages-do-you-support">Languages</a></td>
+<td>Optional voice quality benchmark. Hindi supported; Sanskrit not explicitly listed. Use only licensed voices, no imitation or unconsented cloning.</td>
+</tr>
+<tr class="even">
+<td>Runway</td>
+<td>Standard $15/mo / 625 credits; roughly 125s Gen-4 Turbo or 52s Gen-4.5 raw generation, before retries. <a href="https://app.runwayml.com/pricing?plan=starter-monthly">Pricing</a> · <a href="https://help.runwayml.com/hc/en-us/articles/18927776141715-Usage-rights">Usage rights</a></td>
+<td>Selective hero shots only, if the free still technique is inadequate. No full AI film pipeline.</td>
+</tr>
+<tr class="odd">
+<td>Captions and audio</td>
+<td>Resolve Fairlight, manual source-script SRT captions; <a href="https://github.com/openai/whisper">Whisper</a> open-source for transcription; Sarvam STT ₹0.49/min.</td>
+<td>Hindi/Sanskrit subtitles must be manually checked. Level voices, EQ, duck music. Test on phone and earphones.</td>
+</tr>
+<tr class="even">
+<td>Audio assets</td>
+<td>Original ambience/recordings; <a href="https://support.google.com/youtube/answer/3376882">YouTube Audio Library</a> for eligible YouTube uses; cross-platform licence must be verified separately. <a href="https://pixabay.com/service/terms/">Pixabay terms</a> · <a href="https://www.epidemicsound.com/our-plans/creator-plan/">Epidemic Creator</a> from $9.99/mo billed annually, terms/safelisting.</td>
+<td>Start with genuinely original or cross-platform commercial-sync-cleared audio. Keep proof of rights and avoid unnecessary annual music subscription. Not every “royalty-free” track is claim-free.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="example-ai-input-cost-not-a-subscription-recommendation">Example AI input cost (not a subscription recommendation)</h3>
+<p>For <strong>two</strong> 7-minute episodes/month and ~30 approved stills/episode at 2.5 attempts per approved image, 150 generated images: Gemini 2K output cost 150 × $0.0504 = $7.56 (₹680 at planning FX), plus inputs, taxes and retries not counted. 4K outputs cost $16.95 (₹1,526). Use the existing plan first. Four long episodes/mo might require 250–350 outputs, ~$12.60–17.64 (2K only).</p>
+<p>For two episodes including ~14 minutes of spoken content and 800–1,000 characters/min with 30% regeneration allowance, ~14.5–18.2K chars at V4 = ~₹29–37 before GST. Audio length/retries and voice performance can change this.</p>
+<p>For occasional motion, two five-second generated shots/episode × two episodes × three attempts = 60 generated seconds. Runway Standard Turbo could cover this; 52s of Gen-4.5 would not. <a href="https://dev.runwayml.com/learn/fastest-ai-video-generation-apis">Runway API</a> lists a Turbo example $0.05/s; a full 4×8m/month pipeline with 2x attempts = 3,840s × $0.05 = $192 (~₹17,280) for generated motion alone before other costs. This is the reason NOT to do full synthetic animation.</p>
+<h2 id="production-skills-and-learning-plan">Production skills and learning plan</h2>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Skill</th>
+<th>Why needed</th>
+<th>Practical learning target</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Granth research and Sanskrit literacy</td>
+<td>Source accuracy, credible interpretations</td>
+<td>Read the selected valli from two references; prepare a verse/meaning/script map; expert check disputed points</td>
+</tr>
+<tr class="even">
+<td>Scriptwriting and pedagogy</td>
+<td>Story, tension, precision, contemporary relevance</td>
+<td>6–8 minute narration, strong opening and one concept per visual beat</td>
+</tr>
+<tr class="odd">
+<td>Cinematography/visual continuity</td>
+<td>Mature, coherent art direction</td>
+<td>Composition, shot sizes, lighting, color palette, character and environment sheets</td>
+</tr>
+<tr class="even">
+<td>AI prompt craft and asset editing</td>
+<td>Consistency rather than mass generation</td>
+<td>Learn image reference edits, inpainting, masks; approved-vs-generated image tracking</td>
+</tr>
+<tr class="odd">
+<td>Video editing / Fusion</td>
+<td>Cinematic stills and controlled camera motion</td>
+<td>Edit/Deliver (5–8h), Fusion keyframes/masks/parallax (6–10h) using <a href="https://www.blackmagicdesign.com/in/products/davinciresolve/training">Blackmagic’s free training</a></td>
+</tr>
+<tr class="even">
+<td>Voice direction and audio</td>
+<td>Story immersion, intelligibility</td>
+<td>Performance/character voice tests; Fairlight mixing/captioning (3–5h)</td>
+</tr>
+<tr class="odd">
+<td>AI + QC methods</td>
+<td>Artifacts, Sanskrit accuracy, rights</td>
+<td>4–6h prompt/voice/color/format tests while building a real sequence</td>
+</tr>
+<tr class="even">
+<td>Publishing and analytics</td>
+<td>Audience learning and unit economics</td>
+<td>Thumbnails, title hypotheses, YouTube Studio, subtitles, long-to-short funnels</td>
+</tr>
+</tbody>
+</table></div>
+<p>No paid editing course required for the first experiment. Learn through the actual project. ~18–29 initial learning hours overlap with production; do not spend a month taking tutorials without publishing a test.</p>
+<h3 id="suggested-two-founder-operating-model">Suggested two-founder operating model</h3>
+<p>Whoever enjoys text and teaching leads research, fact-checking, narration/script and sources. Whoever enjoys visuals, audio and tools leads the edit, character bible, animation and publishing. Choose these roles together rather than assuming your wife has any particular skill or availability. Swap QA; both approve the script and final cut. Hire a qualified Sanskrit reviewer as needed, not a whole production team.</p>
+<p>Estimated combined person-hours for a first 6–8 minute episode (not calendar hours):</p>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th style="text-align: right;">First episode</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reading and source verification</td>
+<td style="text-align: right;">3–6h</td>
+</tr>
+<tr class="even">
+<td>Original script and storyboard</td>
+<td style="text-align: right;">2–3h</td>
+</tr>
+<tr class="odd">
+<td>Art generation and selection</td>
+<td style="text-align: right;">4–6h</td>
+</tr>
+<tr class="even">
+<td>Voice recording or TTS direction</td>
+<td style="text-align: right;">1–2h</td>
+</tr>
+<tr class="odd">
+<td>Editing, parallax and audio</td>
+<td style="text-align: right;">5–8h</td>
+</tr>
+<tr class="even">
+<td>Captions, rights and final QA</td>
+<td style="text-align: right;">1.5–3h</td>
+</tr>
+<tr class="odd">
+<td>Thumbnail, publishing and 2–3 short cuts</td>
+<td style="text-align: right;">2–3h</td>
+</tr>
+<tr class="even">
+<td>Total approximate</td>
+<td style="text-align: right;"><strong>19–31h</strong></td>
+</tr>
+<tr class="odd">
+<td>After templates and learning</td>
+<td style="text-align: right;"><strong>12–18h goal</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Track both founders’ combined time, not just whoever edits. Two episodes per month at maturity = 24–36 hours plus administration/review. That is a plausible side venture alongside the job transition if responsibilities and schedule are agreed; first month could be materially heavier. Preserve workload flexibility, not a commitment to slower work.</p>
+<hr />
+<h1 id="platform-strategy-and-monetization">05 · Platform strategy and monetization</h1>
+<h2 id="platform-architecture">Platform architecture</h2>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 30%" />
+<col style="width: 40%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Platform</th>
+<th>Format / funnel</th>
+<th style="text-align: right;">Revenue assumption in pilot</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>YouTube</strong></td>
+<td>Core 6–8 min full episodes; playlists; 2–3 original 30–60s Shorts/ep feeding related full video; searchable titles; bilingual subtitles</td>
+<td style="text-align: right;">₹0</td>
+</tr>
+<tr class="even">
+<td>Instagram</td>
+<td>30–60s standalone Reels that answer one question, captioned; carousel source cards; profile link to full series</td>
+<td style="text-align: right;">₹0</td>
+</tr>
+<tr class="odd">
+<td>Facebook</td>
+<td>Original vertical cuts and occasionally native long edits, if manageable; no watermarks; audience feedback</td>
+<td style="text-align: right;">₹0</td>
+</tr>
+<tr class="even">
+<td>Owned channel later</td>
+<td>Opt-in email/website with study notes and source links, consent and privacy; do not build until audiences request resources</td>
+<td style="text-align: right;">₹0</td>
+</tr>
+</tbody>
+</table></div>
+<p>YouTube is the canonical series platform: long-form supports depth, evergreen discovery and more useful watch-time learning. Use Reels/Shorts/Facebook for discovery and test conversion, not multiple unrelated content operations. Same underlying original intellectual work, distinct platform-appropriate edits with coherent stories. Build brand identity, own original assets and source records independent of platform algorithms.</p>
+<p>When audience behavior indicates demand, consider a free reading guide, original workbook/course, publisher sponsorship, memberships/scholar Q&amp;A or a licensed educational partnership. Start with trust; not merchandise, apps or a paid course before evidence.</p>
+<h2 id="ypp-qualification-and-content-policies-verify-in-studio-before-launch">YPP qualification and content policies | verify in Studio before launch</h2>
+<p>Official India-expanded YouTube Partner Program, subject to review, channel compliance, eligible country, account/security and terms:</p>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Gate</th>
+<th>Audience threshold</th>
+<th>Activity / watch metrics</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Early YPP fan funding &amp; selected features</td>
+<td>500 subs</td>
+<td>3 valid public uploads/90d and 3,000 valid public long-form watch hours/12mo OR 3M valid public Shorts views/90d</td>
+</tr>
+<tr class="even">
+<td>Full ad and Premium revenue sharing</td>
+<td>1,000 subs</td>
+<td>4,000 valid public long-form watch hours/12mo OR 10M valid public Shorts views/90d</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://support.google.com/youtube/answer/13429240">Expanded YPP eligibility and geography</a>. The Shorts feed watch hours do not count toward the long-form watch-hour path; pre-eligibility ads don’t mean the creator earns a share. At an illustrative 3.2 minutes eligible average long-form watch time (8 min × 40%), 3,000 hours requires ~56,250 qualifying views; 4,000 hours requires ~75,000. Subscriber gates are separate. Private/unlisted and some other views do not qualify; actual Studio metrics govern.</p>
+<p>Watch-page partner share 55% of net ad revenue; Shorts share 45% of allocated Creator Pool; fan-funding share 70% of net revenues. <a href="https://support.google.com/youtube/answer/72902">YouTube partner earnings</a> · <a href="https://support.google.com/youtube/answer/12504220">Shorts revenue</a>. Video length of 8+ minutes may qualify for mid-roll placements, not guaranteed ads (<a href="https://support.google.com/youtube/answer/6175006">YouTube Help</a>); do not pad episodes or break immersive dialogue to chase mid-rolls.</p>
+<p><strong>Faceless and AI-assisted does not automatically mean ineligible.</strong> Original, genuinely researched, differentiated teaching, character storytelling and significant creative editing are distinct from mass-produced, minimally varied content, reading other people’s text, or low-value image slideshows. Your format has a real risk if it degenerates into interchangeable AI templates with trivial motion. Use rich audio/narration, original writing, intentional visual explanation, distinct episodes and evidence. No fake authority (including claiming avatars are real teachers), misleading claims or duplicated content. <a href="https://support.google.com/youtube/answer/1311392">YouTube monetization policies</a> · <a href="https://creatoracademy.youtube.com/page/lesson/policy-spam">Spam policy</a>.</p>
+<p>Disclose realistic synthetic or materially altered content when required in Studio; disclosure itself does not remove monetization eligibility. Clearly label all reconstructed scenes and synthetic voices where applicable even when not realism-triggered. <a href="https://support.google.com/youtube/answer/14328491">Altered/synthetic content policy</a>. Family-friendly animation is not automatically made for kids; classify intended audience truthfully. Child-directed content has different restrictions including personalized ads. <a href="https://support.google.com/youtube/answer/9528076">Audience determination</a> · <a href="https://support.google.com/youtube/answer/9527654">Made-for-kids features</a>.</p>
+<p><strong>Meta:</strong> Facebook Content Monetization is invite-only according to <a href="https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/">Meta’s 2026 announcement</a>. Instagram Gifts lists India (<a href="https://srt.facebook.com/help/instagram/523408036294825/">Meta Help</a>), but access, policy compliance, eligibility and product rollout are account-specific. Instagram Subscriptions, branded content and affiliate routes exist, but the current exact thresholds/account access weren’t reliably verified. Meta prioritizes original work and restricts mass-produced and low-value content (<a href="https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/">Facebook originality</a> · <a href="https://srt.facebook.com/help/instagram/512371932629820">Meta monetization rules</a>). The <a href="https://help.instagram.com/2635536099905516">Instagram content monetization policy</a> was not directly retrievable; static/slideshow format risk remains unverified in this check. <strong>Assign ₹0 Meta platform payout in all planning cases</strong>, test account eligibility after real posts, and use Meta as discovery and sponsor leads.</p>
+<p>Paid partnerships/affiliate links must be transparently disclosed. <a href="https://support.google.com/youtube/answer/154235">YouTube policy</a> · <a href="https://www.ascionline.in/wp-content/uploads/guidelines/ASCI_Codes_Guidelines_Book.pdf#page=55">ASCI disclosure guidelines</a>. Keep integrity in the category: avoid unverified claims or sponsors that exploit people’s beliefs.</p>
+<hr />
+<h1 id="financial-analysis-india-inr">06 · Financial analysis | India, INR</h1>
+<h2 id="investment-options">Investment options</h2>
+<p>These are proposed planning envelopes (not vendor quotes or purchased products). Treat subscription costs as incremental where you already subscribe. Include books, scholarly review, asset generation retries, backups, storage and contingency; no need to buy hardware now. Do not conflate an expense allowance with a confirmed seller price.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Scenario</th>
+<th style="text-align: right;">One-time pilot setup allowance</th>
+<th style="text-align: right;">Recurring monthly cash</th>
+<th style="text-align: right;">90-day total</th>
+<th>What it buys</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Lean / recommended first month</strong></td>
+<td style="text-align: right;">₹1,500–3,000</td>
+<td style="text-align: right;">₹500–1,500</td>
+<td style="text-align: right;">₹3,000–7,500</td>
+<td>Existing Mac + ChatGPT, Resolve Free, low-cost TTS/own voices, books/limited QA, small generation or audio allowance</td>
+</tr>
+<tr class="even">
+<td>Standard / after bottleneck proof</td>
+<td style="text-align: right;">₹2,000–7,000</td>
+<td style="text-align: right;">₹3,000–6,000</td>
+<td style="text-align: right;">₹11,000–25,000</td>
+<td>One paid image tool or metered API, better voice if necessary, reviewer/asset buffer; optional paid editor instead of Resolve</td>
+</tr>
+<tr class="odd">
+<td>Premium / only after traction</td>
+<td style="text-align: right;">₹5,000–10,000</td>
+<td style="text-align: right;">₹8,000–15,000</td>
+<td style="text-align: right;">₹29,000–55,000</td>
+<td>Expanded generation, selective motion, paid assets/review; optional Resolve Studio ₹31,980 <strong>additional</strong>, not assumed</td>
+</tr>
+<tr class="even">
+<td>Optional external storage</td>
+<td style="text-align: right;">₹6,000–10,000 allowance</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">same</td>
+<td>Only if project/cache backup testing justifies; not a verified retail quote</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Proposed approval gate:</strong> First 30 days ₹5,000 cap and one prototype/2 episodes. If production and audience feedback pass, extend to 90 days with ₹15,000 total cap. ₹20–30K only if you both explicitly decide the standard path merits it. These limits are proposals; no actual spend authorized.</p>
+<p>More software will not rescue weak content. Use the same paid tool for sensitivity comparisons. If first month reveals text QA is the bottleneck, redirect spend from image generation to a knowledgeable reviewer.</p>
+
+<section id="calculator" class="visual calculator" aria-labelledby="calc-title">
+  <div class="calc-heading"><p class="eyebrow">DECISION TOOL · editable assumptions</p><h2 id="calc-title">Monthly economics calculator</h2><p>Simulate post-approval ads/Premium receipts and cash versus opportunity-cost break-even. Defaults reproduce the 100K long + 1M Shorts base scenario. Select pre-YPP for a realistic zero-ads pilot. Other revenue is a net incremental input, not a prediction.</p></div>
+  <div class="presets" aria-label="Scenario presets">
+    <button data-case="pilot" type="button">Pre-YPP · pilot</button>
+    <button data-case="conservative" type="button">Low yield</button>
+    <button data-case="base" type="button">Base case</button>
+    <button data-case="upside" type="button">High yield</button>
+    <button data-case="scale" type="button">Scale traffic</button>
+  </div>
+  <label class="tick"><input id="qualified" type="checkbox" checked> Channel approved for full ad monetization</label>
+  <div class="inputs">
+    <label>Monthly long-form views<input id="lv" type="number" min="0" step="1000" value="100000"></label>
+    <label>Monthly eligible Shorts views<input id="sv" type="number" min="0" step="10000" value="1000000"></label>
+    <label>Long-form yield / 1,000 (₹)<input id="lr" type="number" min="0" step="1" value="50"></label>
+    <label>Shorts yield / 1,000 (₹)<input id="sr" type="number" min="0" step=".1" value="1.5"></label>
+    <label>Monthly cash cost (₹)<input id="cash" type="number" min="0" step="100" value="6000"></label>
+    <label>Other net monthly receipt (₹)<input id="other" type="number" min="0" step="100" value="0"></label>
+    <label>Joint founder hours / month<input id="hours" type="number" min="0" step="1" value="40"></label>
+    <label>Opportunity cost / hour (₹)<input id="rate" type="number" min="0" step="50" value="500"></label>
+  </div>
+  <div class="results" aria-live="polite">
+    <div><span>Revenue</span><strong id="earn">₹6,500</strong><small>Ads/Premium + other</small></div>
+    <div><span>Cash surplus / loss</span><strong id="cashResult">₹500</strong><small>Before tax and startup recovery</small></div>
+    <div><span>Economic surplus / loss</span><strong id="econResult">−₹19,500</strong><small>After valuing founder time</small></div>
+    <div><span>Cash break-even long views</span><strong id="cashBE">90,000</strong><small>At entered Shorts/other receipts</small></div>
+    <div><span>Economic break-even long views</span><strong id="econBE">4,90,000</strong><small>At entered Shorts/other receipts</small></div>
+    <div><span>Cash + founder time</span><strong id="totalCost">₹26,000</strong><small>Full modeled monthly cost</small></div>
+  </div>
+  <div class="comparison" aria-label="Revenue relative to costs">
+    <div class="barrow"><span>Revenue</span><div class="rail"><i id="rbar" style="width:25%"></i></div><b id="rbtext">₹6,500</b></div>
+    <div class="barrow"><span>Cash cost</span><div class="rail"><i id="cbar" class="cost" style="width:23.1%"></i></div><b id="cbtext">₹6,000</b></div>
+    <div class="barrow"><span>Economic cost</span><div class="rail"><i id="ebar" class="cost" style="width:100%"></i></div><b id="ebtext">₹26,000</b></div>
+  </div>
+  <p class="small">Break-even views = max(0, cost − Shorts receipts − other net receipts) ÷ long-form yield × 1,000. Before full YPP ad approval or with zero long yield, an ads-only shortfall has no finite long-view break-even. This model excludes tax, upfront startup investment and unrecovered capital. No automatic saves or external requests.</p>
+  <noscript>JavaScript is disabled. Use the scenario tables below; the prefilled calculator values remain visible.</noscript>
+</section>
+<h2 id="ad-revenue-scenarios-post-ypp-only">Ad revenue scenarios (post-YPP only)</h2>
+<p>There is no verified official India-specific RPM for this precise channel niche. Actual revenue depends on audience geography, season, advertiser demand, platform eligibility, traffic quality and content. The following <strong>hypothetical net creator ad/Premium revenue per 1,000 modeled views</strong> tests feasibility; it is not an estimate of a competitor’s earnings or a guarantee.</p>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 36%" />
+<col style="width: 36%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Scenario</th>
+<th style="text-align: right;">Long-form yield ₹ / 1,000</th>
+<th style="text-align: right;">Shorts yield ₹ / 1,000 eligible engaged views</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Low</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">0.50</td>
+</tr>
+<tr class="even">
+<td>Base assumption</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">1.50</td>
+</tr>
+<tr class="odd">
+<td>High</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">4.00</td>
+</tr>
+</tbody>
+</table></div>
+<p>Formula: monthly ad-related receipts = long views ÷ 1,000 × long yield + Shorts eligible engaged views ÷ 1,000 × Shorts yield. These are already assumed <strong>creator-side</strong> yields after platform revenue share; do not multiply by share again. YouTube Analytics RPM can include other revenue types; for this exercise isolate ads/Premium so sources aren’t double-counted. <a href="https://support.google.com/youtube/answer/9314357">RPM definitions</a>.</p>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Monthly long views</th>
+<th style="text-align: right;">Monthly Shorts views</th>
+<th style="text-align: right;">Low revenue</th>
+<th style="text-align: right;">Base revenue</th>
+<th style="text-align: right;">High revenue</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">10K</td>
+<td style="text-align: right;">100K</td>
+<td style="text-align: right;">₹250</td>
+<td style="text-align: right;">₹650</td>
+<td style="text-align: right;">₹1,400</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">100K</td>
+<td style="text-align: right;">1M</td>
+<td style="text-align: right;">₹2,500</td>
+<td style="text-align: right;">₹6,500</td>
+<td style="text-align: right;">₹14,000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">500K</td>
+<td style="text-align: right;">2M</td>
+<td style="text-align: right;">₹11,000</td>
+<td style="text-align: right;">₹28,000</td>
+<td style="text-align: right;">₹58,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1M</td>
+<td style="text-align: right;">5M</td>
+<td style="text-align: right;">₹22,500</td>
+<td style="text-align: right;">₹57,500</td>
+<td style="text-align: right;">₹1,20,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>Not a trajectory or probability distribution. These are monthly catalog-wide traffic points, <strong>not</strong> per-upload targets. Revenue may be zero or outside the modeled range; especially before review/monetization. Facebook and Instagram revenue assumed zero; sponsor income excluded.</p>
+<h3 id="cash-versus-economic-profitability">Cash versus economic profitability</h3>
+<p>Consider a standard ₹6,000 monthly cash budget. Illustrative opportunity cost for both founders together: 40 person-hours × ₹500 per hour = ₹20,000. ₹500/hr is an analysis input, not a claim about your wage. Fully-loaded monthly economic cost becomes ₹26,000; cash break-even is not the same as a worthwhile return on your time.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th>Break-even target</th>
+<th style="text-align: right;">Low long yield ₹20</th>
+<th style="text-align: right;">Base ₹50</th>
+<th style="text-align: right;">High ₹100</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>₹6K cash cost; long views only</td>
+<td style="text-align: right;">300K</td>
+<td style="text-align: right;">120K</td>
+<td style="text-align: right;">60K</td>
+</tr>
+<tr class="even">
+<td>₹26K economic cost; long views only</td>
+<td style="text-align: right;">1.30M</td>
+<td style="text-align: right;">520K</td>
+<td style="text-align: right;">260K</td>
+</tr>
+</tbody>
+</table></div>
+<p>At base assumptions with 1M qualifying Shorts views (=₹1,500), cash break-even needs 90K additional long views/month; economic break-even needs 490K. At 100K longs + 1M Shorts base receipts are ₹6,500, leaving only ₹500 cash surplus and <strong>₹19,500 economic loss</strong> after founder time. At 500K long + 2M Shorts, ₹28K base receipts exceed cash costs by ₹22K and economic cost by ₹2K, before tax, capital recovery and other fees.</p>
+<p>An illustrative ₹15K pilot sunk cost would require an additional ₹15K recovery over time; not a reason to keep a weak business alive. If actual cash expense ₹2K/mo, base long-only break-even = 40K views after YPP; if ₹10K/mo = 200K. Your actual analytics will replace these inputs later.</p>
+<h2 id="beyond-ads-upside-hypotheses-not-promises">Beyond ads | upside hypotheses, not promises</h2>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Route</th>
+<th>Example arithmetic (only if actually converted)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Publisher or ethical cultural/education sponsorship</td>
+<td>One ₹10,000 sponsor slot → ₹10,000 gross before fulfillment/tax; no assumed deal</td>
+</tr>
+<tr class="even">
+<td>Memberships or scholar Q&amp;A</td>
+<td>100 members × illustrative ₹100 net revenue basis × 70% partner share ≈ ₹7,000; actual charges/taxes/terms vary</td>
+</tr>
+<tr class="odd">
+<td>Book affiliate links</td>
+<td>50 attributable purchases × ₹50 realized commission = ₹2,500; zero until actual conversions</td>
+</tr>
+<tr class="even">
+<td>Original study workbook</td>
+<td>50 paid purchases × ₹120 net contribution after payment and delivery costs = ₹6,000</td>
+</tr>
+<tr class="odd">
+<td>Licensed mini-course or institutional educational partnerships</td>
+<td>Longer-term B2B opportunity; validate learning outcomes, permission/rights and willingness to pay before building</td>
+</tr>
+</tbody>
+</table></div>
+<p>Do not add all five to a forecast. Test one model at a time after audience trust emerges. Ads monetize attention; owned educational products and credible partnerships can ultimately monetize genuine learning value. Strong distribution and quality original IP matter more than selling prematurely.</p>
+<p>YouTube’s overall payouts are high, but the income distribution is skewed: <a href="https://www.creatoriq.com/press/releases/creatoriq-state-of-creators-report-2026">CreatorIQ’s 2026 global survey</a> of 5,095 creators reported 67% earning less than US$10K/year and 62% not making creation their main income. This is global, not an India scripture-channel benchmark. It supports treating the project as an experiment while securing the new job.</p>
+<hr />
+<h1 id="validation-plan-and-decision-gates">07 · Validation plan and decision gates</h1>
+<h2 id="first-7-days-proof-of-craft">First 7 days: proof of craft</h2>
+<ul>
+<li>Agree on one language, editorial position and who owns each part of the workflow.</li>
+<li>Read Katha 1.1 from two sources. Choose one passage and write the narration/attribution.</li>
+<li>Create the reference sheet for two characters and one environment.</li>
+<li>Produce one <strong>60–90 second private prototype</strong> using Resolve Free, 6–10 stills, gentle parallax and two characters + narration. Compare one version using simple pan/zoom with one layered version; judge whether the extra motion truly improves immersion.</li>
+<li>Show ~10 intended adult viewers (not only friends who will praise you) two cuts/two voice options privately, with permission. Ask what they understood, when attention dropped, if the character looked consistent, whether they would watch the next segment and whether source attribution felt credible.</li>
+</ul>
+<p>The decision is whether the studio can deliver a high-quality repeatable artifact, not whether the first render looks expensive. No public-channel claims from this sample.</p>
+<h2 id="days-830-minimum-viable-season">Days 8–30: minimum viable season</h2>
+<p>Make and publish two long episodes plus 4–6 original short cuts, if approved. Test standalone titles and consistent series packaging. Keep first video simple; do not add expensive effects. Log actual combined hours, raw generation attempts, final seconds, correction requests and costs. Allocate production responsibilities around career preparation without sacrificing the main objective.</p>
+<h2 id="days-3160-improve-the-bottleneck">Days 31–60: improve the bottleneck</h2>
+<p>If early retention is weak, revise script and opening; if image consistency is weak, simplify art direction or use an approved reference workflow; if no impressions, test packaging/distribution and don’t confuse lack of exposure with lack of demand. Produce episodes 3–4 and their shorts. Try an optional source-note download only if viewers ask.</p>
+<h2 id="days-6190-verify-repeat-demand">Days 61–90: verify repeat demand</h2>
+<p>Publish episodes 5–6 with refined visuals, compare the first and last cohort, and assess returning viewers, next-episode interest, production hours, audience comments and actual cash cost. Decide whether to continue the next season, adjust language/format or stop. Do not buy more subscriptions merely because the 90 days are up.</p>
+<h3 id="suggested-internal-validation-thresholds-not-platform-standards">Suggested internal validation thresholds (not platform standards)</h3>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Working success signal</th>
+<th>What to do if it fails</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Editorial correctness</td>
+<td>100% source cards tied to verified verses; no unresolved serious claims or rights issues</td>
+<td>Pause publishing and correct; draw on stronger review</td>
+</tr>
+<tr class="even">
+<td>Intro retention</td>
+<td>Aim ≥50% after 30s (stretch goal 65%), at least 3 long episodes with ≥100 views each</td>
+<td>Cut lengthy logo/intro; lead with compelling question; watch blind test</td>
+</tr>
+<tr class="odd">
+<td>Average percentage viewed</td>
+<td>≥35% for 6–8m; improve toward 40%+</td>
+<td>Rework narrative beats and audio, remove unnecessary filler</td>
+</tr>
+<tr class="even">
+<td>Packaging and distribution</td>
+<td>Track impressions and CTR by traffic source; illustrative 4% internal testing threshold, not universal</td>
+<td>Test thumbnails/titles; low impressions alone cannot reject demand</td>
+</tr>
+<tr class="odd">
+<td>Repeat learning</td>
+<td>Rising returning viewers, next-episode clicks and meaningful questions across multiple episodes (not from friends alone)</td>
+<td>Improve season continuity and questions; compare standalone value</td>
+</tr>
+<tr class="even">
+<td>Production efficiency</td>
+<td>12–18 joint hours/episode after learning; no escalating retries; outlay within cap</td>
+<td>Simplify visual effects, change workflow or cadence</td>
+</tr>
+<tr class="odd">
+<td>Learning evidence</td>
+<td>Most prototype viewers can explain the core idea in their own words</td>
+<td>Rewrite explanation; do not chase visual novelty</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://support.google.com/youtube/answer/9314415">YouTube retention report guidance</a> · <a href="https://support.google.com/youtube/answer/12942217">Intro metric</a>. Treat low sample sizes and new-channel volatility carefully. Look at cohorts and multiple episodes, not one viral clip.</p>
+<ul>
+<li><strong>GO:</strong> Source accuracy + sustainable production + improving meaningful audience behavior. Continue another season with defined budget; no guarantee of monetization.</li>
+<li><strong>REVISE:</strong> Content lands but reach is low, or audience appreciates story but doesn’t continue. Test one major variable at a time; avoid changing everything simultaneously.</li>
+<li><strong>STOP/PAUSE:</strong> After at least two substantive revisions and meaningful exposure, viewers still do not retain or return, rights/accuracy challenges remain unresolved, or cost/time threatens the founders’ primary priorities. Stop regardless of sunk costs.</li>
+</ul>
+<hr />
+<h1 id="strategic-fit-what-this-could-become">08 · Strategic fit: what this could become</h1>
+<p>For the long-term institution-building ambition, this is a potentially valuable <strong>owned intellectual property and audience asset</strong>. A brand with trusted, source-verified cultural education could expand into translations, educational materials, curated dialogue experiences, partnerships and eventually a studio with collaborators. That is different from short-term social visibility, and it is not a shortcut to influence.</p>
+<p>Build the catalogue and community because you can create genuine value. Keep social impact, business profitability and wealth creation separate scorecards. A useful channel can be worth pursuing even with modest earnings if both founders knowingly value its mission; a profitable channel can still fail editorially if it sacrifices fidelity. Do not confuse the two.</p>
+<p><strong>My recommended next move:</strong> one private 60–90 second pilot; prove the style, voice and intellectual quality using existing resources; then decide whether to give it a 90-day budget. I would not buy Resolve Studio, full-video AI generation, expensive workstation upgrades or a suite of yearly subscriptions.</p>
+<p>The single most important unresolved choice is not the editor. It is whether the channel will be primarily a <strong>philosophical learning experience</strong> or a <strong>devotional storytelling entertainment experience</strong>. Both have audiences, but different expectations, success metrics and positioning. This report recommends philosophical learning presented as cinematic storytelling, without compromising the metaphysical context.</p>
+<p><strong>Research scope:</strong> representative competitor samples across public YouTube, Instagram, Facebook and owned sites; current platform and vendor documentation plus transparent planning assumptions. Investigation does not establish full market size, competitor earnings, your actual RPM, reviewer rates, a guaranteed subscriber count, or the final appearance of the reference video. No channels created, purchases made, repository modifications, outreach, or recurring tasks. The proposed schedule, budgets and release gates are recommendations for your review.</p>
+</main></div>
+<footer class="foot"><b>CHANAKYA · PRIVATE</b> &nbsp; | &nbsp; All thresholds and model inputs are planning assumptions; report sources are linked inline. No external modifications or purchases were made.</footer><script>
+(function(){
+const $=id=>document.getElementById(id), n=id=>Math.max(0,Number($(id).value)||0), fmt=x=>Math.round(x).toLocaleString('en-IN'), rs=x=>(x<0?'−':'')+'₹'+fmt(Math.abs(x));
+const inputs=['lv','sv','lr','sr','cash','other','hours','rate'];
+function update(){
+ const qual=$('qualified').checked, long=n('lv'), sh=n('sv'), lr=n('lr'), sr=n('sr'), c=n('cash'), o=n('other'), e=c+n('hours')*n('rate');
+ const shorts=qual?sh*sr/1000:0, a=qual?long*lr/1000:0, rev=a+shorts+o;
+ const breakeven=cost=>cost-shorts-o<=0?'0':(!qual||lr===0?'Not reachable':fmt(Math.ceil((cost-shorts-o)*1000/lr)));
+ $('earn').textContent=rs(rev); $('cashResult').textContent=rs(rev-c); $('cashResult').className=rev<c?'neg':'pos';
+ $('econResult').textContent=rs(rev-e); $('econResult').className=rev<e?'neg':'pos';
+ $('cashBE').textContent=breakeven(c);$('econBE').textContent=breakeven(e);$('totalCost').textContent=rs(e);
+ const max=Math.max(1,rev,c,e);[['rbar','rbtext',rev],['cbar','cbtext',c],['ebar','ebtext',e]].forEach(([b,v,x])=>{$(b).style.width=(x/max*100)+'%';$(v).textContent=rs(x);});
+}
+inputs.forEach(i=>$(i).addEventListener('input',update));$('qualified').addEventListener('change',update);
+const presets={pilot:{lv:10000,sv:100000,lr:50,sr:1.5,cash:1500,other:0,hours:40,rate:500,qualified:false},conservative:{lv:100000,sv:1000000,lr:20,sr:.5,cash:6000,other:0,hours:40,rate:500,qualified:true},base:{lv:100000,sv:1000000,lr:50,sr:1.5,cash:6000,other:0,hours:40,rate:500,qualified:true},upside:{lv:100000,sv:1000000,lr:100,sr:4,cash:6000,other:0,hours:40,rate:500,qualified:true},scale:{lv:500000,sv:2000000,lr:50,sr:1.5,cash:6000,other:0,hours:40,rate:500,qualified:true}};
+document.querySelectorAll('[data-case]').forEach(b=>b.addEventListener('click',()=>{let x=presets[b.dataset.case];inputs.forEach(i=>$(i).value=x[i]);$('qualified').checked=x.qualified;update();}));update();
+})();
+</script></body></html>
