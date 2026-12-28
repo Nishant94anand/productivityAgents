@@ -495,3 +495,72 @@ Build the catalogue and community because you can create genuine value. Keep soc
 The single most important unresolved choice is not the editor. It is whether the channel will be primarily a **philosophical learning experience** or a **devotional storytelling entertainment experience**. Both have audiences, but different expectations, success metrics and positioning. This report recommends philosophical learning presented as cinematic storytelling, without compromising the metaphysical context.
 
 **Research scope:** includes SACHIV’s attributed independent review, rechecked vidIQ model methodology/snapshots (not earnings), YouTube MLA and channel architecture, verified current automation-tool constraints, representative competitor samples across public YouTube, Instagram, Facebook and owned sites, and transparent revised planning assumptions. Investigation does not establish full market size, competitor earnings, your actual RPM, reviewer rates, a guaranteed subscriber count, or the final appearance of the reference video. No channels created, purchases made, outreach, or recurring tasks; these two reports are revised for the already approved shared repository. The proposed schedule, budgets and release gates are recommendations for your review.
+
+---
+
+# 09 · Legal boundaries (added by SACHIV, 28 Dec 2026)
+
+**The original Sanskrit text is free for anyone to use; almost everything built on it in the last 60 to 80 years is not.** Keep your own translation, script, voices and pictures, and most legal risk disappears. This section is general information from public sources, not legal advice; the death dates and terms below should be checked by a lawyer before you rely on a particular edition.
+
+## Texts, translations and commentaries
+
+In India, a literary work stays protected for 60 years from the start of the year after the author dies ([Copyright Act, section 22](https://copyright.gov.in/Copyright_Act_1957/chapter_v.html)). A translation or commentary is a new work with its own copyright, even when the Sanskrit underneath is ancient. YouTube’s Content ID and global viewers also bring in US law, where works published before 1931 are now public domain.
+
+| Translator or commentator | Died | Free in India from (estimate) | What you can do |
+| --- | --- | --- | --- |
+| Original Sanskrit, Shankara’s bhashya in Sanskrit | Ancient | Free | Quote, recite and translate freely |
+| Max Müller (Sacred Books of the East) | 1900 | Free | Quote freely in India and the US |
+| Swami Paramananda (1919 English translation) | 1940 | Free | Quote freely in India and the US |
+| Jayadayal Goyandka (Gita Press) | 1965 | Jan 2026 | Likely free, but check that the edition is his own, unrevised text |
+| Hanuman Prasad Poddar (Gita Press) | 1971 | 2032 | Read and learn from it; don’t reproduce |
+| Swami Nikhilananda (Ramakrishna Mission) | 1973 | 2034 | Read; don’t reproduce |
+| S. Radhakrishnan | 1975 | 2036 | Read; don’t reproduce |
+| A. C. Bhaktivedanta Swami Prabhupada (ISKCON) | 1977 | 2038; the trust enforces actively | Read; don’t reproduce |
+| Swami Gambhirananda (Ramakrishna Mission) | 1988 | 2049 | Read; don’t reproduce |
+| Eknath Easwaran | 1999 | 2060 | Read; don’t reproduce |
+| Swami Ramsukhdas (Gita Press) | 2005 | 2066 | Read; don’t reproduce |
+
+**Do:** translate the Sanskrit yourselves, using modern translations only to understand it; credit the editions you consulted; quote a modern translation only in a short line with credit, when you are commenting on it. **Don’t:** read a modern translation or commentary aloud, show its pages, or paraphrase it closely line by line. India’s fair-dealing exception ([section 52](https://copyright.gov.in/Copyright_Act_1957/chapter_xi.html)) is narrow and is not a licence for monetized narration.
+
+## Audio
+
+- **Recitations and bhajans:** the Sanskrit is free, but every recording is protected as a sound recording, and the singer has performer’s rights. Record shlokas yourselves or pay someone under a written agreement that assigns the rights to you.
+- **Music:** a raga is free; a specific composition or recording is not. Use YouTube’s Audio Library (YouTube only), properly licensed stock music, or your own. Never use film songs or popular bhajan tracks.
+- **AI voices:** use only the stock or licensed voices a TTS plan gives you, on a plan that allows commercial use. Indian courts have protected voices as part of personality rights; Bombay High Court held in Arijit Singh’s case (2024) that cloning his voice without permission could itself be a violation ([LiveLaw, Aug 2026](https://www.livelaw.in/articles/regulation-injunction-indian-courts-shaping-india-ai-policy-544519)). Never clone or imitate a known actor, singer or preacher. Cloning your own voices is fine.
+
+## Images and AI art
+
+- **Ownership:** OpenAI’s and Midjourney’s paid terms give you rights in what you generate, but Indian copyright law expects a human author, so purely AI images may not be protectable. Others could copy them. Your scripts, voices and the edited film are clearly yours.
+- **Style and characters:** don’t prompt for a living artist’s style, a studio’s look, or existing characters from TV serials or films.
+- **Deities:** no law bans depicting them, and traditional iconography is safe ground. The risk is a portrayal people read as mocking or obscene; keep depictions respectful and follow established iconography.
+
+## Platform rules
+
+- **YouTube AI disclosure:** required only for realistic content, such as a real person saying something they didn’t or a realistic fake event ([YouTube Help](https://support.google.com/youtube/answer/14328491)). Clearly illustrated, mythological art generally doesn’t need it; disclosing anyway does not hurt monetization, so tick it when unsure.
+- **Inauthentic content:** the July 2026 rule on template-made content and slideshows, covered earlier, is the main monetization risk.
+- **Audience setting:** a family-friendly series is not automatically “made for kids.” Mark it as not made for kids unless children are the main audience, which also keeps comments and personalised ads on.
+- **Meta:** label AI content when Instagram asks; avoid reposting anything with another creator’s watermark.
+
+## Indian law on content
+
+- **Religious feelings:** the Bharatiya Nyaya Sanhita, 2023 punishes deliberate and malicious acts meant to outrage religious feelings (section 299, formerly IPC 295A), promoting enmity between groups (section 196, formerly 153A), and words said with deliberate intent to wound religious feelings (section 302, formerly 298). Genuine, respectful scholarship is not the target, but complaints can still be filed. Present differing schools fairly, avoid comparing religions, and keep politics out.
+- **AI labelling under the IT Rules:** the [2026 amendment](https://www.nishithdesai.com/research-and-articles/hotline/technology-law-analysis/deepfakes-disclosure-and-due-diligence-unpacking-indias-sgi-amendments-15532) (in force Feb 20, 2026) requires labels on AI content that looks real and could pass for a real person or event. The duties fall mainly on platforms; you must answer their AI declaration truthfully. Stylised illustration of mythology probably falls outside, but it is a grey area, so declare when unsure. Platforms must now remove flagged content within 3 hours, so expect fast takedowns if someone complains.
+
+## Name and business setup
+
+- **Trademark:** search the name on IP India first, then file in class 41 (education and entertainment), and later class 9 (digital media) and class 16 (books). E-filing costs ₹4,500 per class for an individual or small business ([IP India](https://www.ipindia.gov.in/pages/trade-marks/learn/forms-and-official-fees)). A generic word like “Upanishad” alone can’t be registered; pair it with a distinctive brand name.
+- **Structure:** start as a sole proprietorship in one founder’s name, which needs no registration. Move to an LLP once there is steady income, a sponsor who wants an entity, or a need to split ownership formally. Either way, put a short written agreement between the two of you on who owns the channel and the content.
+- **GST:** YouTube’s payments come from Google abroad and count as zero-rated exports. Registration is needed once total service turnover crosses ₹20 lakh a year; Indian sponsors then attract 18% GST ([Cleartax](https://cleartax.in/s/gst-on-youtube-income)).
+- **Income tax:** the income is business income in the owner’s name. Submit tax details in AdSense so Google applies the India-US treaty rate on US-viewer earnings; ask a CA which presumptive scheme fits.
+- **Employer policy:** a founder who is employed should check their employer's code of conduct and employment agreement on outside business activities, disclose the venture if required, and keep company time, devices and information out of it. Each founder has to check this personally.
+
+## When a lawyer or CA is worth it
+
+| Need | Who | When |
+| --- | --- | --- |
+| Founders’ agreement, LLP setup | Business lawyer | Before real money comes in |
+| Clearance of any modern edition you want to quote at length | Copyright lawyer | Before using it |
+| Trademark search and filing | Trademark agent | When the name is final |
+| GST, income tax, AdSense tax forms | Chartered accountant | When the channel joins YouTube’s Partner Program |
+| Employer policy questions | Your HR or legal team | Before launch |
+| A legal notice or police complaint | Lawyer, the same day | If it ever happens |
