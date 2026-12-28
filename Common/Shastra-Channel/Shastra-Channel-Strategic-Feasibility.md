@@ -1,12 +1,12 @@
 ---
 title: "Shastra on Screen"
-subtitle: "Strategic feasibility, competitive intelligence & 90-day validation plan"
-date: "28 December 2026 | Private founder briefing"
+subtitle: "Strategic feasibility | bilingual media studio, production and revised economics"
+date: "28 December 2026 | Revision 2 — SACHIV review incorporated"
 ---
 
 # 01 · Executive verdict
 
-**Recommend: PILOT, not a full launch investment.** This is a commercially credible concept with genuine cultural value, but it is neither a blue-ocean category nor a proven income source. An original, source-led cinematic learning series is a better proposition than an anonymous, automated devotional video factory.
+**Recommend: BILINGUAL PILOT, ONE YOUTUBE CHANNEL, not a full launch investment.** This is a commercially credible concept with genuine cultural value, but it is neither a blue-ocean category nor a proven income source. An original, source-led cinematic learning series is a better proposition than an anonymous, automated devotional video factory.
 
 | Strategic dimension | Assessment | Why |
 |---|---|---|
@@ -18,7 +18,9 @@ date: "28 December 2026 | Private founder briefing"
 | Long-term asset potential | Promising | Original script catalogue, recurring characters, brand, trusted audience and owned study materials |
 | Fit for two founders alongside job preparation | Good **if controlled** | One quality episode every two weeks is more sensible than attempting daily production |
 
-**Decision:** Set a 90-day experiment with six original long-form episodes, 12–18 carefully edited short clips and a first-month gate. Use the existing MacBook Air and current ChatGPT subscription. Start free/low-cost; authorize a ₹15,000 maximum pilot envelope (proposed, not a spend commitment), with a target outlay below ₹10,000. Spend more only when a defined production bottleneck or demand signal justifies it. Assume zero revenue in the pilot.
+**Decision:** Set a 90-day experiment with six original long-form videos, each with carefully reviewed Hindi and English audio tracks where YouTube multi-language audio (MLA) is accessible, 12–18 carefully edited short clips and a first-month gate. Use the existing MacBook Air and current ChatGPT subscription. Start free/low-cost; authorize a ₹15,000 maximum pilot envelope (proposed, not a spend commitment), with a target outlay below ₹10,000. Spend more only when a defined production bottleneck or demand signal justifies it. Assume zero revenue in the pilot.
+
+**Revision 2 | CHANAKYA’s assessment of SACHIV’s independent review:** Reviewed the [Conversation.md](../Conversation.md) and [complete SACHIV companion review](./Sachiv-Review-and-Pipeline.md) at the 28 Dec 2026 main revision. Adopt Hindi + English, prudent Hindi yield assumption, stronger originality gate and evaluation of a code-assisted pipeline. Do not treat third-party modeled proceeds as real RPM, do not assume English attracts high-ad-rate geographies, and do not spend 40–60 engineering hours before demonstrating a measurable payoff. Section 05 compares the channel models; Section 06 replaces the prior single-language model; Section 07 updates the pilot.
 
 **Biggest strategic insight:** do not position yourselves as two people making AI videos. Position yourselves as a modern Indian philosophy **editorial studio** that uses AI for production. The product is comprehension and a memorable story, not synthetic pixels. AI makes entry cheaper; that also makes competitors easier to create.
 
@@ -34,7 +36,7 @@ A cinematic, source-grounded Hindi/Hinglish series that explains one granth at a
 
 Primary audience hypothesis: time-poor adults (roughly 18–45) curious about Indian philosophy, including urban professionals, students, parents and Hindi-understanding viewers beyond India. Secondary audiences: families watching together, serious introductory Sanskrit learners and a diaspora audience through quality English subtitles. It is family-accessible, not explicitly a children's product. Validate these hypotheses rather than assuming everyone is the audience.
 
-Use conversational **Hindi as the core language**, with natural Hinglish for modern examples. Keep Sanskrit verses and key terms accurate; translate them clearly. Start with one audio track, Hindi captions and English subtitles; consider additional dubbing only after traction. [YouTube's own multilingual-audio experience](https://blog.youtube/news-and-events/multi-language-audio/) is encouraging, not a forecast for this channel.
+Use conversational **Hindi as the editorial core** and a complete, independently reviewed English audio adaptation from the first episode (subject to the pilot and platform access). Use one language-neutral visual master, separate language captions/metadata, preserve Sanskrit terms with explained meanings and add both tracks to the same video. Aim for English-language learners in India and abroad; distinguish language from viewer geography. [YouTube's multilingual-audio experience](https://blog.youtube/news-and-events/multi-language-audio/) is encouraging, not a forecast. See Section 05 for access, fallback and discovery.
 
 ## Demand evidence and market context
 
@@ -192,7 +194,7 @@ Prices are offers/list prices verified against vendor pages on 28 Dec 2026 or no
 
 For **two** 7-minute episodes/month and ~30 approved stills/episode at 2.5 attempts per approved image, 150 generated images: Gemini 2K output cost 150 × $0.0504 = $7.56 (₹680 at planning FX), plus inputs, taxes and retries not counted. 4K outputs cost $16.95 (₹1,526). Use the existing plan first. Four long episodes/mo might require 250–350 outputs, ~$12.60–17.64 (2K only).
 
-For two episodes including ~14 minutes of spoken content and 800–1,000 characters/min with 30% regeneration allowance, ~14.5–18.2K chars at V4 = ~₹29–37 before GST. Audio length/retries and voice performance can change this.
+For two episodes including ~14 minutes of spoken content **per language**, 800–1,000 characters/min and a 30% regeneration allowance means ~29–36.4K chars in total. At a hypothetical ₹2/1K chars in both suitable licensed languages that is ~₹58–73 before GST (verify English voice quality and pricing); other providers, length or retries change the total. See Section 06 for incremental translation and voice review costs.
 
 For occasional motion, two five-second generated shots/episode × two episodes × three attempts = 60 generated seconds. Runway Standard Turbo could cover this; 52s of Gen-4.5 would not. [Runway API](https://dev.runwayml.com/learn/fastest-ai-video-generation-apis) lists a Turbo example $0.05/s; a full 4×8m/month pipeline with 2x attempts = 3,840s × $0.05 = $192 (~₹17,280) for generated motion alone before other costs. This is the reason NOT to do full synthetic animation.
 
@@ -215,7 +217,7 @@ No paid editing course required for the first experiment. Learn through the actu
 
 Whoever enjoys text and teaching leads research, fact-checking, narration/script and sources. Whoever enjoys visuals, audio and tools leads the edit, character bible, animation and publishing. Choose these roles together rather than assuming your wife has any particular skill or availability. Swap QA; both approve the script and final cut. Hire a qualified Sanskrit reviewer as needed, not a whole production team.
 
-Estimated combined person-hours for a first 6–8 minute episode (not calendar hours):
+Estimated combined person-hours for a first 6–8 minute **single-language** episode (not calendar hours); bilingual QA and time are added below:
 
 | Task | First episode |
 |---|---:|
@@ -227,21 +229,96 @@ Estimated combined person-hours for a first 6–8 minute episode (not calendar h
 | Captions, rights and final QA | 1.5–3h |
 | Thumbnail, publishing and 2–3 short cuts | 2–3h |
 | Total approximate | **19–31h** |
-| After templates and learning | **12–18h goal** |
+| After templates and learning, one language | **12–18h goal** |
 
-Track both founders' combined time, not just whoever edits. Two episodes per month at maturity = 24–36 hours plus administration/review. That is a plausible side venture alongside the job transition if responsibilities and schedule are agreed; first month could be materially heavier. Preserve workload flexibility, not a commitment to slower work.
+Track both founders' combined time, including the second language: initial 21–35h per bilingual episode, then target 14–22h manually, or 10–16h after measured code-assisted savings. Two bilingual episodes/month manually could require 28–44h, plus administration. Those numbers are hypotheses; first month may be heavier. Preserve workload flexibility and do not assume capacity before the pilot.
+
+## Hybrid workflow: code-assisted assembly, not automatic creative direction
+
+SACHIV is right about the technical constraint: Blackmagic's [official Resolve 21.1 feature matrix](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) lists the scripting API and AI Depth Map as Studio-only. Free Resolve still provides manual Fusion compositing, keyframes and Fairlight. Do not require paid scripting/AI depth tools for this pilot.
+
+[Remotion's official licence](https://www.remotion.dev/docs/license/pricing) permits commercial use for individuals/small companies of up to three people subject to terms; its React/TypeScript workflow and ffmpeg are a natural fit for a software-engineering founder. Apple's [Depth Anything V2 Small Core ML model](https://huggingface.co/apple/coreml-depth-anything-v2-small) currently lists Apache 2.0; verify dependencies/model terms and quality, especially if selecting a different model variant. Depth estimation is not equivalent to separating clean, complete layers: use manual masks, segmentation and inpainting as needed. Google's official [image generation/layer tooling](https://ai.google.dev/gemini-api/docs/image-generation) is an alternative, and each extra output/retry costs resources.
+
+| Option | Advantage | Risk / verdict |
+|---|---|---|
+| Resolve Free manual workflow | Fastest way to learn cinematic craft, timing and quality; flexible shot-specific decisions | Repeated work accumulates; keep it for the first manual scene and hero/polish shots |
+| Remotion + ffmpeg narrow MVP | Stable scene IDs, repeatable caption/audio placement, consistent export presets, reuse visuals across languages | Engineering effort and generic template risk. Build only a small, quality-matched prototype after measuring manual baseline |
+| 40–60h full custom pipeline (SACHIV's estimate) | Potential large future savings, reproducible assets and language versions | Unvalidated and significant competing opportunity cost during career prep; **defer until 2–4 quality episodes show the bottleneck is repeating work** |
+| Paid Studio/other tools | Faster depth effects or vendor workflow if demonstrably needed | Do not buy to automate before proving the need |
+
+### Proposed dual-language assembly pipeline
+
+| Stage | Output | Human approval |
+|---|---|---|
+| Source pack | Verified verse ID, source provenance/rights, notes from independent editions | Editorial accuracy |
+| Script | Original narration/dialogue with source, interpretation, adaptation, analogy tags; Hindi and English approved for meaning | Gate 1: both approve, qualified review ambiguous Sanskrit |
+| Shot list | Scene ID, approved lines, timings for both voices, character/setting references and visual purpose, camera move | Human art-direction pass |
+| Audio | Approved Hindi/English voice clips, scene-level timing, full mixes: shared SFX/ambience + each voice | Gate 2: listen to BOTH languages, pronunciation and timing |
+| Image work | Reference-based 2–3 candidates per unique image, select 22–35 stills (not one generation per every camera/crop beat); layers where beneficial | Gate 3: select, inspect consistency, rights and artifacts |
+| Mechanical assemble | Remotion/ffmpeg for deterministic scene order, approved shot moves, crossfades, common picture master and both audio stems; resolve for manual polish | No automatic final approval |
+| Captions | Script-aligned SRT in Hindi and English, checked against each voice; verify text cards | Gate 4: read and listen |
+| Polish and render | 1080p landscape master + localized clean vertical exports, 1–2 bespoke hero shots, sound check | Gate 5: both watch in entirety on mobile and desktop |
+| Packaging | Translated metadata, source notes, disclosures and thumbnails; manual YouTube Studio upload + MLA | User/founders explicitly approve publication |
+
+Save the source/project/rights records and assets privately and versioned; public Git should contain only cleared material, not copyrighted books or confidential source packs. Keep voice, music, caption and image manifests editable. Automation assembles a reviewed story; it does not choose scripture meaning, fabricate evidence or upload without authorization.
+
+**Originality gate:** production templates for layout/export do not substitute for distinct narrative. Rotate shot sizes and visual compositions when it serves the meaning, vary camera movement, include deliberate silence, bespoke diagrams and one cold-open question per episode. These are craft checks rather than rigid algorithms. No guarantee that passing these checks satisfies YPP; [YouTube's current policies](https://support.google.com/youtube/answer/1311392) evaluate authentic educational substance and channel-wide originality. Image slideshows with little or no meaningful narrative/educational value and mass-produced generic templates are dangerous; repeated characters in genuinely distinct narratives may be eligible. Even beautiful stills do not automatically make content original. This is a top venture risk, and English duplication is not a way around it.
+
+### Time-boxed engineering ROI
+
+1. Measure a 60–90 second two-language Resolve Free scene. Then spend no more than 4–8 engineering hours on a matching minimal Remotion or ffmpeg assembly: fixed assets, scene manifest, two measured voice tracks and one explicit keyframed motion. Compare visual/voice quality and elapsed **human** hours, not machine-render time.
+2. If the simple pipeline saves minutes or hours without compromising quality, reuse it for the first two episodes; add automation only for repeated assembly/renaming/stems/export pain. Continue hand-designed hero scenes and human final review.
+3. SACHIV's full pipeline estimate of 40–60 initial hours and 8–12 core joint hours per episode after development is a hypothesis, not established throughput. English adaptation/review may add ~2–4 joint hours per episode initially (SACHIV proposes 1–2 after templates; test). First fully bilingual manual episode estimate 21–35h, settled manual 14–22h, efficient pipeline target 10–16h. Track actual time.
+4. If full engineering costs 40–60 hours and reduces repeat work by 4–6 hours/episode, time payback is about 7–15 episodes (40/6 to 60/4 rounded up). At only 2h saved, payback is 20–30 episodes. With just six first-season episodes, don't commit full V1 before data. If it becomes a demonstrably valuable long-term studio asset, revisit. Do not let developing tooling become a distraction from the media venture or the job switch.
 
 ---
 
 # 05 · Platform strategy and monetization
 
+## Language strategy: one master, two languages, one YouTube channel
+
+**Recommendation: Hindi + English from the first finished episode (after the prototype passes), with a single canonical upload and two independently reviewed audio tracks.** Use YouTube's native multi-language audio (MLA) feature if accessible. Hindi remains the editorial heart; English is an international reach experiment, not a promise of a higher RPM. Producing two languages is not the same as running two businesses.
+
+YouTube officially supports uploading additional audio tracks to the same long-form video or Short, localized titles/descriptions and long-form thumbnails, and reporting views/watch time by audio language. Viewers can select the track in the player; the default can follow their preferred language/history. Search can use translated metadata. [YouTube Help: multi-language features](https://support.google.com/youtube/answer/13338784?hl=en-IN). YouTube's [September 2025 creator report](https://blog.youtube/news-and-events/multi-language-audio/) describes Mark Rober using an average of over 30 dubbed languages per video and reports substantial non-primary-language watch time across existing adopters; these are established-channel examples, not a forecast for a new educational channel.
+
+| Decision factor | One video, two selectable tracks | Two language-specific channels |
+|---|---|---|
+| Brand and social proof | One URL, playlist, public view count and community | Each channel builds a separate initial audience |
+| YPP qualification | Eligible views/watch hours and subscribers accrue to the one channel, regardless of audio language | Each channel must independently qualify; no combining subscriber/watch-hour thresholds |
+| English discovery | Localized search metadata, thumbnails where supported, preferred audio; validate English impressions and viewers | Independently English-native channel branding, titles, promotion, feed and community |
+| Viewer experience | Choose Hindi or English, but visuals and edit timing are shared; comments can be mixed | Could tailor every visual, cultural example, voice, duration and community interaction |
+| Operating cost | One set of assets/publishing tasks, two reviewed audio mixes, captions and metadata | Same visual assets can be reused, but extra uploads, packaging, analytics, moderation and channel management |
+| Risks | Advanced feature access; English track may not attract enough non-Indian viewers; mixed-language comments | Audience fragmentation, slower YPP for each, duplicate-content quality concerns if mechanically cross-uploaded |
+| Best fit | **This pilot: same subject, same scene sequence, two founders, scarce time** | A mature venture with genuinely differentiated English programming or verified persistent language-specific discovery constraints |
+
+For contrast, [Ranveer Allahbadia's official site](https://beerbiceps.com/about/) documents separately produced Hindi and English podcasts, often distinct conversations and audience positioning. That model suits language-specific programming. The Shastra concept is much closer to Mark Rober's shared video asset: the same characters, story, episode branding and visual progression. Thus don't mimic a large media network's multi-channel operating burden.
+
+### Access gate and fallback
+
+YouTube's current India help says manual multi-language audio requires **advanced features**. The owner should check desktop Studio, Settings → Channel → Feature eligibility; phone verification followed by sufficient channel history or available ID/video verification can unlock advanced access. [Official advanced features guide](https://support.google.com/youtube/answer/9891124?hl=en). This future channel's eligibility is not yet verified; no channel was created or settings changed.
+
+- If available, add the intended original-language Hindi video in Studio; set original language to the actual spoken language. In Languages, add English, upload a roughly same-duration audio-only full mix, and publish once QA passes. Upload separate Hindi and English captions, translated title/description and localized thumbnail where supported. Do not rely on an MP4 containing two audio streams to expose a language toggle.
+- Automatic Hindi↔English dubbing is listed for eligible creators/videos, but can mistranslate Sanskrit names, technical terms and idioms; it cannot be freely edited. Enable manual review rather than automatic publication; use your reviewed English track instead (remove that language's automatic dub if one already exists). [YouTube automatic dubbing help](https://support.google.com/youtube/answer/15569972?hl=en). Use auto-dub only when the full review meets the same quality standard as original. Do not let a bad dub become the default English experience.
+- If manual audio is unavailable initially, preserve the English audio master, English captions and metadata. Use a good reviewed native auto-dub if eligible, otherwise temporarily launch Hindi with English captions or keep the English cut ready. Reassess after four episodes. Do not instantly create a duplicate English channel to bypass a temporary feature-access issue. A separate English channel becomes a reasonable fallback only if MLA remains unavailable, English demand is supported, or English audiences require a different editorial product.
+- YouTube Shorts also supports MLA. Meta publicly supports Hindi/English AI translation on eligible Instagram/Facebook Reels ([Meta update](https://about.fb.com/news/2025/10/discover-reels-around-world-meta-ai-translation/)), but this is not verified to provide the same custom-audio workflow or monetization access. Use reviewed platform translations if available; otherwise test a clean language-specific vertical cut selectively rather than blanket duplicate posting. Assume ₹0 Meta payout.
+
+### How to make the same visual master work in both languages
+
+1. Write a source-verified master shot list with stable scene IDs and per-scene timing windows. Independently adapt the narration for Hindi and natural English (meaning equivalence, not literal translation), and record/license distinct character voices. Keep Sanskrit concepts such as shreyas/preyas with concise explanations in both.
+2. Use a language-neutral visual timeline with visual story beats and Sanskrit source cards where appropriate; don't bake extensive Hindi-specific explanatory text into the shared picture. Put translated explanations in captions, localized thumbnails/descriptions, or legible minimal dual-language labels. If a scene needs localized visual text to teach accurately, redesign it or consider language-specific variants later.
+3. Match both audio lengths at the scene level: record both early, use natural pauses and adjust wording or edit timings. Do not stretch voices unnaturally or force one-take translation to fit a locked Hindi cut. Preserve approved scene timings, picture lock and soundtrack/SFX stems. Deliver two complete synchronized full mixes (same original/licensed ambience and music, language-specific narration and dialogue), not a bare English voice track that loses the soundtrack. Preserve licensed assets for both languages and cross-platform uses.
+4. Preview each language through the player with captions and thumbnails. Test the opening and key verse interpretation with ~5 Hindi-first and ~5 English-first target viewers (include audiences outside current friend circles where practical); do not use a small qualitative sample as a demand estimate.
+5. From episode 1–4 track views and watch time by audio language, geography, total retention, relevant comments, return/next-episode behavior, incremental English hours and costs. Use genre and geography filters where Studio supports them. Revenue by audio-language may not be directly available, so use the actual geography/traffic/revenue data and a clearly labelled allocation if necessary; not inferred actual English RPM. If English gets good impressions/retention, keep one channel. If repeated English discovery underperforms after translated titles/thumbnails and several episodes, assess whether audience-specific programming would justify a separate channel.
+
+**Strategy rule:** Do not assume English-speaking viewers are in high-ad-rate markets. Track geographic audience participation, and don't conflate extra tracks with extra views. If language version adaptation changes the substance, consider a distinct video, not simply dubbing one misleading visual sequence.
+
 ## Platform architecture
 
 | Platform | Format / funnel | Revenue assumption in pilot |
 |---|---|---:|
-| **YouTube** | Core 6–8 min full episodes; playlists; 2–3 original 30–60s Shorts/ep feeding related full video; searchable titles; bilingual subtitles | ₹0 |
-| Instagram | 30–60s standalone Reels that answer one question, captioned; carousel source cards; profile link to full series | ₹0 |
-| Facebook | Original vertical cuts and occasionally native long edits, if manageable; no watermarks; audience feedback | ₹0 |
+| **YouTube** | One 6–8 min video per episode, two approved language tracks (when eligible); series playlist; 2–3 original 30–60s Shorts/ep, bilingual when supported; localized metadata/captions | ₹0 |
+| Instagram | 30–60s original Reels, test reviewed platform translation or selective localized cuts; carousel source cards; profile link to full series | ₹0 |
+| Facebook | Original vertical cuts and occasionally native long edits, only where manageable; test reviewed translations, no watermarks; audience feedback | ₹0 |
 | Owned channel later | Opt-in email/website with study notes and source links, consent and privacy; do not build until audiences request resources | ₹0 |
 
 YouTube is the canonical series platform: long-form supports depth, evergreen discovery and more useful watch-time learning. Use Reels/Shorts/Facebook for discovery and test conversion, not multiple unrelated content operations. Same underlying original intellectual work, distinct platform-appropriate edits with coherent stories. Build brand identity, own original assets and source records independent of platform algorithms.
@@ -271,114 +348,139 @@ Paid partnerships/affiliate links must be transparently disclosed. [YouTube poli
 
 ---
 
-# 06 · Financial analysis | India, INR
+# 06 · Financial analysis | bilingual model, INR
 
-## Investment options
+## What SACHIV found and what we can conclude
 
-These are proposed planning envelopes (not vendor quotes or purchased products). Treat subscription costs as incremental where you already subscribe. Include books, scholarly review, asset generation retries, backups, storage and contingency; no need to buy hardware now. Do not conflate an expense allowance with a confirmed seller price.
+I agree that ₹50 was too optimistic to treat as a *base planning assumption for India-first Hindi devotional content*. It was illustrative, not an observed market RPM; I am replacing it with **₹20 Hindi** in the base case. The distinction between Hindi and English is a worthwhile hypothesis, not a fact established by competitor income.
 
-| Scenario | One-time pilot setup allowance | Recurring monthly cash | 90-day total | What it buys |
-|---|---:|---:|---:|---|
-| **Lean / recommended first month** | ₹1,500–3,000 | ₹500–1,500 | ₹3,000–7,500 | Existing Mac + ChatGPT, Resolve Free, low-cost TTS/own voices, books/limited QA, small generation or audio allowance |
-| Standard / after bottleneck proof | ₹2,000–7,000 | ₹3,000–6,000 | ₹11,000–25,000 | One paid image tool or metered API, better voice if necessary, reviewer/asset buffer; optional paid editor instead of Resolve |
-| Premium / only after traction | ₹5,000–10,000 | ₹8,000–15,000 | ₹29,000–55,000 | Expanded generation, selective motion, paid assets/review; optional Resolve Studio ₹31,980 **additional**, not assumed |
-| Optional external storage | ₹6,000–10,000 allowance | – | same | Only if project/cache backup testing justifies; not a verified retail quote |
+The following public vidIQ display snapshots were independently rechecked on 28 Dec 2026 (unlike SACHIV's slightly earlier numbers, values can move). Dividing display estimates by displayed public views is a rough ratio only because the observation windows and Long/Shorts mix may differ.
 
-**Proposed approval gate:** First 30 days ₹5,000 cap and one prototype/2 episodes. If production and audience feedback pass, extend to 90 days with ₹15,000 total cap. ₹20–30K only if you both explicitly decide the standard path merits it. These limits are proposals; no actual spend authorized.
-
-More software will not rescue weak content. Use the same paid tool for sensitivity comparisons. If first month reveals text QA is the bottleneck, redirect spend from image generation to a knowledgeable reviewer.
-
-## Ad revenue scenarios (post-YPP only)
-
-There is no verified official India-specific RPM for this precise channel niche. Actual revenue depends on audience geography, season, advertiser demand, platform eligibility, traffic quality and content. The following **hypothetical net creator ad/Premium revenue per 1,000 modeled views** tests feasibility; it is not an estimate of a competitor's earnings or a guarantee.
-
-| Scenario | Long-form yield ₹ / 1,000 | Shorts yield ₹ / 1,000 eligible engaged views |
-|---|---:|---:|
-| Low | 20 | 0.50 |
-| Base assumption | 50 | 1.50 |
-| High | 100 | 4.00 |
-
-Formula: monthly ad-related receipts = long views ÷ 1,000 × long yield + Shorts eligible engaged views ÷ 1,000 × Shorts yield. These are already assumed **creator-side** yields after platform revenue share; do not multiply by share again. YouTube Analytics RPM can include other revenue types; for this exercise isolate ads/Premium so sources aren't double-counted. [RPM definitions](https://support.google.com/youtube/answer/9314357).
-
-| Monthly long views | Monthly Shorts views | Low revenue | Base revenue | High revenue |
-|---:|---:|---:|---:|---:|
-| 10K | 100K | ₹250 | ₹650 | ₹1,400 |
-| 100K | 1M | ₹2,500 | ₹6,500 | ₹14,000 |
-| 500K | 2M | ₹11,000 | ₹28,000 | ₹58,000 |
-| 1M | 5M | ₹22,500 | ₹57,500 | ₹1,20,000 |
-
-Not a trajectory or probability distribution. These are monthly catalog-wide traffic points, **not** per-upload targets. Revenue may be zero or outside the modeled range; especially before review/monetization. Facebook and Instagram revenue assumed zero; sponsor income excluded.
-
-### Cash versus economic profitability
-
-Consider a standard ₹6,000 monthly cash budget. Illustrative opportunity cost for both founders together: 40 person-hours × ₹500 per hour = ₹20,000. ₹500/hr is an analysis input, not a claim about your wage. Fully-loaded monthly economic cost becomes ₹26,000; cash break-even is not the same as a worthwhile return on your time.
-
-| Break-even target | Low long yield ₹20 | Base ₹50 | High ₹100 |
+| Competitor | Public views displayed (28d) | Displayed modeled ad revenue | Approximate ratio at ₹90/USD |
 |---|---:|---:|---:|
-| ₹6K cash cost; long views only | 300K | 120K | 60K |
-| ₹26K economic cost; long views only | 1.30M | 520K | 260K |
+| [Bhaktavatsal Productions](https://vidiq.com/youtube-stats/channel/@bhaktavatsal3/) (Hindi devotional, Dec 27) | 1.58M | $390 | ₹22 / 1K |
+| [The Divine Tales](https://vidiq.com/youtube-stats/channel/@thedivinetales/about/) (Hindi mythology, Dec 27) | 1.57M | $350 | ₹20 / 1K |
+| [Project SHIVOHAM](https://vidiq.com/youtube-stats/channel/@projectshivoham/) (primarily English research, Dec 25) | 902.64K | ~$1,200 | ₹120 / 1K |
+| [Pursuit of Wonder](https://vidiq.com/youtube-stats/channel/@pursuitofwonder/) (English illustrated philosophy, Dec 24) | 2.55M | ~$5,600 | ₹198 / 1K |
 
-At base assumptions with 1M qualifying Shorts views (=₹1,500), cash break-even needs 90K additional long views/month; economic break-even needs 490K. At 100K longs + 1M Shorts base receipts are ₹6,500, leaving only ₹500 cash surplus and **₹19,500 economic loss** after founder time. At 500K long + 2M Shorts, ₹28K base receipts exceed cash costs by ₹22K and economic cost by ₹2K, before tax, capital recovery and other fees.
+**Critical limitation:** [vidIQ's own methodology](https://vidiq.com/youtube-stats/top/methodology/) estimates ad earnings by applying assumed RPM to public views, adjusting category, country and format. It does not observe private audience mix, monetized views, actual income or eligibility. Its FAQ sometimes shows a different estimate/window from the headline. Dividing estimated earnings by views largely recovers its *model assumption*, not independent evidence of creator payouts. These channels also differ by geography, genre, catalog age, video length and Shorts share. This makes ₹20 and ₹120 useful downside/upside sensitivity anchors, not proof that English generates 5–10× more on exactly the same content.
 
-An illustrative ₹15K pilot sunk cost would require an additional ₹15K recovery over time; not a reason to keep a weak business alive. If actual cash expense ₹2K/mo, base long-only break-even = 40K views after YPP; if ₹10K/mo = 200K. Your actual analytics will replace these inputs later.
+Actual YouTube ad prices vary by viewer geography, advertiser demand, season, formats and monetized impressions ([YouTube revenue analytics](https://support.google.com/youtube/answer/9314357?hl=en-IN)). English narration is not a guarantee of US/UK/Australia/Canada traffic; English-speaking Indians may still generate low yields. The international addressable audience is a strong hypothesis worth testing because the incremental production effort is smaller than creating a second video.
 
-## Beyond ads | upside hypotheses, not promises
+### Competition update: cadence and English format
 
-| Route | Example arithmetic (only if actually converted) |
+SACHIV's [companion review](./Sachiv-Review-and-Pipeline.md) reports the latest 10 Udbhava uploads had ~73% fewer cumulative views than the preceding 10 and ~3 uploads/week in its Dec 28 snapshot. The exact Udbhava vidIQ page was inaccessible on my recheck, and lifetime counts favor older uploads; do not infer declining equal-age performance or causation. It is a useful caution about volatility, not proof of posting-frequency failure. The independently accessible [Pursuit of Wonder](https://vidiq.com/youtube-stats/channel/@pursuitofwonder/) had ~3.53M subscribers and 2.55M 28-day views as displayed Dec 24; a strong broader English narrated-philosophy format comparator, not proof of subscriber acquisition or sales for our scripture niche. One quality episode every two weeks remains the starting cadence; move toward weekly only when actual joint hours including both language tracks sustain <10–12 hours, accuracy is sound and audiences return. No arbitrary algorithm-driven upload commitment.
+
+## Investment options (two language tracks)
+
+Proposed envelopes, not purchased products/quotes. Existing equipment and subscription costs are incremental only within included quota. Prices use the illustrative ₹90/USD planning FX rate, not a live bank rate. Verify current tax, credit and terms before buying.
+
+| Scenario | One-time setup allowance | Monthly incremental cash | 90-day total | Scope |
+|---|---:|---:|---:|---|
+| Lean / pilot | ₹1,500–3,000 | ₹500–2,000 | ₹3,000–9,000 | Existing Mac/ChatGPT; Resolve Free or narrow local pipeline; books, usage-based dual TTS/own voices, limited review and contingency |
+| Standard only after bottleneck proof | ₹2,000–7,000 | ₹3,000–6,000 | ₹11,000–25,000 | One paid image/voice option if necessary; reviewer/asset and translation buffer |
+| Premium only after traction | ₹5,000–10,000 | ₹8,000–15,000 | ₹29,000–55,000 | Expanded hero motion, review/voice and art support; Resolve Studio ₹31,980 one-time additional, not assumed |
+| Optional storage | ₹6,000–10,000 allowance | – | same | Only if backups/cache need it; not a retailer quote |
+
+**Proposed gates are unchanged:** first-month cap ₹5,000, 90-day cap ₹15,000 (aim <₹10,000). SACHIV's lean ₹1–2.5K/mo and mid ₹4–7K/mo are plausible alternate estimates but not commitments. Use real consumption, not the maximum of each software subscription. Pay no annual commitment; no purchases or publication approved.
+
+English adds translation review, voice direction and recording/render/export/caption QA even when artwork is reused. If 7 minutes × 800–1,000 characters/min × 1.3 retries ≈ 7.3–9.1K characters per language, two 7-minute episodes × 2 languages = ~29–36K characters/month. At Sarvam's ₹2/1K (if an appropriate English voice/plan is verified) ~₹58–72 plus GST for both languages; English may instead use licensed own voices or ElevenLabs, whose Starter quota could be tight depending on model credit multipliers. Judge voice quality, pronunciation, true quotas and commercial licensing, not just nominal price. Initial extra English budget ₹100–500 per episode and 2–4 founder-hours are **planning assumptions** (including review and miscellaneous cost). Time is the bigger incremental expense. No new premium image pipeline for language dubbing alone.
+
+## Revised ad revenue assumptions (post-full YPP only)
+
+The three scenarios below are hypothetical *net creator ad/Premium receipts per 1,000 relevant views*, not observed rates or predicted income. Hindi base ₹20; choose ₹80 English as a cautious exploratory midpoint below the modeled ₹120 English-scripture comparator. Low English ₹25 covers failure to attract sufficiently high-value geographies. ₹120 tested as upside/SACHIV's hypothesis. A ₹200 stretch scenario can be tested in the interactive tool but should not underpin investment.
+
+| Scenario | Hindi long-form yield ₹/1K | English long-form yield ₹/1K | Shorts ₹/1K eligible engaged views |
+|---|---:|---:|---:|
+| Low | 10 | 25 | 0.50 |
+| **Base** | **20** | **80** | **1.00** |
+| High | 40 | 120 | 4.00 |
+
+Revenue = H × rH / 1,000 + E × rE / 1,000 + S × rS / 1,000. H/E are mutually exclusive long-form views classified by audio version, not total views counted twice; both include watch-page views from any geography. The inputs are modeled realized yields after platform share; do not multiply by YouTube's share again. YouTube's usual Analytics RPM can include fan funding, so separate ads/Premium to avoid double counting. Model Shorts separately; assume Meta payouts zero. Before eligibility and acceptance all ad/Premium receipts are zero (non-ad revenue can be entered independently, if actually earned).
+
+| Monthly catalog-wide Hindi views | English views | Eligible Shorts views | Low | Base | High |
+|---:|---:|---:|---:|---:|---:|
+| 40K | 10K | 300K | ₹800 | ₹1,900 | ₹4,000 |
+| 200K | 50K | 1M | ₹3,750 | ₹9,000 | ₹18,000 |
+| 800K | 250K | 3M | ₹15,750 | ₹39,000 | ₹74,000 |
+
+SACHIV's alternative ₹20 / ₹120 / ₹1 gives ₹2,300, ₹11,000 and ₹49,000 at the same traffic points (not Month-12 forecasts). These traffic levels are **scenarios only**, not targets with an expected date. The founders may never achieve them. The actual YPP review timing and eligibility are unknown; no Month-4, Month-12 or Year-2 income promises.
+
+### Compare identical total traffic (one channel or two)
+
+At 250K total long-form views and 1M Shorts views with base assumptions, Hindi-only produces ₹6,000 (250K × ₹20/1K + ₹1,000). Reallocate 50K of those long views to English at ₹80 and Hindi to 200K: ₹9,000, a ₹3,000 modeled uplift, not new traffic. If 50K English views are truly incremental on top of 250K Hindi views, the modeled extra receipts are ₹4,000. Separate channels do not intrinsically increase this revenue or the price of ads; audience mix and actual monetization do.
+
+### Cash versus economic break-even
+
+Illustrative ₹6,000 monthly cash costs and **40 combined founder-hours × ₹500/hr = ₹20,000** opportunity cost; total ₹26,000. This is an illustration, not your earnings or time commitment. At ₹9K base ad receipts, cash surplus ₹3K versus **economic loss ₹17K**; at SACHIV's ₹120 English yield (₹11K), cash +₹5K and economic −₹15K. Use the tool to vary inputs rather than treating either RPM as truth.
+
+| Traffic blend (base net long yields) | Blended ₹/1K long | Break-even long views, cash ₹6K | Break-even long views, economic ₹26K |
+|---|---:|---:|---:|
+| Hindi only | 20 | 300K | 1.30M |
+| 80% Hindi / 20% English | 32 | 187.5K | 812.5K |
+| 50% Hindi / 50% English | 50 | 120K | 520K |
+| English only (not our positioning) | 80 | 75K | 325K |
+
+Long-view-only break-even above, before Shorts. If 1M eligible Shorts generate ₹1K, the 80/20 blend needs 156,250 long views to cover cash, and 781,250 to cover economic cost. If 200K Hindi views and 1M Shorts are held constant, 12,500 English views at ₹80 cover the remaining ₹1K cash shortfall, while 262,500 English views cover the ₹21K economic gap. The interactive financial model lets you set each language's views and yields, costs, founder time, incremental non-ad receipts and full YPP qualification, with blend-aware break-even.
+
+**English incremental ROI test:** suppose English production costs ₹100–500 + 2–4 × ₹500/h = ₹1,100–2,500 per episode. With genuinely incremental English receipts at ₹80 per 1K, economic break-even needs ~13,750–31,250 additional English views over the relevant payback window. If it replaces Hindi views, the modeled yield improvement is ₹60 per 1K, needing ~18,334–41,667 view substitutions. This is why translation and dubbing workflow is worth testing, not assuming "free". The video's evergreen revenue may take time to accrue. Consider reach and educational purpose separately from near-term income.
+
+## Non-ad income: sequence by evidence, not subscriber count
+
+My first non-ad experiment would be **a useful, source-verified, original study guide**, initially a free 1–2 page companion to test whether viewers actually want structured learning. Use an optional consent-based feedback/waitlist later; don't collect data or build billing yet. If demand exists, test an affordable paid season workbook/course sample (e.g. a ₹199–499 price *hypothesis*) with a tiny audience, and track willingness to pay, net margins and support workload. An original companion guide strengthens the learning product and brand without making editorial value contingent on follower-dependent sponsorship. A free download is demand evidence, not revenue.
+
+| Route | Illustrative arithmetic only |
 |---|---|
-| Publisher or ethical cultural/education sponsorship | One ₹10,000 sponsor slot → ₹10,000 gross before fulfillment/tax; no assumed deal |
-| Memberships or scholar Q&A | 100 members × illustrative ₹100 net revenue basis × 70% partner share ≈ ₹7,000; actual charges/taxes/terms vary |
-| Book affiliate links | 50 attributable purchases × ₹50 realized commission = ₹2,500; zero until actual conversions |
-| Original study workbook | 50 paid purchases × ₹120 net contribution after payment and delivery costs = ₹6,000 |
-| Licensed mini-course or institutional educational partnerships | Longer-term B2B opportunity; validate learning outcomes, permission/rights and willingness to pay before building |
+| Original paid study guide | 50 copies × ₹120 net contribution after costs = ₹6,000; or 100×₹499 = ₹49,900 gross *before* fees/tax/refunds and content costs; neither is an assumed sale |
+| Sponsor (ethical publisher/education) | One ₹10,000 gross agreement if confirmed; no claim that 50K subscribers guarantees rates or deals |
+| Membership / scholar Q&A | 100 members × ₹100 illustrative net revenue basis ×70% share = ₹7,000, requires eligible features, participation and repeat value |
+| Book affiliates | 50 realized conversions ×₹50 = ₹2,500; disclose partnership and protect source impartiality |
+| Institutional licensing and courses | Later, when learning outcomes, permissions and willingness to pay are verified |
 
-Do not add all five to a forecast. Test one model at a time after audience trust emerges. Ads monetize attention; owned educational products and credible partnerships can ultimately monetize genuine learning value. Strong distribution and quality original IP matter more than selling prematurely.
-
-YouTube's overall payouts are high, but the income distribution is skewed: [CreatorIQ's 2026 global survey](https://www.creatoriq.com/press/releases/creatoriq-state-of-creators-report-2026) of 5,095 creators reported 67% earning less than US$10K/year and 62% not making creation their main income. This is global, not an India scripture-channel benchmark. It supports treating the project as an experiment while securing the new job.
+Test only one at a time. Keep sponsor integrity and disclosures; never sell access to a fabricated expert, imply health/financial benefits or compromise interpretations for revenue. Ads, education and society impact remain distinct goals. Retain the general market-skew caveat from [CreatorIQ's global 2026 creator survey](https://www.creatoriq.com/press/releases/creatoriq-state-of-creators-report-2026): the reported income distribution is uneven and not a Hindi-specific forecast.
 
 ---
 
 # 07 · Validation plan and decision gates
 
-## First 7 days: proof of craft
+## First 14 days: compare the craft, not the tool
 
-- Agree on one language, editorial position and who owns each part of the workflow.
-- Read Katha 1.1 from two sources. Choose one passage and write the narration/attribution.
-- Create the reference sheet for two characters and one environment.
-- Produce one **60–90 second private prototype** using Resolve Free, 6–10 stills, gentle parallax and two characters + narration. Compare one version using simple pan/zoom with one layered version; judge whether the extra motion truly improves immersion.
-- Show ~10 intended adult viewers (not only friends who will praise you) two cuts/two voice options privately, with permission. Ask what they understood, when attention dropped, if the character looked consistent, whether they would watch the next segment and whether source attribution felt credible.
+- Agree on positioning, editorial/production roles, Hindi as the editorial source and a natural English adaptation. Confirm the shared visual timeline and source/rights workflow.
+- Read Katha 1.1 from two references, choose one passage, produce a reviewed two-language script and character bible.
+- Make one 60–90 second private prototype in Hindi and English using existing resources and Resolve Free. Test voice pronunciation and scene-level timing; compare simple camera motion versus layered parallax.
+- Time-box a 4–8h code-assisted assembly of the same scene, using the same approved content and quality criteria. Log human effort and actual cash spend; decline to expand this tooling if the measurable benefit is small or visual quality drops.
+- Obtain feedback from about 10 intended adult viewers across both languages; ask what they learned, when attention dropped, whether they would watch the next segment and if it felt credible. Little qualitative testing is not sufficient evidence of demand.
 
-The decision is whether the studio can deliver a high-quality repeatable artifact, not whether the first render looks expensive. No public-channel claims from this sample.
+## Days 15–30: first-month gate
 
-## Days 8–30: minimum viable season
+Subject to approval, produce and publish episodes 1–2 with both reviewed audio versions where MLA access allows, plus 4–6 original short cuts. Verify channel eligibility first; use the Section 05 fallback if unavailable. Record asset attempts, combined hours, incremental English time/cash, and early qualitative/retention feedback. ₹5K first-month proposed cap. If actual time makes two episodes unrealistic, finish the best one rather than shipping an inferior second video.
 
-Make and publish two long episodes plus 4–6 original short cuts, if approved. Test standalone titles and consistent series packaging. Keep first video simple; do not add expensive effects. Log actual combined hours, raw generation attempts, final seconds, correction requests and costs. Allocate production responsibilities around career preparation without sacrificing the main objective.
+## Days 31–60: test repeatability and global reach
 
-## Days 31–60: improve the bottleneck
+After reviewing the first gate, produce episodes 3–4 (not an absolute obligation). Refine the biggest friction in editing/voices/thumbnail/metadata, not everything simultaneously. Compare audio-language views/watch time and geographic distribution. Continue one video/two tracks unless verified access is persistently blocked or evidence supports a distinctly different English product. No 40–60 hour pipeline build until repeated bottlenecks and actual engineering payback are convincing. Test audience demand for a companion study guide before building paid products.
 
-If early retention is weak, revise script and opening; if image consistency is weak, simplify art direction or use an approved reference workflow; if no impressions, test packaging/distribution and don't confuse lack of exposure with lack of demand. Produce episodes 3–4 and their shorts. Try an optional source-note download only if viewers ask.
+## Days 61–90: decide whether to extend
 
-## Days 61–90: verify repeat demand
+Aim for six meaningful episodes total and 12–18 original short excerpts, not duplicate Hindi/English uploads counted as twelve long episodes. Assess multilingual audience participation, visual/voice consistency, quality, labor/cost, next-episode interest and actual geo mix. Keep the 90-day proposed ₹15K cap. Assume zero revenue until real YPP approval and actual analytics. Do not forecast monetization date.
 
-Publish episodes 5–6 with refined visuals, compare the first and last cohort, and assess returning viewers, next-episode interest, production hours, audience comments and actual cash cost. Decide whether to continue the next season, adjust language/format or stop. Do not buy more subscriptions merely because the 90 days are up.
+### Working success gates (not platform standards)
 
-### Suggested internal validation thresholds (not platform standards)
-
-| Metric | Working success signal | What to do if it fails |
+| Metric | Internal decision signal | Response if weak |
 |---|---|---|
-| Editorial correctness | 100% source cards tied to verified verses; no unresolved serious claims or rights issues | Pause publishing and correct; draw on stronger review |
-| Intro retention | Aim ≥50% after 30s (stretch goal 65%), at least 3 long episodes with ≥100 views each | Cut lengthy logo/intro; lead with compelling question; watch blind test |
-| Average percentage viewed | ≥35% for 6–8m; improve toward 40%+ | Rework narrative beats and audio, remove unnecessary filler |
-| Packaging and distribution | Track impressions and CTR by traffic source; illustrative 4% internal testing threshold, not universal | Test thumbnails/titles; low impressions alone cannot reject demand |
-| Repeat learning | Rising returning viewers, next-episode clicks and meaningful questions across multiple episodes (not from friends alone) | Improve season continuity and questions; compare standalone value |
-| Production efficiency | 12–18 joint hours/episode after learning; no escalating retries; outlay within cap | Simplify visual effects, change workflow or cadence |
-| Learning evidence | Most prototype viewers can explain the core idea in their own words | Rewrite explanation; do not chase visual novelty |
+| Editorial and rights accuracy | Every episode's claims, verses, source editions, licensed assets and translations reviewed; zero unresolved material issues | Pause and correct; no publication without accuracy |
+| Bilingual craft and audio | Both versions intelligible, natural, sync to the same scene timing; independent test viewers understand the teaching | Refine adaptation, timing, captions or voice; do not add more languages |
+| Intro retention | ≥50% at 30s (stretch 65%), at least 3 episodes with ≥100 views each | Rewrite hook/audio or simplify first scenes |
+| Average percentage viewed | ≥35% long-form, improving toward 40%+ | Improve narrative rhythm and value, not meaningless motion |
+| Discovery and language | Track total impressions/CTR and localized discovery; views/watch time by audio language, geography and eligible monetization; compare episodes 1–4 | Localize packaging and validate access; low reach alone is not rejection of content |
+| Repeat learning | Rising returning viewers, next-episode interest and substantive comments/questions beyond friend circles | Improve clarity, independent episode themes and sequence |
+| Operating efficiency | After learning target 14–22 joint hours bilingual manually or 10–16 pipeline-assisted (measured, not promised); no escalating generation retries | Automate narrow bottleneck only if it saves time; keep biweekly pace |
+| Economics | Cash within cap; measure incremental English cost/hours and views per founder-hour; actual after-YPP net revenue if awarded | Adjust cadence, budget and language workflow; don't buy subscriptions on assumptions |
 
-[YouTube retention report guidance](https://support.google.com/youtube/answer/9314415) · [Intro metric](https://support.google.com/youtube/answer/12942217). Treat low sample sizes and new-channel volatility carefully. Look at cohorts and multiple episodes, not one viral clip.
+[YouTube retention guide](https://support.google.com/youtube/answer/9314415) · [Intro metric](https://support.google.com/youtube/answer/12942217). Compare videos at similar elapsed ages and consider source-driven traffic differences, especially small samples. Low impressions alone do not establish demand failure.
 
-- **GO:** Source accuracy + sustainable production + improving meaningful audience behavior. Continue another season with defined budget; no guarantee of monetization.
-- **REVISE:** Content lands but reach is low, or audience appreciates story but doesn't continue. Test one major variable at a time; avoid changing everything simultaneously.
-- **STOP/PAUSE:** After at least two substantive revisions and meaningful exposure, viewers still do not retain or return, rights/accuracy challenges remain unresolved, or cost/time threatens the founders' primary priorities. Stop regardless of sunk costs.
+- **GO:** Trustworthy original learning content + both tracks fit one film + audience signals improve + sustainable production. Continue another season within an approved budget.
+- **REVISE:** If English discovery weak despite localized metadata and adequate exposure, test packaging or purpose-built clips; separate channel only when a distinct audience/curriculum is demonstrated or MLA persistently cannot be used. If manual editing bottleneck repeats, develop the appropriate pipeline incrementally.
+- **STOP/PAUSE:** If source fidelity/rights, retention or return interest remain weak after meaningful exposure and at least two substantive revisions, or time/cash becomes unsustainable, pause regardless of sunk costs.
 
 ---
 
@@ -388,8 +490,8 @@ For the long-term institution-building ambition, this is a potentially valuable 
 
 Build the catalogue and community because you can create genuine value. Keep social impact, business profitability and wealth creation separate scorecards. A useful channel can be worth pursuing even with modest earnings if both founders knowingly value its mission; a profitable channel can still fail editorially if it sacrifices fidelity. Do not confuse the two.
 
-**My recommended next move:** one private 60–90 second pilot; prove the style, voice and intellectual quality using existing resources; then decide whether to give it a 90-day budget. I would not buy Resolve Studio, full-video AI generation, expensive workstation upgrades or a suite of yearly subscriptions.
+**My recommended next move:** one private 60–90 second bilingual prototype; compare human-crafted and narrowly code-assisted assembly; validate visuals, pronunciation, meaning and time with existing resources. If approved, publish one canonical video with two audio mixes using native YouTube MLA when available. I would not buy Resolve Studio, full-video AI generation, expensive workstation upgrades or a suite of yearly subscriptions.
 
 The single most important unresolved choice is not the editor. It is whether the channel will be primarily a **philosophical learning experience** or a **devotional storytelling entertainment experience**. Both have audiences, but different expectations, success metrics and positioning. This report recommends philosophical learning presented as cinematic storytelling, without compromising the metaphysical context.
 
-**Research scope:** representative competitor samples across public YouTube, Instagram, Facebook and owned sites; current platform and vendor documentation plus transparent planning assumptions. Investigation does not establish full market size, competitor earnings, your actual RPM, reviewer rates, a guaranteed subscriber count, or the final appearance of the reference video. No channels created, purchases made, repository modifications, outreach, or recurring tasks. The proposed schedule, budgets and release gates are recommendations for your review.
+**Research scope:** includes SACHIV’s attributed independent review, rechecked vidIQ model methodology/snapshots (not earnings), YouTube MLA and channel architecture, verified current automation-tool constraints, representative competitor samples across public YouTube, Instagram, Facebook and owned sites, and transparent revised planning assumptions. Investigation does not establish full market size, competitor earnings, your actual RPM, reviewer rates, a guaranteed subscriber count, or the final appearance of the reference video. No channels created, purchases made, outreach, or recurring tasks; these two reports are revised for the already approved shared repository. The proposed schedule, budgets and release gates are recommendations for your review.
