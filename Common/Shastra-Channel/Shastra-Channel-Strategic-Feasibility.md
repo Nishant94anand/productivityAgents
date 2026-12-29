@@ -1,7 +1,7 @@
 ---
 title: "Shastra on Screen"
 subtitle: "Strategic feasibility | bilingual media studio, production and revised economics"
-date: "29 December 2026 | Revision 5 — living production decision register; full production journey and SACHIV legal section retained"
+date: "29 December 2026 | Revision 6 — D02 music, BGM and sound collection; living decision register retained"
 ---
 
 # 00 · Production decisions | living register
@@ -23,7 +23,22 @@ This register records the founders' actual decisions as they work through the pr
 
 **Next step within this phase:** design and review the first character using ChatGPT Images, then establish the reusable character reference sheet and test consistency across multiple poses and scenes. Record the result before deciding whether to add paid API access.
 
-**Status of remaining phases:** subsequent decisions (motion generation, voices, music, editing, automation, final render and publishing) will be recorded here when agreed. Prior tool rankings are proposals, not decisions or purchases.
+## D02 · Music, BGM and reusable sound collection
+
+**Decision · 29 December 2026 | Confirmed by Nishant**
+
+| Item | Decision |
+|---|---|
+| Initial generation tool | Use the existing ChatGPT Plus allowance with **Codex Sound** for original instrumental BGM, ambience and sound effects in project context. Test availability, quality and export of usable project audio; no separate music subscription initially. |
+| Reusable collection | Build a private, reusable collection for our own productions: opening/closing themes, contemplation, mystery, tension, revelation cues, ambience and effects. Create 2–3 candidates where needed, approve by ear, retain audio files and generation/rights records. No public stock-library redistribution. |
+| Conditional alternative | If Codex Sound cannot meet quality, usage, audio-export or programmatic-generation requirements, compare **Google Lyria 4** with **ElevenLabs Music** on the same original instrumental briefs. Evaluate musical quality, duration control, consistency, cost, file formats and commercial synchronization rights across YouTube, Instagram and Facebook. Select one, not both; purchase necessary access only after approval. |
+| API automation | Codex Sound has no public music-generation API as of the decision date. If a paid alternative is selected and repeated generation justifies it, implement a small audio-generation utility; no need to build it for the first soundtrack pack. |
+| Audio finishing | Use **Logic Pro** (included in Apple Creator Studio) for trimming, fades, loops, layering, EQ, mixing and mastering. Keep BGM and effects separate from Hindi/English dialogue and reuse the approved soundscape across both language mixes. |
+| Rights and initial cost | Target ₹0 incremental generation spend within existing Plus allowance; Logic Pro cost is covered if Creator Studio is acquired. Use original non-imitative music, retain prompts/provenance, and verify commercial/cross-platform rights before publication. Cleared stock can fill gaps; no music subscription or API billing has been approved. |
+
+**Next step within this phase:** test a short original instrumental cue in Codex Sound as part of a pilot video project; verify the resulting audio and compare paid alternatives only if needed. Then create and curate the first reusable soundtrack pack.
+
+**Status of remaining phases:** subsequent decisions (shot/motion generation, character voices, editing, automation, final render and publishing) will be recorded here when agreed. Prior tool rankings are proposals, not decisions or purchases.
 
 ---
 
