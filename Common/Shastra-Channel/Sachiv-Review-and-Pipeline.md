@@ -179,6 +179,33 @@ Uploads stay manual. Automating publishing saves little time and adds the most r
 
 A Hindi-only channel at the base case never covers your time; with English and one paid product, it plausibly can in the second year.
 
+## Tools audit: one AI tool, one editor
+
+**Use the Gemini API as the one AI tool and Apple Creator Studio as the one editor: about ₹800 to ₹1,300 a month for two bilingual episodes.** Your existing ChatGPT plan stays for writing help at no extra cost. Prices checked on vendor pages on Dec 29, 2026; ₹ at ₹90 per US dollar.
+
+| Job | Pick | Price | Why this one |
+| --- | --- | --- | --- |
+| AI: images, layers, Hindi and English voices | [Gemini API](https://aistudio.google.com/docs/pricing) via Google AI Studio, pay per use | Nano Banana 3 images \~₹4.5 each at 2K, half in batch; TTS models free on the free tier, a few rupees an episode on paid | One key covers character-consistent images, layer splitting for parallax and [multi-speaker TTS in Hindi and English](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts) with style direction. Easy to script for the pipeline. |
+| Editor: cut, 2.5D motion, image cleanup, sound | [Apple Creator Studio](https://www.apple.com/in/apple-creator-studio/) | ₹399 a month or ₹3,999 a year; 1 month free for new subscribers | Final Cut Pro for the edit, Motion for the 3D camera and parallax, Pixelmator Pro for background removal and image repair, Logic Pro for the voice mix. Easier to learn than Resolve’s Fusion. |
+
+**Monthly cost for two bilingual episodes (estimate):** Creator Studio ₹399; Gemini about ₹350 to ₹900 (around 150 images, plus voices); ChatGPT ₹0 extra. The first month’s editor cost is ₹0 on the trial.
+
+**Where I agree with Chanakya:** his editor ranking is right, with Creator Studio first and DaVinci Resolve Free as the fallback if the trial doesn’t suit you. Skip Adobe, Resolve Studio, Midjourney and Runway for now. I also accept his point on the pipeline: spend only 4 to 8 hours on a minimal Remotion test first, and build the full 40 to 60 hour pipeline only once 2 to 4 episodes show repeated manual work.
+
+**Where I differ:**
+
+- **One AI tool, not three.** Chanakya keeps ChatGPT images first, Sarvam or your own voices, and Gemini as a backup. I would put production on Gemini alone: one bill, one API for automation, batch at half price, and voice and pictures from the same place. ChatGPT stays for brainstorming and the character bible.
+- **Trial length:** Apple gives new subscribers 1 month free. The 3-month offer applies only if your Mac was activated in the last 3 months and the offer is claimed in that window; check in the App Store.
+- **Captions:** Final Cut’s transcript features work only in US English, so Hindi and English captions should come from the approved script, aligned with Whisper.
+
+**Fallbacks if the listening or viewing test fails:**
+
+- Hindi voice sounds flat: [Sarvam Bulbul v3](https://docs.sarvam.ai/api/getting-started/pricing) at ₹3 per 1,000 characters (₹100 free credit), or your own voices.
+- Need more emotion in both languages: [ElevenLabs](https://elevenlabs.io/pricing) Creator at $22 (\~₹2,000) a month.
+- Creator Studio trial doesn’t suit you: DaVinci Resolve Free at ₹0.
+
+**One caution:** on Google’s free tier, inputs may be used to improve Google’s products. Fine for tests; move to the paid tier before sending real scripts.
+
 ## First 90 days
 
 **Start with a 90-second prototype in both languages, and decide on the season only after seeing real viewers react and real hours logged.**
