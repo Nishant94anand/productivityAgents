@@ -1,7 +1,7 @@
 ---
 title: "Shastra on Screen"
 subtitle: "Strategic feasibility | bilingual media studio, production and revised economics"
-date: "29 December 2026 | Revision 7 — D03 Voice Bible and direct providers only; living decision register retained"
+date: "29 December 2026 | Revision 8 — D04 direct Kling and editor shortlist; living production decisions retained"
 ---
 
 # 00 · Production decisions | living register
@@ -55,7 +55,22 @@ This register records the founders' actual decisions as they work through the pr
 
 **Next step within this phase:** establish three fictional voices (narrator, Nachiketa, Yama) and audition the same Hindi/English lines with expressive directions. Compare direct providers and own recordings before locking the Voice Bible and deciding paid access.
 
-**Status of remaining phases:** subsequent decisions (shot/motion generation, editing, automation, final render and publishing) will be recorded here when agreed. Prior tool rankings are proposals, not decisions or purchases.
+## D04 · Video motion generation and editing
+
+**Decision · 29 December 2026 | Confirmed approach; editor selection pending pilot**
+
+| Item | Decision |
+|---|---|
+| AI motion provider | **Kling directly** is the selected starting candidate for short cinematic image-to-video clips. Use the official provider's own interface/API and verify current terms, available plans, duration, quality and usage prices before any payment. Do not use an intermediary. |
+| Hybrid visual workflow | Generate initial keyframes from the approved character/reference assets, select clips that actually need character or atmospheric movement, and generate independent short silent clips. Start with the approximately 70% editor-animated still/parallax and 30% generated motion experiment; adapt the mix based on quality and cost. Keep voices and BGM separate, not baked into the clips. |
+| Editor shortlist | **Apple Creator Studio** (Final Cut Pro, Motion, Pixelmator Pro, Logic Pro and Compressor) is the first trial candidate on the existing MacBook Air M5. **DaVinci Resolve Free** is the zero-cost challenger. Test the same 60–90 second scene in both; choose one primary video editor after examining quality, revision effort, bilingual timelines, performance, total software cost and repeatability. |
+| Editable assembly | Retain separate visual assets (stills/layers/MP4 clips), dialogue WAVs, music, ambience and captions. Validate an editable FCPXML timeline in Final Cut or OTIO/XML in Resolve; complex effects remain in editable local templates where feasible. Auto-generated clip internals are baked; only regenerate a failed clip, not the whole episode. |
+| Human approval | Founders review storyboard, keyframes, selected motion and voices; adjust pacing, layers, colour, subtitles and audio in the chosen editor. Final rendering remains a human-approved step. Logic Pro remains the D02 choice for audio finishing, subject to obtaining access to the bundle. |
+| Spending and next test | Kling direct usage costs and plan to be verified; no purchase authorized. Use existing allowances and Apple qualifying trial if available, or Resolve Free for the prototype. Reassess after a small scene test before selecting a paid plan or full pipeline. |
+
+**Next step within this phase:** create a small prototype from D01–D03 assets, generate a few direct Kling clips, compare the finished scene in both editors, and record the selected editor plus measured generation cost and hours.
+
+**Status of remaining phases:** final editor choice, exact model tiers, automation implementation, final delivery settings and publishing decisions will be recorded here when agreed. Prior tool rankings are proposals, not purchases.
 
 ---
 
@@ -417,7 +432,7 @@ Two artistic modes are available within exactly the same project format:
 | Character designs, stills, thumbnails | Existing ChatGPT image generation + Pixelmator Pro Generate Image | Nano Banana 3 / GPT Image API through selected provider; Midjourney only if a style test wins | ₹0 incremental within included allowance |
 | Masks, image repairs, layer cleanup | Pixelmator Pro | GIMP; Nano Banana 3 layer decomposition; local Core ML depth model | Included or free; cloud layer outputs billed |
 | 2.5D/pan/zoom, graphics and transitions | Final Cut Pro + Motion | Resolve Free + Fusion; Kdenlive/Blender/FFmpeg | ₹399/mo entire Apple bundle or free editor stack |
-| Actual AI video clips | Direct Kling (silent) or direct Runway Turbo; choose after benchmark | Gemini Omni 1.2 Flash, Kling Pro, Runway Gen-4.5; LTX Desktop local trial | Pay per generated second; no additional recurring video subscription required |
+| Actual AI video clips | Direct Kling (silent), selected starting candidate (D04); benchmark before spending | Other direct models only if Kling quality/cost is inadequate; earlier alternatives are research | Pay per generated second; no additional recurring video subscription required |
 | Dialogue and narration | Own voices or direct Gemini, Eleven v4 and Sarvam audition (D03) | Consent-based own voice replication or one direct provider with compatible voice and music plan | Own recordings ₹0; API usage fee |
 | Music and ambience | Original composition/recording in Logic Pro or GarageBand; commercially cleared audio | A suitable original, licensed custom score only if needed; evaluate vendor music terms before spending | Included instruments or properly licensed assets; no separate music subscription initially |
 | Audio mixing | Logic Pro / Final Cut audio roles | Fairlight, Audacity (open-source) | Included/free |
