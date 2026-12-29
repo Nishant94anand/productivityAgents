@@ -210,6 +210,27 @@ A Hindi-only channel at the base case never covers your time; with English and o
 
 **One caution:** on Google’s free tier, inputs may be used to improve Google’s products. Fine for tests; move to the paid tier before sending real scripts.
 
+## Editable workflow: AI makes the draft project, you finish it
+
+**Yes, this works: AI makes the pictures and voices, a small script lays them on a timeline file, and you open that file in your editor to finish by hand.** No end-to-end video generator is needed, and a small change never needs a new prompt.
+
+| Piece | What comes out | Options |
+| --- | --- | --- |
+| 1. Script and shot list | Approved text, split into shots with timings | ChatGPT (already paid), Claude or Gemini |
+| 2. Voices | One audio file per line, Hindi and English kept separate | Gemini TTS, Sarvam, ElevenLabs, or your own recordings |
+| 3. Pictures and layers | PNG images; for parallax, foreground, middle and background as separate transparent layers | Gemini Nano Banana 3, ChatGPT images, Pixelmator Pro or GIMP for clean-up |
+| 4. Captions | Hindi and English .srt files from the approved script, timed with Whisper | Whisper, Kdenlive’s built-in speech-to-text |
+| 5. Timeline builder | A project file: every picture placed on time with slow zoom and pan, layers on separate tracks moving at different speeds, Hindi and English voices on separate audio tracks | A small script you write once: FCPXML for Final Cut, the same FCPXML or OpenTimelineIO for Resolve, .kdenlive file for Kdenlive |
+| 6. Finishing | Final video, both audio mixes, Shorts | Creator Studio (Final Cut and Motion), Resolve Free, or Kdenlive |
+
+**How a small edit works:** to change one picture, regenerate or fix only that PNG and relink it; to change a line, regenerate that one audio file. The timeline, motion and the rest of the voices stay as they are.
+
+**What carries over cleanly and what doesn’t:** cuts, timing, separate audio tracks and simple keyframed zoom and position carry over in FCPXML. Fancy effects, Motion’s 3D camera rigs and transitions often don’t, so add those by hand in the editor. Resolve 21 can import Final Cut’s FCPXML, but how many keyframes survive needs a test.
+
+**End-to-end AI video tools:** some now export an editable project, for example [invideo](https://invideo.io/make/save-and-export/) (XML for Premiere and Final Cut, OpenTimelineIO for Resolve) and [ChatCut](https://chatcut.io/blog/ai-rough-cut-export-xml-premiere-davinci) (FCPXML, Resolve and Premiere projects). They are built for stock-footage videos; you get less control over character consistency, still-image motion and Hindi voice quality, and effects are often dropped on export. Your own builder gives more control for the same editable result.
+
+**First test (on hold until Nishant asks for it):** one 20 to 30 second scene, about 6 pictures and both voices, turned into an FCPXML and opened in Final Cut. If it opens with timing and motion intact, the whole approach is proven.
+
 ## First 90 days
 
 **Start with a 90-second prototype in both languages, and decide on the season only after seeing real viewers react and real hours logged.**
