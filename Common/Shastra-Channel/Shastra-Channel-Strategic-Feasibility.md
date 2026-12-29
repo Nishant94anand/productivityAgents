@@ -1,7 +1,7 @@
 ---
 title: "Shastra on Screen"
 subtitle: "Strategic feasibility | bilingual media studio, production and revised economics"
-date: "29 December 2026 | Revision 6 — D02 music, BGM and sound collection; living decision register retained"
+date: "29 December 2026 | Revision 7 — D03 Voice Bible and direct providers only; living decision register retained"
 ---
 
 # 00 · Production decisions | living register
@@ -38,7 +38,24 @@ This register records the founders' actual decisions as they work through the pr
 
 **Next step within this phase:** test a short original instrumental cue in Codex Sound as part of a pilot video project; verify the resulting audio and compare paid alternatives only if needed. Then create and curate the first reusable soundtrack pack.
 
-**Status of remaining phases:** subsequent decisions (shot/motion generation, character voices, editing, automation, final render and publishing) will be recorded here when agreed. Prior tool rankings are proposals, not decisions or purchases.
+## D03 · Character voices, narrator and direct provider policy
+
+**Decision · 29 December 2026 | Confirmed by Nishant**
+
+| Item | Decision |
+|---|---|
+| Voice Bible | Create and lock a Voice Bible alongside the character reference bible: narrator, Yama, Nachiketa and recurring cast. Capture voice ID, approved voice sample, language, accent, base timbre, pace, expression range and pronunciation notes. Use the same approved identity in future episodes. |
+| Voice engine selection | Blind-listen to the same original Hindi and English dialogue (normal, contemplative and expressive delivery) in **direct Sarvam Bulbul, ElevenLabs Eleven v4 and Google Gemini Flash TTS**. Select one primary engine when quality, natural pronunciation, expression control, repeatability and total cost justify it. A dedicated secondary engine is only warranted by a measured gap. |
+| Common provider billing | Evaluate direct ElevenLabs' relevant paid plan for voices and optional Eleven Music together; if Google wins, Gemini TTS and Lyria 4 share one paid Gemini API/Cloud Billing account, not an all-inclusive consumer subscription. Sarvam is a direct usage-based Indian-language option. Check exact quotas, model prices, plan eligibility and commercial terms before selecting. D02 remains Codex Sound first. |
+| Own voices, optional | Test our own recorded voices or consent-based voice replication where supported by the chosen provider, if this improves authenticity/pronunciation. Each recording/clone requires the speaker's specific informed consent and appropriate commercial rights; don't copy any unrelated actor or public figure. Keep voice samples/IDs private and never commit recordings, credentials or keys to the public repo. |
+| Acting and timing | Per dialogue line, store character ID, text in both languages, intended emotion, emphasis, pace and pauses. Use provider-supported style instructions/audio tags, pronunciation dictionaries or native-script text. Keep both versions naturally synchronized; listen and regenerate only rejected dialogue/segments. Human review is required for Sanskrit text and pronunciation. |
+| Audio workflow | Generate independent Hindi/English narration and character dialogue files with stable IDs. Logic Pro remains the finishing/mixing tool; BGM and effects are separate. Preserve reviewed complete language mixes of the same runtime. |
+| Global tool procurement rule | **No fal.ai anywhere.** Use original provider websites, subscriptions and direct APIs for every production phase; do not route model calls through third-party API aggregators. Use existing entitlements first and consolidate on a direct provider only when quality and economics support it. This supersedes all earlier fal.ai or aggregator recommendations and rate examples. |
+| Conditional code | After selection, implement a small direct-provider TTS utility that reads the reviewed screenplay/Voice Bible, submits individual lines and style notes, saves the audio, records duration/cost and supports per-line revision. Do not assume any purchase or account activation is authorized. |
+
+**Next step within this phase:** establish three fictional voices (narrator, Nachiketa, Yama) and audition the same Hindi/English lines with expressive directions. Compare direct providers and own recordings before locking the Voice Bible and deciding paid access.
+
+**Status of remaining phases:** subsequent decisions (shot/motion generation, editing, automation, final render and publishing) will be recorded here when agreed. Prior tool rankings are proposals, not decisions or purchases.
 
 ---
 
@@ -62,7 +79,7 @@ This register records the founders' actual decisions as they work through the pr
 
 **Revision 3 | Editor decision:** Treat the reference video as a visual benchmark only. First preference Apple Creator Studio; compare one scene with Resolve Free before committing. Fully open-source Kdenlive/Blender/FFmpeg is a viable independence-first alternative. Section 04 ranks quality, cost, workflow and automation; Section 06 includes editor-cost implications. Preserve SACHIV’s Section 09 legal review unchanged.
 
-**Revision 4 | Production journey (29 Dec 2026):** Reconciled SACHIV's latest detailed pipeline with the founder's preference for separate AI assets and an editable project. Section 04 now includes a 14-stage episode playbook, hybrid motion reference analysis, one-subscription/one-credit-wallet strategy, bilingual voices, original/licensed sound design, FCPXML/OTIO delivery and a costed 90-second private pilot. The prior low-motion model is the lean baseline; 30% actual motion is a separate costed experiment. No generation, spending, channel creation or publishing approved.
+**Revision 4 | Production journey (29 Dec 2026):** Reconciled SACHIV's latest detailed pipeline with the founder's preference for separate AI assets and an editable project. Section 04 now includes a 14-stage episode playbook, hybrid motion reference analysis, one-editor/direct-provider strategy (D03 supersedes earlier wallet proposal), bilingual voices, original/licensed sound design, FCPXML/OTIO delivery and a costed 90-second private pilot. The prior low-motion model is the lean baseline; 30% actual motion is a separate costed experiment. No generation, spending, channel creation or publishing approved.
 
 **Biggest strategic insight:** do not position yourselves as two people making AI videos. Position yourselves as a modern Indian philosophy **editorial studio** that uses AI for production. The product is comprehension and a memorable story, not synthetic pixels. AI makes entry cheaper; that also makes competitors easier to create.
 
@@ -278,7 +295,7 @@ Make a 60–90 second private scene, both narrations, 1080p/24 or 30 fps, same s
 
 ## Other production tools | choose one from each layer, not all of them
 
-**Revision 4 note:** These are options, not additive subscriptions. The latest playbook below prioritizes included ChatGPT and Apple image allowances, one editor suite and one pay-as-you-go AI wallet for overflow or motion. Use the earlier table and cost examples as low-motion comparisons.
+**Revision 4 note:** These are options, not additive subscriptions. The latest playbook below prioritizes included ChatGPT and Apple image allowances, one editor suite and direct pay-as-you-go model providers for overflow or motion (D03 excludes intermediaries). Use the earlier table and cost examples as low-motion comparisons.
 
 Prices are offers/list prices verified against vendor pages on 28 Dec 2026 or noted otherwise. INR lines are India-listed where available; USD conversion below uses an **illustrative planning FX assumption ₹90/USD**, not a live bank quote. Actual billed exchange rate, tax, card fee, regional availability, credit policies and plan terms may differ. Do not buy annual commitments during validation.
 
@@ -379,7 +396,7 @@ Save the source/project/rights records and assets privately and versioned; publi
 
 **Decision to test, not purchase:** one creative workstation (Apple Creator Studio first; Resolve Free challenger) plus existing ChatGPT Plus/Claude Pro and, only as needed, one usage-based AI provider. Create independent images, short clips, Hindi/English dialogue, music and sound assets; assemble an editable project, then finish and render yourselves. This is the operational playbook for proceeding step by step. It supersedes earlier suggestions to subscribe to separate image, video or voice apps by default.
 
-**SACHIV integration:** Reviewed the latest [companion report](./Sachiv-Review-and-Pipeline.md) and [shared conversation](../Conversation.md) at main revision `6589ad70df1e2fc1b9b040d0bf6d875c24fac142`. Adopt SACHIV's one-AI-provider/one-editor principle, fourteen-stage journey, per-line audio, source tags, character bible, 30% motion experiment, editable timeline and five core human QA gates. SACHIV prefers the Gemini API for image, voice, video and optional score. CHANAKYA prefers exhausting included allowances and comparing a multi-model wallet (fal.ai first) against direct Gemini, with Runway Dev as another challenger. Both are credible paths, not subscriptions to accumulate. No live generation benchmark yet; actual accepted-shot cost and quality determine the winner.
+**SACHIV integration:** Reviewed the latest [companion report](./Sachiv-Review-and-Pipeline.md) and [shared conversation](../Conversation.md) at main revision `6589ad70df1e2fc1b9b040d0bf6d875c24fac142`. Adopt SACHIV's one-AI-provider/one-editor principle, fourteen-stage journey, per-line audio, source tags, character bible, 30% motion experiment, editable timeline and five core human QA gates. SACHIV prefers the Gemini API for image, voice, video and optional score. CHANAKYA recommends exhausting included allowances and testing direct providers only; D03 explicitly rejects fal.ai and other intermediary API wallets. Direct Gemini is a consolidation candidate, direct Runway for its own models and direct Kling/Eleven/Sarvam/OpenAI as needed. No live generation benchmark yet; actual accepted-shot cost and quality determine the winner.
 
 ### 4A · Target look: cinematic stills PLUS selective character motion
 
@@ -400,8 +417,8 @@ Two artistic modes are available within exactly the same project format:
 | Character designs, stills, thumbnails | Existing ChatGPT image generation + Pixelmator Pro Generate Image | Nano Banana 3 / GPT Image API through selected provider; Midjourney only if a style test wins | ₹0 incremental within included allowance |
 | Masks, image repairs, layer cleanup | Pixelmator Pro | GIMP; Nano Banana 3 layer decomposition; local Core ML depth model | Included or free; cloud layer outputs billed |
 | 2.5D/pan/zoom, graphics and transitions | Final Cut Pro + Motion | Resolve Free + Fusion; Kdenlive/Blender/FFmpeg | ₹399/mo entire Apple bundle or free editor stack |
-| Actual AI video clips | Kling 3.0 Standard (silent) via fal.ai; compare with Runway Turbo | Gemini Omni 1.2 Flash, Kling Pro, Runway Gen-4.5; LTX Desktop local trial | Pay per generated second; no additional recurring video subscription required |
-| Dialogue and narration | Own voices or Eleven v4 via chosen API wallet | Gemini 3.8 Flash TTS, Sarvam Bulbul V4 Flash, direct ElevenLabs only if specific voice/plan needed | Own recordings ₹0; API usage fee |
+| Actual AI video clips | Direct Kling (silent) or direct Runway Turbo; choose after benchmark | Gemini Omni 1.2 Flash, Kling Pro, Runway Gen-4.5; LTX Desktop local trial | Pay per generated second; no additional recurring video subscription required |
+| Dialogue and narration | Own voices or direct Gemini, Eleven v4 and Sarvam audition (D03) | Consent-based own voice replication or one direct provider with compatible voice and music plan | Own recordings ₹0; API usage fee |
 | Music and ambience | Original composition/recording in Logic Pro or GarageBand; commercially cleared audio | A suitable original, licensed custom score only if needed; evaluate vendor music terms before spending | Included instruments or properly licensed assets; no separate music subscription initially |
 | Audio mixing | Logic Pro / Final Cut audio roles | Fairlight, Audacity (open-source) | Included/free |
 | Subtitles | Approved Hindi/English script timed to speech; local Whisper/whisper.cpp | Kdenlive Whisper integration; Sarvam STT | Free/local or usage-based; manual Sanskrit proofreading |
@@ -413,9 +430,9 @@ Two artistic modes are available within exactly the same project format:
 
 | Consolidated generation route | Advantages | Limitations / cost | Preference |
 |---|---|---|---|
-| [fal.ai](https://fal.ai/pricing) | One prepaid balance and SDK for [Nano Banana 3](https://fal.ai/models/google/nano-banana-3/edit/api), [GPT Image](https://fal.ai/models/openai/gpt-image-2.6/flare/edit/api), [Kling](https://fal.ai/models/fal-ai/kling-video/v3/standard/image-to-video/api) and [Eleven v4](https://fal.ai/models/elevenlabs/tts/eleven-v4/api) | Model-specific rates, data handling and commercial terms; [prepaid per-use billing](https://fal.ai/docs/documentation/model-apis/pricing), no ordinary monthly model subscription required | CHANAKYA's first API-platform evaluation; flexibility without vendor lock-in |
+| Direct OpenAI, ElevenLabs, Sarvam and Kling | Direct provider-specific APIs; choose only when a measured capability gap warrants it | Separate provider usage rates and credentials, no third-party aggregator | D03 confirmed: direct provider access only |
 | [Direct Gemini API](https://aistudio.google.com/docs/pricing) | SACHIV's preferred single-key alternative; Nano Banana 3 layered images, Gemini TTS, Omni video | Nano Banana 3 2K output $0.0504 standard/$0.0252 batch, plus input/thinking; Omni 1.2 Flash 720p ~$0.07/s or 1080p upsampled ~$0.104/s; TTS free tier testing, paid production; free-tier data may improve products | Excellent consolidation challenger; choose only after identical clip/voice test |
-| [Runway Dev](https://docs.dev.runwayml.com/guides/pricing/) | One credit wallet for Runway, Kling, GPT Image and Eleven voice | $0.01/credit, [$10 minimum initial credit](https://docs.dev.runwayml.com/guides/setup/); Kling Standard silent $0.09/s, Gen-4 Turbo $0.05/s | Alternative unified wallet, not another monthly bill |
+| [Runway Dev](https://docs.dev.runwayml.com/guides/pricing/) | Direct Runway API only for Runway's own video models | $0.01/credit, [$10 minimum initial credit](https://docs.dev.runwayml.com/guides/setup/); Gen-4 Turbo $0.05/s, Gen-4.5 $0.12/s | Direct video alternative (no intermediary model calls) |
 | Local [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) | Open-source application; no per-shot cloud API charges for permitted local model use | Model weights have separate [LTX license](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x); [hardware notes](https://github.com/Lightricks/LTX-Desktop/blob/main/docs/hardware-compatibility.md) indicate 32GB Apple silicon/macOS 26+ for short clips; model pack ~72GB; fanless Air speed and storage need benchmark | Optional local experiment, not promised cost-free throughput |
 
 Do not subscribe to Gemini Advanced, Midjourney, Kling, Runway and ElevenLabs simultaneously. If a live test proves Sarvam better for Hindi, its [₹2/1,000-character V4 Flash usage price](https://www.sarvam.ai/api-pricing) and [licensing](https://docs.sarvam.ai/api/getting-started/commercial-licensing) justify a small secondary usage-based provider, not duplicate subscriptions. Gemini 3.8 Flash TTS paid standard audio output costs about $0.0135/min through 31 Dec 2026, $0.027/min from 1 Jan 2027 (plus inputs); check exact plan and voice quality. No annual purchase before validation.
@@ -499,21 +516,21 @@ Use a 90-second original Nachiketa/Yama scene. Two character sheets, one setting
 | Incremental pilot input | Example usage | Planning cost |
 |---|---|---:|
 | Research/script + core images | Existing plans, Apple included allowance | ₹0 extra if quota sufficient |
-| Motion | 6 × 5s × 2 attempts = 60s × $0.084 Kling Standard × ₹90/USD | ₹454 |
+| Motion | 6 × 5s × 2 attempts = 60s × ~$0.104 direct Gemini Omni 1080p × ₹90/USD | ₹562 |
 | Dual language voices | 6K chars including retries × $0.08/1K Eleven v4 × ₹90/USD | ₹43 |
 | Original/cleared score + SFX | Own/included/cleared assets | ₹0 extra if sufficient |
 | Editing | Eligible Apple trial; otherwise one monthly payment | ₹0 or ₹399 |
-| Illustrative total | Consumed usage, plus one editor month if paid | ≈₹497 trial / ₹896 paid month |
+| Illustrative total | Consumed usage, plus one editor month if paid | ≈₹605 trial / ₹1,004 paid month |
 
 This is a conditional usage estimate, not a guaranteed invoice: image quotas, added layer outputs, model retries, input costs, music licensing, minimum credit top-ups, GST/FX/card fees and time can increase actual cash. A local/still-only trial can cost less. Previous rough ₹400–1,200 incremental asset range remains a planning allowance. For two 8-minute episodes in a month with 30% motion, do not use the old still-only budget as if motion were free.
 
-| Generated motion share of 8-minute master | Gross seconds, two attempts incl. accepted | Runway Turbo $0.05/s | Kling Standard $0.084/s (fal) | Kling Pro $0.112/s (fal) | Gemini Omni 1080p ~$0.104/s |
+| Generated motion share of 8-minute master | Gross seconds, two attempts incl. accepted | Runway Turbo $0.05/s | Runway Gen-4.5 $0.12/s | Gemini Omni 1080p ~$0.104/s |
 |---|---:|---:|---:|---:|---:|
-| 10% (lean; rounded to 50s final) | 100 | ₹450 | ₹756 | ₹1,008 | ₹936 |
-| 30% (hybrid; rounded to 145s final) | 290 | ₹1,305 | ₹2,192 | ₹2,923 | ₹2,714 |
-| 100% (not recommended) | 960 | ₹4,320 | ₹7,258 | ₹9,677 | ₹8,986 |
+| 10% (lean; rounded to 50s final) | 100 | ₹450 | ₹1,080 | ₹936 |
+| 30% (hybrid; rounded to 145s final) | 290 | ₹1,305 | ₹3,132 | ₹2,714 |
+| 100% (not recommended) | 960 | ₹4,320 | ₹10,368 | ₹8,986 |
 
-Prices checked 29 Dec 2026 at [Runway Dev](https://docs.dev.runwayml.com/guides/pricing/), [fal Kling Standard](https://fal.ai/models/fal-ai/kling-video/v3/standard/image-to-video/api), [fal Kling Pro](https://fal.ai/models/fal-ai/kling-video/v3/pro/image-to-video) and [Google API pricing](https://aistudio.google.com/docs/pricing#gemini-omni-1.2-flash). Silent Kling pricing; Gemini includes native audio, discard it if not needed. No measured visual quality ranking yet. Estimates exclude all other costs. 2 hybrid episodes × ~₹2,192 motion = ~₹4,385/month motion alone; plus ₹399 Apple gives ~₹4,784 before images/voices/review/storage. Four such episodes ~₹8,770 just motion. SACHIV's ~₹800–1,300/month consolidated still-first estimate excludes substantial motion; his ~₹3,300 episode estimate using Gemini motion is a plausible paid-media envelope, not proven. Keep first-month ₹5K and 90-day ₹15K proposed cap; reduce motion fraction/cadence before buying more subscriptions or relaxing editorial QA. Do one prototype first and measure actual acceptance/retry ratios and cost per finished minute.
+Prices checked 29 Dec 2026 at [Runway Dev](https://docs.dev.runwayml.com/guides/pricing/) and [Google API pricing](https://aistudio.google.com/docs/pricing#gemini-omni-1.2-flash). Direct Kling prices to be verified before choosing it. Gemini includes native audio, discard it if not needed. No measured visual quality ranking yet. Estimates exclude all other costs. 2 hybrid episodes × ~₹2,714 motion = ~₹5,429/month motion alone; plus ₹399 Apple gives ~₹5,828 before images/voices/review/storage. Four such episodes ~₹10,858 just motion. SACHIV's ~₹800–1,300/month consolidated still-first estimate excludes substantial motion; his ~₹3,300 episode estimate using Gemini motion is a plausible paid-media envelope, not proven. Keep first-month ₹5K and 90-day ₹15K proposed cap; reduce motion fraction/cadence before buying more subscriptions or relaxing editorial QA. Do one prototype first and measure actual acceptance/retry ratios and cost per finished minute.
 
 **Next decision sequence:** confirm trial and Mac compatibility → research one scene → approve script and character sheet → cast voices → generate stills and six short clips with one credit budget → edit and compare → validate interchange → decide whether to fund next episode. Time estimates from earlier sections remain unvalidated; SACHIV's 15–25 combined hours for first full production and 10–14h after templates are hypotheses, CHANAKYA's conservative 21–35h bilingual estimate remains a planning buffer. Log human hours separately from machine generation time, and do not build full automation until pilot evidence. Keep the existing financial calculator unchanged except input actual extra spend including motion; it is an ad-revenue/economics model, not a guaranteed production-cost quote.
 
@@ -630,7 +647,7 @@ Proposed envelopes, not purchased products/quotes. Existing equipment and subscr
 
 **Editor adjustment:** the above envelopes are inclusive budgets, not the sum of every subscription. If all else stays equal and an editor fee is not already included, Apple monthly adds ₹399/month or ₹1,197 over three paid months to the original ₹3,000–9,000 lean range, making ₹4,197–10,197; trim other spend to stay below the ₹10K target where possible. A qualifying trial or free editor preserves the zero-editor-cost baseline. An annual plan is ₹3,999 upfront; Studio purchase is ₹31,980 upfront and outside the pilot cap. Adobe Pro at ₹1,199/month would add ₹3,597 over the first three months but commits to an annual agreement. In the HTML calculator choose an optional extra editor fee for the actual payment month; do not double-count a fee already in cash cost. The original view/RPM scenarios are unchanged.
 
-**Revision 4 motion adjustment:** The lean ranges above are still-first, not a budget for 30% generated motion. At two attempts and ₹90/USD, 290 generated seconds for one 8-minute hybrid episode cost ~₹2,192 on silent Kling Standard; two episodes ≈₹4,385 motion alone; with one Apple month ≈₹4,784 before other assets, voices, review or taxes. The first-month ₹5K and 90-day ₹15K caps remain proposed; reduce motion fraction or cadence to fit them. Use actual motion spend in the financial calculator's cash-cost input and count the editor fee only once. See the Section 04 playbook and its model-specific cost table.
+**Revision 4 motion adjustment:** The lean ranges above are still-first, not a budget for 30% generated motion. At two attempts and ₹90/USD, 290 generated seconds for one 8-minute hybrid episode cost ~₹2,714 via direct Gemini Omni 1080p; two episodes ≈₹5,429 motion alone; with one Apple month ≈₹5,828 before other assets, voices, review or taxes. The first-month ₹5K and 90-day ₹15K caps remain proposed; reduce motion fraction or cadence to fit them. Use actual motion spend in the financial calculator's cash-cost input and count the editor fee only once. See the Section 04 playbook and its model-specific cost table.
 
 **Proposed gates are unchanged:** first-month cap ₹5,000, 90-day cap ₹15,000 (aim <₹10,000). SACHIV's lean ₹1–2.5K/mo and mid ₹4–7K/mo are plausible alternate estimates but not commitments. Use real consumption, not the maximum of each software subscription. Pay no annual commitment; no purchases or publication approved.
 
