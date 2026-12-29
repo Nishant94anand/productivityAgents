@@ -1,7 +1,30 @@
 ---
 title: "Shastra on Screen"
 subtitle: "Strategic feasibility | bilingual media studio, production and revised economics"
-date: "29 December 2026 | Revision 4 — full production journey, editable workflow and consolidated costs; SACHIV legal section retained"
+date: "29 December 2026 | Revision 5 — living production decision register; full production journey and SACHIV legal section retained"
+---
+
+# 00 · Production decisions | living register
+
+This register records the founders' actual decisions as they work through the production journey step by step. It takes precedence over earlier exploratory recommendations. Append new decisions chronologically as Nishant confirms each phase; do not treat unselected options in the feasibility study as commitments. A conditional upgrade is not authorization to spend or activate paid API billing.
+
+## D01 · Character design and image generation
+
+**Decision · 29 December 2026 | Confirmed by Nishant**
+
+| Item | Decision |
+|---|---|
+| Initial generation tool | Use the existing **ChatGPT Plus subscription** and its included prompt-to-image generation allowance. No manual drawing required. |
+| Creative workflow | Generate the initial character from a text brief, iterate until approved, then create and save matching front/profile/three-quarter/full-body and expression reference sheets. Use the locked references when generating future scenes. |
+| Initial incremental cost | ₹0 while the included allowance meets our needs. No separate image subscription or API credit purchase at this stage. |
+| Upgrade trigger | Consider API generation only if included limits, consistent character identity, output quality, throughput or automated batch production prove insufficient. |
+| Conditional API choice | Test GPT Image versus Gemini Nano Banana (same approved references, scene prompts and quality settings); choose the better fit based on character consistency, accepted-image quality, cost per accepted image and integration reliability. Use only the selected provider's necessary paid API credits after explicit spending approval. |
+| Conditional engineering work | If an API is selected, write and test a small generation utility to submit prompts/reference assets, persist individual images and versioned metadata, track usage and retry rejected images independently. No need to write it before the manual workflow proves the need. |
+
+**Next step within this phase:** design and review the first character using ChatGPT Images, then establish the reusable character reference sheet and test consistency across multiple poses and scenes. Record the result before deciding whether to add paid API access.
+
+**Status of remaining phases:** subsequent decisions (motion generation, voices, music, editing, automation, final render and publishing) will be recorded here when agreed. Prior tool rankings are proposals, not decisions or purchases.
+
 ---
 
 # 01 · Executive verdict
