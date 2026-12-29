@@ -231,6 +231,32 @@ A Hindi-only channel at the base case never covers your time; with English and o
 
 **First test (on hold until Nishant asks for it):** one 20 to 30 second scene, about 6 pictures and both voices, turned into an FCPXML and opened in Final Cut. If it opens with timing and motion intact, the whole approach is proven.
 
+## Reference video: more motion, same editable workflow
+
+**The reference is a 13-minute narrated AI film; to get that much motion, swap some still shots for short AI video clips, and keep the same timeline-file workflow.** YouTube blocked playback in my browser with a “confirm you’re not a bot” page, so I could not watch the visuals. What follows comes from the page itself and its full transcript.
+
+**What the page shows (checked Dec 29, 2026):** [When Hanuman Stopped Yamraj | Lord Rama’s Infinite Rings](https://www.youtube.com/watch?v=gj-4eZKIUh8) by Sanatan Legends AI, 85.3K subscribers, 4.31M views and 44K likes since Mar 10, 2026. The description calls it “cinematic AI-generated visuals”, suggests watching in 4K, and credits five music tracks by Soundridemusic. The story comes from a later Ramayana tradition (the narration names the Ananda Ramayana).
+
+**What the transcript shows:** about 12 minutes 50 seconds, almost all one Hindi narrator in slow, dramatic sentences, with short spoken lines for Hanuman and Vasuki and music breaks marked throughout. There is no lip-synced dialogue scene in the text; character lines sit over the visuals like voice-over.
+
+**How it is likely made (my inference, not seen):** pictures generated for each beat, most of them turned into 5 to 10 second moving clips with an image-to-video model, joined under the narration, with stock music and sound effects. At 13 minutes that is roughly 100 to 150 clips.
+
+**How to get that look in your workflow:**
+
+1. Generate the still for each shot as before, from the character sheets, so characters stay consistent.
+2. For shots that need real motion (a fall into the crack, glowing serpents, a mountain of rings), turn that still into a 5 to 8 second clip with an image-to-video model. Keep the rest as parallax stills.
+3. The timeline builder places the clips exactly like the stills; a video clip on an FCPXML timeline carries over even more cleanly than keyframed motion.
+4. Voices and music stay as separate tracks, and you finish in the editor as before. A bad clip is fixed by regenerating that one clip.
+
+**Cost of motion clips (estimates, retries doubled):**
+
+| Model | Price per second | 8-min episode, 30% clips | 8-min episode, all clips |
+| --- | --: | --: | --: |
+| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/pricing), 1080p | \~$0.10 | \~₹2,600 | \~₹8,600 |
+| [Kling V3 Pro](https://aireiter.com/blog/kling-3-api-pricing-guide-2026), 1080p (June 2026 secondary source) | \~$0.16 | \~₹4,100 | \~₹13,800 |
+
+I suggest starting with about 30% motion clips on the shots where movement carries the story. That gives most of the reference’s feel at a third of the cost, and keeps clear of YouTube’s concern about template-made content, because each clip is chosen for a story beat.
+
 ## First 90 days
 
 **Start with a 90-second prototype in both languages, and decide on the season only after seeing real viewers react and real hours logged.**
