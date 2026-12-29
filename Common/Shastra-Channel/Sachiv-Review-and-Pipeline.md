@@ -257,6 +257,57 @@ A Hindi-only channel at the base case never covers your time; with English and o
 
 I suggest starting with about 30% motion clips on the shots where movement carries the story. That gives most of the reference’s feel at a third of the cost, and keeps clear of YouTube’s concern about template-made content, because each clip is chosen for a story beat.
 
+## Production journey: one episode, step by step
+
+**One 8-minute bilingual episode takes 14 steps, about 15 to 25 joint hours the first time and roughly ₹3,300 with 30% motion clips.** AI does the heavy lifting on drafts, pictures, clips and voices; you two decide meaning, pick assets and finish the edit. Hours and costs are estimates to confirm in the pilot.
+
+### Once, before episode 1
+
+- **Character and style bible:** reference sheets for each character (front, side, three-quarter), costume, colours and lighting style. Tools: ChatGPT images or Gemini Nano Banana 3, cleaned in Pixelmator Pro or GIMP. About 6 to 10 hours.
+- **Voice casting:** pick one fixed voice per character and the narrator, in Hindi and English. Tools: your own voices, Gemini TTS, Sarvam or ElevenLabs. About 2 hours.
+- **Editor and folders:** start the Creator Studio trial or install Resolve Free or Kdenlive; set up one folder per episode (script, images, clips, audio, captions, project).
+- **Minimal timeline builder:** a small script, 4 to 8 hours, that turns a shot list plus files into a project file.
+
+### Every episode
+
+| Step | What happens | Tools (options) | Who | Time | Cost |
+| --- | --- | --- | --- | --- | --: |
+| 1. Source study | Read the section in two editions, note verses and readings | Gita Press edition, public-domain translations; Claude or ChatGPT to summarise commentaries | You two | 3–5 h | ₹0 |
+| 2. Script | Hindi master and English version, each line tagged as source, traditional reading, adapted dialogue or modern example | Claude, ChatGPT or Gemini drafts; you rewrite; Sanskrit reviewer for doubtful points | AI draft, you approve | 2–3 h | ₹0 |
+| 3. Shot list | 40–60 shots, each with speaker, line, duration, camera move and a tag: still, parallax or motion clip (\~30%) | Same AI, output as a JSON or spreadsheet file | AI draft, you check | 30 min | ₹0 |
+| 4. Prompts | One image prompt per shot, built from the style bible prefix plus character reference images | Written by the AI in step 3; you edit any that miss | AI, you edit | 30 min | ₹0 |
+| 5. Pictures | 2–3 candidates per shot; pick the best in a simple picker page | Gemini Nano Banana 3 (batch is half price), ChatGPT images; Midjourney optional | AI makes, you pick | 2–3 h | \~₹300 |
+| 6. Parallax layers | Split chosen stills into foreground, middle and background | Nano Banana 3 layer split or a free depth model on the Mac; fix in Pixelmator or GIMP | AI, you fix | 1 h | \~₹75 |
+| 7. Motion clips | Turn the \~30% tagged stills into 5–8 second clips | Gemini Omni 1.2 Flash, Kling V3, Runway | AI makes, you pick | 1–2 h | \~₹2,600 |
+| 8. Voices | One file per line, Hindi and English, fixed voice per character | Own recording, Gemini TTS, Sarvam, ElevenLabs | AI or you, you listen | 1–2 h | ₹0–100 |
+| 9. Music and sound | Background score, ambience, a few effects | YouTube Audio Library, Pixabay, own recordings; Epidemic Sound later | You | 30 min | ₹0 |
+| 10. Captions | Hindi and English .srt from the script, timed to the voices | Whisper, Kdenlive’s speech-to-text | Script, you check | 30–60 min | ₹0 |
+| 11. Timeline file | Shots, clips, motion and both voice tracks placed automatically | Your builder: FCPXML for Final Cut or Resolve, .kdenlive for Kdenlive | Script | Minutes | ₹0 |
+| 12. Edit and finish | Fix timing, 1–2 hand-made hero shots, source cards, colour, sound mix | Final Cut + Motion, Resolve Free, or Kdenlive + Blender | You two | 3–5 h | \~₹200 (editor share) |
+| 13. Export | 1080p master video, Hindi mix, English mix, 2–3 vertical Shorts per language | Same editor | You | 1 h | ₹0 |
+| 14. Publish | Upload in YouTube Studio, add English audio track, English title, description and thumbnail, captions, sources in description, audience setting, AI disclosure if anything looks realistic; post Reels | YouTube Studio, Instagram, Facebook | You two | 1–1.5 h | ₹0 |
+
+### Tool clarity for script, music and captions
+
+**Script (step 2):** draft with Claude or ChatGPT, which you already pay for, and use the other one to cross-check the draft against your source notes. No new subscription is needed. Gemini in Google AI Studio is a free third opinion. For reference, India prices checked Dec 20, 2026 ([Kingy AI](https://kingy.ai/blog/chatgpt-claude-gemini-prices-india/)): ChatGPT Go ₹399 and Plus ₹1,999 a month; Claude Pro ₹1,999 a month; Google AI Pro ₹1,950 a month. Whatever the tool, the meaning of each verse is checked by you two, not taken from the AI.
+
+**Music and background score (step 9):** free libraries won’t cover every mood, so add one AI music tool. Check the licence on the exact plan, because free plans usually exclude commercial use.
+
+| Tool | Price | Commercial and YouTube use | Fit |
+| --- | --- | --- | --- |
+| [Google Lyria](https://aistudio.google.com/docs/pricing) via Gemini API | $0.08 to $0.10 per song (\~₹7 to ₹9) | Covered by Google’s API terms; confirm before monetizing | Same key as your images and voices; cheapest; instrumental score by prompt |
+| [Suno](https://suno.com/pricing) Pro | $8 a month, 20 downloads | Pro and Premier include commercial rights; Free has none | Strong songs and score; clear commercial grant |
+| [ElevenLabs Music](https://elevenlabs.io/eleven-music-model-specific-terms) Creator | $22 a month, shared with voices | Commercial use allowed; streaming distribution only from Creator up; Free and Starter excluded | Worth it only if you also choose ElevenLabs for voices |
+| YouTube Audio Library, Pixabay | Free | YouTube Library is for YouTube; check Pixabay terms per track | Good for ambience and simple beds |
+
+My pick: Lyria first, since it adds no new account; Suno Pro if you want fuller tracks or a theme song. Keep each track’s generation record and plan receipt, in case a copyright claim ever needs answering. Avoid bhajans or film music, as the legal section says.
+
+**Whisper (step 10), in plain words:** Whisper is OpenAI’s free, open-source speech-to-text model. It listens to an audio file and writes out the words with timings, in Hindi, English and many other languages, as an .srt subtitle file. It runs on your Mac for free, through apps such as whisper.cpp (MIT licence, built for Apple Silicon) or Kdenlive’s built-in speech-to-text, so nothing is uploaded. Since you already have the exact script, Whisper’s job is mainly timing: matching each line of your script to the moment it is spoken. You then read the captions once, because Sanskrit words and names can come out wrong. Paid option if you’d rather not run it yourself: Sarvam speech-to-text at about ₹0.49 a minute (Chanakya’s check), so about ₹4 for an 8-minute track.
+
+**Totals per episode (estimates):** about ₹3,300 with 30% motion clips, or about ₹700 without clips. Two episodes a month with clips is about ₹6,500 to ₹7,000, at the top of the mid scenario in the investment section. First episodes: 15–25 joint hours; the goal after templates is 10–14.
+
+**Where to keep control:** steps 2, 5, 7, 8 and 12 are your review gates. Nothing goes from AI to the timeline without your pick, and nothing goes to YouTube without both of you watching the final cut.
+
 ## First 90 days
 
 **Start with a 90-second prototype in both languages, and decide on the season only after seeing real viewers react and real hours logged.**
