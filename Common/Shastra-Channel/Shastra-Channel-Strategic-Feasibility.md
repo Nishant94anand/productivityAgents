@@ -1,7 +1,7 @@
 ---
 title: "Shastra on Screen"
 subtitle: "Strategic feasibility | bilingual media studio, production and revised economics"
-date: "28 December 2026 | Revision 3 — vendor-neutral editing and open-source review; SACHIV legal section retained"
+date: "29 December 2026 | Revision 4 — full production journey, editable workflow and consolidated costs; SACHIV legal section retained"
 ---
 
 # 01 · Executive verdict
@@ -23,6 +23,8 @@ date: "28 December 2026 | Revision 3 — vendor-neutral editing and open-source 
 **Revision 2 | CHANAKYA’s assessment of SACHIV’s independent review:** Reviewed the [Conversation.md](../Conversation.md) and [complete SACHIV companion review](./Sachiv-Review-and-Pipeline.md) at the 28 Dec 2026 main revision. Adopt Hindi + English, prudent Hindi yield assumption, stronger originality gate and evaluation of a code-assisted pipeline. Do not treat third-party modeled proceeds as real RPM, do not assume English attracts high-ad-rate geographies, and do not spend 40–60 engineering hours before demonstrating a measurable payoff. Section 05 compares the channel models; Section 06 replaces the prior single-language model; Section 07 updates the pilot.
 
 **Revision 3 | Editor decision:** Treat the reference video as a visual benchmark only. First preference Apple Creator Studio; compare one scene with Resolve Free before committing. Fully open-source Kdenlive/Blender/FFmpeg is a viable independence-first alternative. Section 04 ranks quality, cost, workflow and automation; Section 06 includes editor-cost implications. Preserve SACHIV’s Section 09 legal review unchanged.
+
+**Revision 4 | Production journey (29 Dec 2026):** Reconciled SACHIV's latest detailed pipeline with the founder's preference for separate AI assets and an editable project. Section 04 now includes a 14-stage episode playbook, hybrid motion reference analysis, one-subscription/one-credit-wallet strategy, bilingual voices, original/licensed sound design, FCPXML/OTIO delivery and a costed 90-second private pilot. The prior low-motion model is the lean baseline; 30% actual motion is a separate costed experiment. No generation, spending, channel creation or publishing approved.
 
 **Biggest strategic insight:** do not position yourselves as two people making AI videos. Position yourselves as a modern Indian philosophy **editorial studio** that uses AI for production. The product is comprehension and a memorable story, not synthetic pixels. AI makes entry cheaper; that also makes competitors easier to create.
 
@@ -156,6 +158,8 @@ That technique is an excellent decision. Full lip-synced AI animation introduces
 
 **Proposed visual grammar** (illustrative, adapt each sequence): 60% carefully eased push/pan/tilt, 25% layered depth/parallax, 10% source cards/diagrams/modern analogy visuals, 5% selective cinematic animation/atmospheric effects. Vary the framing and scene progression. Intentionally hold a powerful image where the dialogue deserves attention.
 
+**Revision 4 visual target:** the earlier visual grammar is the lean baseline, not a restriction. The newer cinematic hybrid test uses about 70% editor-animated stills/cards and 30% short AI motion clips; see the production playbook for the second benchmark, model choices, and costs.
+
 A 6–8 minute episode might have 40–65 visual beats, ~22–35 unique still images plus alternate crops, a few source cards and metaphors. Budget 2–3 image candidates per usable still. Quality of movement and timing beats the number of moving objects.
 
 ### How to produce the effect
@@ -235,6 +239,8 @@ Make a 60–90 second private scene, both narrations, 1080p/24 or 30 fps, same s
 **No workflow lock-in:** both founders approve the script before generation, then approve selected assets and both audio tracks before final release. Agents handle mechanical generation, packaging and only authorised scheduling. A tool that produces attractive output but costs more review time loses. Use 1080p first, proxies/cache and a small number of heavy layers; large 4K Blender/Fusion effects are optional. Mac performance and final quality need hands-on testing.
 
 ## Other production tools | choose one from each layer, not all of them
+
+**Revision 4 note:** These are options, not additive subscriptions. The latest playbook below prioritizes included ChatGPT and Apple image allowances, one editor suite and one pay-as-you-go AI wallet for overflow or motion. Use the earlier table and cost examples as low-motion comparisons.
 
 Prices are offers/list prices verified against vendor pages on 28 Dec 2026 or noted otherwise. INR lines are India-listed where available; USD conversion below uses an **illustrative planning FX assumption ₹90/USD**, not a live bank quote. Actual billed exchange rate, tax, card fee, regional availability, credit policies and plan terms may differ. Do not buy annual commitments during validation.
 
@@ -329,6 +335,149 @@ Save the source/project/rights records and assets privately and versioned; publi
 2. If the simple pipeline saves minutes or hours without compromising quality, reuse it for the first two episodes; add automation only for repeated assembly/renaming/stems/export pain. Continue hand-designed hero scenes and human final review.
 3. SACHIV's full pipeline estimate of 40–60 initial hours and 8–12 core joint hours per episode after development is a hypothesis, not established throughput. English adaptation/review may add ~2–4 joint hours per episode initially (SACHIV proposes 1–2 after templates; test). First fully bilingual manual episode estimate 21–35h, settled manual 14–22h, efficient pipeline target 10–16h. Track actual time.
 4. If full engineering costs 40–60 hours and reduces repeat work by 4–6 hours/episode, time payback is about 7–15 episodes (40/6 to 60/4 rounded up). At only 2h saved, payback is 20–30 episodes. With just six first-season episodes, don't commit full V1 before data. If it becomes a demonstrably valuable long-term studio asset, revisit. Do not let developing tooling become a distraction from the media venture or the job switch.
+
+
+## Production journey | episode playbook (Revision 4, 29 Dec 2026)
+
+**Decision to test, not purchase:** one creative workstation (Apple Creator Studio first; Resolve Free challenger) plus existing ChatGPT Plus/Claude Pro and, only as needed, one usage-based AI provider. Create independent images, short clips, Hindi/English dialogue, music and sound assets; assemble an editable project, then finish and render yourselves. This is the operational playbook for proceeding step by step. It supersedes earlier suggestions to subscribe to separate image, video or voice apps by default.
+
+**SACHIV integration:** Reviewed the latest [companion report](./Sachiv-Review-and-Pipeline.md) and [shared conversation](../Conversation.md) at main revision `6589ad70df1e2fc1b9b040d0bf6d875c24fac142`. Adopt SACHIV's one-AI-provider/one-editor principle, fourteen-stage journey, per-line audio, source tags, character bible, 30% motion experiment, editable timeline and five core human QA gates. SACHIV prefers the Gemini API for image, voice, video and optional score. CHANAKYA prefers exhausting included allowances and comparing a multi-model wallet (fal.ai first) against direct Gemini, with Runway Dev as another challenger. Both are credible paths, not subscriptions to accumulate. No live generation benchmark yet; actual accepted-shot cost and quality determine the winner.
+
+### 4A · Target look: cinematic stills PLUS selective character motion
+
+The second user-provided visual benchmark, [When Hanuman Stopped Yamraj](https://www.youtube.com/watch?v=gj-4eZKIUh8) (Sanatan Legends AI), was listed on 29 Dec at ~12:52, ~4.3M views and ~85.3K subscribers, with AI-generated visuals disclosed. CHANAKYA inspected seek thumbnails (dramatic close-up, cavern/Hanuman scene, serpent imagery); playback did not yield continuous frames, so exact shot movement and the creator's actual model/tool stack are unknown. SACHIV independently reviewed the transcript and identified narrator-led structure, short spoken character lines and music breaks; he also could not watch playback. Neither the credited soundtrack nor specific visuals should be copied. Our production approach is an inference, not a reconstruction.
+
+Two artistic modes are available within exactly the same project format:
+
+- Lean motion-poster mode: 90–100% editor-animated stills/source cards, up to 10% generated motion. Excellent starting point and cheapest.
+- Cinematic hybrid mode: target 70% editor-built parallax/stills/cards and 30% short image-to-video clips by final runtime, not by number of images. Compare against the lean mode; increase only where movement adds narrative value. Start from approved keyframes, produce 5–8s independent, silent clips, use consistent character and location references. Wide shots, reactions, cutaways, profile angles, breathing, cloth, mist and light are more reliable than full dialogue lip sync.
+- Full AI motion: possible but expensive, with more continuity and retry costs. Not the pilot default. Baked-in movement inside an MP4 cannot be re-keyframed as if it were a manually rigged character; change or regenerate only that shot. Ordinary trims, frames, colour, audio, transitions and separate layers stay editable.
+- Hindi and English use the same image master: no language-specific visible lip sync in most shots. Align dialogue timing before motion generation; natural pauses and reaction shots bridge differences. A shot with visibly spoken words may require separate visual versions and undermine the one-master economics.
+
+### 4B · Tool consolidation: what to pay for, what not to buy
+
+| Requirement | Preferred starting tool | Alternatives, only if justified | Payment |
+|---|---|---|---|
+| Source study, script, shot list, prompt generation | Existing ChatGPT Plus and Claude Pro, primary texts | NotebookLM for uploaded sources, Gemini for cross-checks | Already-paid allowances; research/rights review by founders |
+| Character designs, stills, thumbnails | Existing ChatGPT image generation + Pixelmator Pro Generate Image | Nano Banana 3 / GPT Image API through selected provider; Midjourney only if a style test wins | ₹0 incremental within included allowance |
+| Masks, image repairs, layer cleanup | Pixelmator Pro | GIMP; Nano Banana 3 layer decomposition; local Core ML depth model | Included or free; cloud layer outputs billed |
+| 2.5D/pan/zoom, graphics and transitions | Final Cut Pro + Motion | Resolve Free + Fusion; Kdenlive/Blender/FFmpeg | ₹399/mo entire Apple bundle or free editor stack |
+| Actual AI video clips | Kling 3.0 Standard (silent) via fal.ai; compare with Runway Turbo | Gemini Omni 1.2 Flash, Kling Pro, Runway Gen-4.5; LTX Desktop local trial | Pay per generated second; no additional recurring video subscription required |
+| Dialogue and narration | Own voices or Eleven v4 via chosen API wallet | Gemini 3.8 Flash TTS, Sarvam Bulbul V4 Flash, direct ElevenLabs only if specific voice/plan needed | Own recordings ₹0; API usage fee |
+| Music and ambience | Original composition/recording in Logic Pro or GarageBand; commercially cleared audio | A suitable original, licensed custom score only if needed; evaluate vendor music terms before spending | Included instruments or properly licensed assets; no separate music subscription initially |
+| Audio mixing | Logic Pro / Final Cut audio roles | Fairlight, Audacity (open-source) | Included/free |
+| Subtitles | Approved Hindi/English script timed to speech; local Whisper/whisper.cpp | Kdenlive Whisper integration; Sarvam STT | Free/local or usage-based; manual Sanskrit proofreading |
+| Timeline and final export | Small FCPXML builder + Final Cut/Motion/Compressor | Resolve OTIO/XML + Fusion; Kdenlive-compatible project, Blender, FFmpeg/Remotion for render/preview | Editor fee only; engineering time measured |
+
+**Apple Creator Studio coverage:** [Apple India](https://www.apple.com/in/apple-creator-studio/) ₹399/month or ₹3,999/year; Final Cut, Motion, Pixelmator, Logic, Compressor, MainStage and premium content. [October update](https://www.apple.com/in/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/) adds MotionVFX content and stock footage to Final Cut; Pixelmator has generative fill. [Apple's 17 Dec intelligence guidance](https://support.apple.com/en-euro/127888) confirms Generate Image/Generate Fill use Gemini models (not your personal Google/ChatGPT account). Generate Image is available within Pixelmator, Final Cut and Motion. Apple describes approximately 50 image generations OR 50 fills when used exclusively in a monthly allowance (temporary higher allowances, shared across eligible features and not guaranteed); additional nonrecurring usage packs are available in India, expire after 12 months and don't support Family Sharing. Check in-app usage and pack price; do not confuse bundled generation with unlimited access or direct Nano Banana API. [Pixelmator instructions](https://support.apple.com/en-in/guide/pixelmator-pro/m70xgqkg89n5/mac). Apple Intelligence, supported macOS and iCloud required. One-month trial for new subscribers; qualifying recent new Mac purchases may give three months, claim within the eligible activation window. Family Sharing for included apps where eligible, not extra usage packs.
+
+**Already-paid products:** use ordinary ChatGPT image allowance first, not API credits; [Plus includes image generation subject to limits](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus); [API billing is separate](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform). ChatGPT/Pixelmator/Nano Banana/GPT Image API are alternatives or complementary editing functions, not four mandatory bills. Apple has no verified general-purpose headless batch image-generation API. Direct APIs give reference arrays, model selection, batch control and machine-readable output when automation warrants it.
+
+| Consolidated generation route | Advantages | Limitations / cost | Preference |
+|---|---|---|---|
+| [fal.ai](https://fal.ai/pricing) | One prepaid balance and SDK for [Nano Banana 3](https://fal.ai/models/google/nano-banana-3/edit/api), [GPT Image](https://fal.ai/models/openai/gpt-image-2.6/flare/edit/api), [Kling](https://fal.ai/models/fal-ai/kling-video/v3/standard/image-to-video/api) and [Eleven v4](https://fal.ai/models/elevenlabs/tts/eleven-v4/api) | Model-specific rates, data handling and commercial terms; [prepaid per-use billing](https://fal.ai/docs/documentation/model-apis/pricing), no ordinary monthly model subscription required | CHANAKYA's first API-platform evaluation; flexibility without vendor lock-in |
+| [Direct Gemini API](https://aistudio.google.com/docs/pricing) | SACHIV's preferred single-key alternative; Nano Banana 3 layered images, Gemini TTS, Omni video | Nano Banana 3 2K output $0.0504 standard/$0.0252 batch, plus input/thinking; Omni 1.2 Flash 720p ~$0.07/s or 1080p upsampled ~$0.104/s; TTS free tier testing, paid production; free-tier data may improve products | Excellent consolidation challenger; choose only after identical clip/voice test |
+| [Runway Dev](https://docs.dev.runwayml.com/guides/pricing/) | One credit wallet for Runway, Kling, GPT Image and Eleven voice | $0.01/credit, [$10 minimum initial credit](https://docs.dev.runwayml.com/guides/setup/); Kling Standard silent $0.09/s, Gen-4 Turbo $0.05/s | Alternative unified wallet, not another monthly bill |
+| Local [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) | Open-source application; no per-shot cloud API charges for permitted local model use | Model weights have separate [LTX license](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x); [hardware notes](https://github.com/Lightricks/LTX-Desktop/blob/main/docs/hardware-compatibility.md) indicate 32GB Apple silicon/macOS 26+ for short clips; model pack ~72GB; fanless Air speed and storage need benchmark | Optional local experiment, not promised cost-free throughput |
+
+Do not subscribe to Gemini Advanced, Midjourney, Kling, Runway and ElevenLabs simultaneously. If a live test proves Sarvam better for Hindi, its [₹2/1,000-character V4 Flash usage price](https://www.sarvam.ai/api-pricing) and [licensing](https://docs.sarvam.ai/api/getting-started/commercial-licensing) justify a small secondary usage-based provider, not duplicate subscriptions. Gemini 3.8 Flash TTS paid standard audio output costs about $0.0135/min through 31 Dec 2026, $0.027/min from 1 Jan 2027 (plus inputs); check exact plan and voice quality. No annual purchase before validation.
+
+### 4C · One-time studio setup
+
+1. Agree on a private working asset folder, source-edition and rights register, source-versus-adaptation labels, series bible and mature cinematic style. Keep large binaries and copyrighted source materials out of public Git; version metadata/scripts privately, backups separately.
+2. Create character sheets for Nachiketa, Yama and supporting cast with front/profile/three-quarter + full-body poses and expressions, costume/props/lighting/environment reference sheets. Use ChatGPT/Pixelmator with approved references; try Nano Banana only if necessary. Freeze character IDs and visual palette. Estimate 6–10 founder-hours once; verify against pilot.
+3. Cast narrator and recurring voices in both languages (own recording, Gemini, Sarvam, Eleven); agree pronunciation dictionary for Sanskrit terms, pacing and voice IDs; use only consented voices. Approximately 2 hours initially.
+4. Select editor by the same-asset Apple trial vs Resolve Free test; use 1080p/24 or 30fps Rec.709 and 48 kHz WAV source audio. Learn basic editor cuts/roles, layer masks, keyframes and Motion/Fusion parallax; retain reusable project assets and export presets.
+5. Build no large application yet. First assemble a private manual 60–90 second prototype. Then time-box 4–8h for a minimal interchangeable timeline builder; full 40–60h pipeline only after repeated work establishes payback.
+
+### 4D · Every episode: fourteen-stage production journey
+
+| Step | Work and output | Preferred tools and alternatives | Control / review |
+|---|---|---|---|
+| 1. Research | Read selected valli in independent editions, produce verse-to-source notes, source/interpretation/adaptation map and rights log | Primary books + ChatGPT/Claude/NotebookLM | Both validate source claims; reviewer for ambiguity |
+| 2. Screenplay | Hook, narrative/dialogue, original explanation and modern analogy, Hindi master and independently adapted English script | ChatGPT drafts; Claude challenges or vice versa | Gate 1: both approve meaning, context and natural English |
+| 3. Storyboard | 40–60 visual beats for 6–8 min; per-shot ID, speaker, line IDs, framing, location, still/parallax/motion tag, rough duration | LLM writes JSON/spreadsheet + contact sheet | Approve shot purpose and style before generation |
+| 4. Prompts and references | Image prompt, shot-specific motion prompt and references assembled from locked bible; choose start/end frame when supported | ChatGPT/Claude, image editor | Review iconography, costumes, continuity; no copied reference video |
+| 5. Voice timing | Generate Hindi and English WAV per line; narrator/character roles; measure duration and pauses, set shared scene length | Own recording; Gemini/Sarvam/Eleven v4; ffprobe | Gate 2: listen to both; Sanskrit verified; retime script naturally |
+| 6. Keyframe generation | ~22–35 unique stills, 2–3 candidate outputs each; one selected PNG per shot or reused crop | ChatGPT/Pixelmator first; Nano Banana/GPT Image API as needed | Gate 3a: approve character consistency, anatomy, detail, rights |
+| 7. Layer separation | Fore/mid/background, masks/transparent PNG, hidden area repairs | Pixelmator/GIMP; Nano Banana 3 layers/local depth model | Inspect edges, avoid fake depth artefacts; depth map alone is not a cutout |
+| 8. Motion clips | Selected approved frames → 5–8 second silent image-to-video MP4s; 30% runtime initial hybrid test | Kling Standard; Runway Turbo; Gemini Omni, premium Pro/Gen-4.5 only where needed, LTX trial | Gate 3b: select exact clips, fix only failed shots; log accepted seconds and cost |
+| 9. Music and ambience | Original or properly licensed score cues, footsteps, wind, lamp/room tone, separate music and effects files | Logic/GarageBand, own recordings, verified stock rights, optional original custom score | Check commercial sync and cross-platform rights; keep receipts |
+| 10. Captions | Approved script aligned to audio; separate HI/EN SRT; manually create Sanskrit/source cards | Whisper/whisper.cpp, script timing, optional Sarvam STT | Gate 4: check every spelling and timing; whisper transcript is not authoritative |
+| 11. Timeline build | Manifest + media paths → editable rough-cut with all individual visual clips, audio roles and titles | Python/TypeScript via Codex, FCPXML; OTIO/XML for Resolve; test Kdenlive project route | Validate files, timing, role separation and intended simple transforms |
+| 12. Edit & mix | Trims, shot pacing, parallax, bespoke text cards, camera, colour, sound EQ/ducking and music mix | Final Cut/Motion/Logic; Resolve/Fusion/Fairlight or Kdenlive/Blender | Gate 5: both founders watch/edit, check both complete mixes on mobile/headphones |
+| 13. Export & QA | 1080p master + two full synchronized audio mixes, stems, SRT, thumbnail, 2–3 re-edited vertical excerpts | Final Cut/Compressor; Resolve/FFmpeg | Inspect duration, sync, clipping, continuity, rights and caption safe areas |
+| 14. Publish & learn | Localized titles/descriptions, sources, thumbnail, captions, audio selection, audience/AI disclosures, upload and analytics | YouTube Studio; Instagram/Facebook versions independently | Release only with explicit approval; manual initially; no automatic posting |
+
+The script and shot list are inputs to the AI, not outputs to accept blindly. Every generation should have an asset ID, revision, approved status, model/parameters, input prompt and reference IDs, cost, provenance and file path. Good images are reused, not regenerated every episode. If a longer English line exceeds the visual beat, adapt narration or hold a cutaway naturally; do not accelerate speech unnaturally. Voice files can be generated while final images are selected, but final motion durations are measured against both audio versions.
+
+Example image prompt: "Use the approved Nachiketa character sheet, cinematic medium close-up of the young seeker seated in an ancient stone chamber, amber lamp light, muted shadows, dignified expression, mature painterly realism, 16:9. Preserve character identity and clothing. No text."
+
+Example motion prompt for that approved frame: "Five seconds. Slow camera push; Nachiketa raises his eyes gently, subtle breathing, slight fabric movement, distant flame flickers. Keep face, costume and scene fixed. No speaking, morphing or abrupt camera move." These are illustrative original scenes, not claims of historical iconography.
+
+### 4E · Audio production and editable timeline details
+
+Create a reusable original score identity: opening/closing theme, contemplative cue, tension cue and revelation cue. Start with Logic/GarageBand original composition, own ambience and appropriately licensed assets. The visual inspiration does not license its audio. Example score brief: slow meditative instrumental with tanpura-like textures, spacious soft flute, restrained percussion, no vocals, room for voice. Songs or scores must be original or properly licensed; no imitation of protected tracks or devotional recordings. Logic is a production tool, not a guarantee of prompt-to-finished-song. SACHIV's optional custom music suggestion is conditional on exact commercial/cross-platform rights and incremental benefit; do not buy a separate music service during the pilot by default. YouTube Audio Library is not automatically a licence for every platform; check exact track licences and credits. Keep copies of licence, generation details and plan receipt. Separate narrations, music, effects/ambience and final language mixes; duck music under speech, use silence intentionally.
+
+The intended timeline is not a fully rendered MP4. [FCPXML creation docs](https://developer.apple.com/documentation/professional-video-applications/creating-fcpxml-documents) support structured projects and [keyframes](https://developer.apple.com/documentation/professional-video-applications/animation); [Final Cut roles](https://support.apple.com/en-in/guide/final-cut-pro/verb21791812/mac) keep Hindi, English, music and effects distinct. [Export roles as separate files](https://support.apple.com/guide/final-cut-pro/share-roles-as-files-verc9c84cdbc/mac). Resolve supports timeline interchange including [OTIO](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_18.5_New_Features_Guide.pdf#page=10); Free scripting restrictions remain as discussed above. A native FCP library is not generated merely by creating XML. A proposed builder must be tested in the installed editor; cuts, references, timing and simple keyframes may import, complex proprietary effects/3D rigs/transitions may need local templates or manual work. Do not promise lossless round-tripping. Remotion/FFmpeg are useful for deterministic preview renders and export, not substitutes for the editable project.
+
+```
+Video:   [S01 wide][S02 close-up][S03 lamp][S04 motion clip]...
+Layers:  [BG / mid / FG masks, titles, source cards, fog]
+HI:      [D001 Narrator][D002 Yama][D003 Nachiketa]...
+EN:      [D001 Narrator][D002 Yama][D003 Nachiketa]...
+Music:   [Theme / tension / contemplation ...]
+Effects: [wind, footsteps, flame, silence ...]
+```
+
+Store independently replaceable assets in a private episode folder:
+
+```
+Episode-001/
+  Research/       Scripts/        Storyboard/
+  Characters/     Images/         Layers/
+  Motion-Clips/   Audio-HI/       Audio-EN/
+  Music-SFX/      Captions/       Timeline/
+  Exports/        Rights/
+  episode.json
+```
+
+Example manifest entry (illustrative, not working code):
+
+```
+{"shot_id":"S05","type":"motion","duration_sec":5,
+ "character_refs":["NACHIKETA_V1"],"start":"Images/S05_start.png",
+ "video":"Motion-Clips/S05_v2.mp4","dialogue_id":"D012",
+ "audio_hi":"Audio-HI/D012.wav","audio_en":"Audio-EN/D012.wav",
+ "approved":true}
+```
+
+Later automate asset calls with idempotent shot IDs, budget estimates/limits before dispatch, no unwanted duplicate jobs, track provider job status and actual charges, save files locally, regenerate only rejected asset versions, QC missing files and render draft. The shared music/effects mix plus each language voice must produce two complete mixes of the same final length, not bare voiceovers to upload. For YouTube [multi-language audio](https://support.google.com/youtube/answer/13338784) when enabled, one video with Hindi primary audio and English alternate complete mix; localized titles, descriptions, thumbnails and SRT. Separate finished exports where other platforms need a language-specific video. Retain archive master and stems.
+
+### 4F · First private pilot: small enough to finish
+
+Use a 90-second original Nachiketa/Yama scene. Two character sheets, one setting, two independently reviewed scripts, three voices and one score/ambience bed. Twelve shots: six 10-second editor-animated stills and six 5-second generated clips (30 seconds/90 seconds = 33%, close to the hybrid target). Make a second inexpensive motion-poster treatment from the same assets; compare character consistency, emotional quality, pronunciation, pacing and human hours. First manual edit, then optional 4–8h timeline experiment on identical assets. Use real feedback from ~10 target adult viewers only after founders authorize sharing. No release or paid purchases authorized here.
+
+| Incremental pilot input | Example usage | Planning cost |
+|---|---|---:|
+| Research/script + core images | Existing plans, Apple included allowance | ₹0 extra if quota sufficient |
+| Motion | 6 × 5s × 2 attempts = 60s × $0.084 Kling Standard × ₹90/USD | ₹454 |
+| Dual language voices | 6K chars including retries × $0.08/1K Eleven v4 × ₹90/USD | ₹43 |
+| Original/cleared score + SFX | Own/included/cleared assets | ₹0 extra if sufficient |
+| Editing | Eligible Apple trial; otherwise one monthly payment | ₹0 or ₹399 |
+| Illustrative total | Consumed usage, plus one editor month if paid | ≈₹497 trial / ₹896 paid month |
+
+This is a conditional usage estimate, not a guaranteed invoice: image quotas, added layer outputs, model retries, input costs, music licensing, minimum credit top-ups, GST/FX/card fees and time can increase actual cash. A local/still-only trial can cost less. Previous rough ₹400–1,200 incremental asset range remains a planning allowance. For two 8-minute episodes in a month with 30% motion, do not use the old still-only budget as if motion were free.
+
+| Generated motion share of 8-minute master | Gross seconds, two attempts incl. accepted | Runway Turbo $0.05/s | Kling Standard $0.084/s (fal) | Kling Pro $0.112/s (fal) | Gemini Omni 1080p ~$0.104/s |
+|---|---:|---:|---:|---:|---:|
+| 10% (lean; rounded to 50s final) | 100 | ₹450 | ₹756 | ₹1,008 | ₹936 |
+| 30% (hybrid; rounded to 145s final) | 290 | ₹1,305 | ₹2,192 | ₹2,923 | ₹2,714 |
+| 100% (not recommended) | 960 | ₹4,320 | ₹7,258 | ₹9,677 | ₹8,986 |
+
+Prices checked 29 Dec 2026 at [Runway Dev](https://docs.dev.runwayml.com/guides/pricing/), [fal Kling Standard](https://fal.ai/models/fal-ai/kling-video/v3/standard/image-to-video/api), [fal Kling Pro](https://fal.ai/models/fal-ai/kling-video/v3/pro/image-to-video) and [Google API pricing](https://aistudio.google.com/docs/pricing#gemini-omni-1.2-flash). Silent Kling pricing; Gemini includes native audio, discard it if not needed. No measured visual quality ranking yet. Estimates exclude all other costs. 2 hybrid episodes × ~₹2,192 motion = ~₹4,385/month motion alone; plus ₹399 Apple gives ~₹4,784 before images/voices/review/storage. Four such episodes ~₹8,770 just motion. SACHIV's ~₹800–1,300/month consolidated still-first estimate excludes substantial motion; his ~₹3,300 episode estimate using Gemini motion is a plausible paid-media envelope, not proven. Keep first-month ₹5K and 90-day ₹15K proposed cap; reduce motion fraction/cadence before buying more subscriptions or relaxing editorial QA. Do one prototype first and measure actual acceptance/retry ratios and cost per finished minute.
+
+**Next decision sequence:** confirm trial and Mac compatibility → research one scene → approve script and character sheet → cast voices → generate stills and six short clips with one credit budget → edit and compare → validate interchange → decide whether to fund next episode. Time estimates from earlier sections remain unvalidated; SACHIV's 15–25 combined hours for first full production and 10–14h after templates are hypotheses, CHANAKYA's conservative 21–35h bilingual estimate remains a planning buffer. Log human hours separately from machine generation time, and do not build full automation until pilot evidence. Keep the existing financial calculator unchanged except input actual extra spend including motion; it is an ad-revenue/economics model, not a guaranteed production-cost quote.
 
 ---
 
@@ -443,6 +592,8 @@ Proposed envelopes, not purchased products/quotes. Existing equipment and subscr
 
 **Editor adjustment:** the above envelopes are inclusive budgets, not the sum of every subscription. If all else stays equal and an editor fee is not already included, Apple monthly adds ₹399/month or ₹1,197 over three paid months to the original ₹3,000–9,000 lean range, making ₹4,197–10,197; trim other spend to stay below the ₹10K target where possible. A qualifying trial or free editor preserves the zero-editor-cost baseline. An annual plan is ₹3,999 upfront; Studio purchase is ₹31,980 upfront and outside the pilot cap. Adobe Pro at ₹1,199/month would add ₹3,597 over the first three months but commits to an annual agreement. In the HTML calculator choose an optional extra editor fee for the actual payment month; do not double-count a fee already in cash cost. The original view/RPM scenarios are unchanged.
 
+**Revision 4 motion adjustment:** The lean ranges above are still-first, not a budget for 30% generated motion. At two attempts and ₹90/USD, 290 generated seconds for one 8-minute hybrid episode cost ~₹2,192 on silent Kling Standard; two episodes ≈₹4,385 motion alone; with one Apple month ≈₹4,784 before other assets, voices, review or taxes. The first-month ₹5K and 90-day ₹15K caps remain proposed; reduce motion fraction or cadence to fit them. Use actual motion spend in the financial calculator's cash-cost input and count the editor fee only once. See the Section 04 playbook and its model-specific cost table.
+
 **Proposed gates are unchanged:** first-month cap ₹5,000, 90-day cap ₹15,000 (aim <₹10,000). SACHIV's lean ₹1–2.5K/mo and mid ₹4–7K/mo are plausible alternate estimates but not commitments. Use real consumption, not the maximum of each software subscription. Pay no annual commitment; no purchases or publication approved.
 
 English adds translation review, voice direction and recording/render/export/caption QA even when artwork is reused. If 7 minutes × 800–1,000 characters/min × 1.3 retries ≈ 7.3–9.1K characters per language, two 7-minute episodes × 2 languages = ~29–36K characters/month. At Sarvam's ₹2/1K (if an appropriate English voice/plan is verified) ~₹58–72 plus GST for both languages; English may instead use licensed own voices or ElevenLabs, whose Starter quota could be tight depending on model credit multipliers. Judge voice quality, pronunciation, true quotas and commercial licensing, not just nominal price. Initial extra English budget ₹100–500 per episode and 2–4 founder-hours are **planning assumptions** (including review and miscellaneous cost). Time is the bigger incremental expense. No new premium image pipeline for language dubbing alone.
@@ -505,6 +656,8 @@ Test only one at a time. Keep sponsor integrity and disclosures; never sell acce
 # 07 · Validation plan and decision gates
 
 ## First 14 days: compare the craft, not the tool
+
+Start with the Section 04 90-second production playbook: six layered stills plus six five-second motion clips, two independent language mixes, and a measured low-motion alternative. Use existing allowances and one approved prepaid generation budget, not multiple new subscriptions.
 
 - Agree on positioning, editorial/production roles, Hindi as the editorial source and a natural English adaptation. Confirm the shared visual timeline and source/rights workflow.
 - Read Katha 1.1 from two references, choose one passage, produce a reviewed two-language script and character bible.
