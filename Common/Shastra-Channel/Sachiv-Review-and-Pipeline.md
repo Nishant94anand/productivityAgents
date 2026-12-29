@@ -204,6 +204,10 @@ A Hindi-only channel at the base case never covers your time; with English and o
 - Need more emotion in both languages: [ElevenLabs](https://elevenlabs.io/pricing) Creator at $22 (\~₹2,000) a month.
 - Creator Studio trial doesn’t suit you: DaVinci Resolve Free at ₹0.
 
+**The fully free stack (Kdenlive, Blender, GIMP, Audacity, FFmpeg)** is a fair choice, and in two ways it is better. Blender and FFmpeg run from scripts without a screen, which suits the automation pipeline better than Apple's apps, which have no headless API. Kdenlive also has built-in Whisper speech-to-text, which handles Hindi, while Final Cut's transcripts work only in US English. It is not the first pick because it means five tools to learn and pass files between, and each parallax shot in Blender is a small 3D scene to set up by hand, against a built-in 3D camera in Motion. While time is short, ₹399 a month is cheaper than the extra hours: at an illustrative ₹500 an hour, it pays for itself if it saves under one hour a month.
+
+**Suggested test (not yet decided):** make the same 90-second prototype scene in both Apple Creator Studio and the free stack, and keep the one that gives better quality per founder-hour. Creator Studio's free first month makes the test cost nothing.
+
 **One caution:** on Google’s free tier, inputs may be used to improve Google’s products. Fine for tests; move to the paid tier before sending real scripts.
 
 ## First 90 days
