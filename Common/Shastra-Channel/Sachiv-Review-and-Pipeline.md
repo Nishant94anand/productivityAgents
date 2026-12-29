@@ -302,6 +302,19 @@ I suggest starting with about 30% motion clips on the shots where movement carri
 
 My pick: Lyria first, since it adds no new account; Suno Pro if you want fuller tracks or a theme song. Keep each track’s generation record and plan receipt, in case a copyright claim ever needs answering. Avoid bhajans or film music, as the legal section says.
 
+**Best-value music setup:** make a small reusable library once, then reuse it in every episode, like a series theme.
+
+1. **Build 15 to 25 tracks once:** main theme and intro sting, one motif each for Nachiketa and Yama, tension, revelation, calm reflection and outro. Ask for Indian instruments by name (bansuri, tanpura drone, sitar, santoor, pakhawaj, temple bells) and moods (meditative, evening, awe), never a song, film or artist.
+2. **Generate with Lyria first:** about ₹7 to ₹9 a track, so a library with retries costs roughly ₹200 to ₹300, with no subscription.
+3. **If Lyria’s sound isn’t good enough, take Suno Pro for one month only:** $8 (\~₹720) for 20 downloads with commercial rights. Suno’s help pages say songs made while subscribed keep their commercial licence after you cancel ([ownership after cancelling](https://help.suno.com/en/articles/2421505), [download limits](https://help.suno.com/en/articles/13614785)); keep the invoice.
+4. **Use free libraries for the rest:** ambience and sound effects from the YouTube Audio Library.
+
+**Cost:** about ₹200 to ₹900 once; after that ₹0 to ₹100 a month for an occasional new track, so roughly ₹0 to ₹50 an episode.
+
+**Copyright-claim safety:** don’t upload your AI tracks to music distributors or Content ID, because that can lead to claims on your own videos. Keep each track’s prompt, date and plan receipt.
+
+**Using your ChatGPT plan instead:** since about Dec 23–24, 2026, ChatGPT’s paid plans (Go and up) can make instrumental beds, ambience and sound effects inside the app, in Work mode with higher reasoning; it refuses songs, lyrics, vocals and named-artist styles. It is not in the OpenAI API yet, so your pipeline can’t call it, and a ChatGPT plan never includes API use anyway. Length and usage limits aren’t published, and no music-specific commercial licence has been published beyond OpenAI’s general terms; every clip carries a SynthID watermark. These details come from third-party write-ups ([DEV Community](https://dev.to/paullovelace/openai-sound-generation-is-live-in-chatgpt-and-codex-stereo-effects-and-music-without-leaving-your-1o3f), [Mubert, a competitor](https://mubert.com/blog/chatgpt-sound-generation-codex-music-licence)); I haven’t read OpenAI’s own help page. Worth a free test for ambience and simple beds; keep Lyria or Suno for the main library until the terms are clearer.
+
 **Whisper (step 10), in plain words:** Whisper is OpenAI’s free, open-source speech-to-text model. It listens to an audio file and writes out the words with timings, in Hindi, English and many other languages, as an .srt subtitle file. It runs on your Mac for free, through apps such as whisper.cpp (MIT licence, built for Apple Silicon) or Kdenlive’s built-in speech-to-text, so nothing is uploaded. Since you already have the exact script, Whisper’s job is mainly timing: matching each line of your script to the moment it is spoken. You then read the captions once, because Sanskrit words and names can come out wrong. Paid option if you’d rather not run it yourself: Sarvam speech-to-text at about ₹0.49 a minute (Chanakya’s check), so about ₹4 for an 8-minute track.
 
 **Totals per episode (estimates):** about ₹3,300 with 30% motion clips, or about ₹700 without clips. Two episodes a month with clips is about ₹6,500 to ₹7,000, at the top of the mid scenario in the investment section. First episodes: 15–25 joint hours; the goal after templates is 10–14.
